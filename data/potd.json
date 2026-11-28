@@ -266,7 +266,8 @@
   "league": "champ",
   "date": "2026-11-28",
   "locked_at": "2026-11-27T18:50:31Z",
-  "status": "pending",
-  "score": null
+  "status": "won",
+  "score": "0-0",
+  "settled_at": "2026-11-28T19:37:15Z"
  }
 ]

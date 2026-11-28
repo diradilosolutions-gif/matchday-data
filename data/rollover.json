@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:51:53Z",
+ "updated": "2026-11-28T19:37:15Z",
  "rules": {
   "legs": 2,
   "target_odds": 2.0,
@@ -47,8 +47,8 @@
      "model_prob": 0.708,
      "fair_odds": 1.41,
      "league": "champ",
-     "status": "pending",
-     "score": null
+     "status": "lost",
+     "score": "0-0"
     }
    ],
    "tickets": {
@@ -56,70 +56,14 @@
      "legs": 2,
      "model_prob": 0.5006,
      "fair_odds": 2.0,
-     "status": "pending"
+     "status": "lost"
     }
    },
    "date": "2026-11-28",
    "locked_at": "2026-11-27T20:41:28Z"
-  }
- ],
- "live_runs": {
-  "top2": {
-   "current": 0,
-   "longest": 0,
-   "ended_after": []
-  }
- },
- "preview": {
-  "2026-11-28": {
-   "legs": [
-    {
-     "match_id": 561969,
-     "home": "Blackburn",
-     "away": "Charlton",
-     "utc": "2026-11-28T12:30:00Z",
-     "market": "dog15",
-     "label": "Charlton +1.5 handicap",
-     "side": "away",
-     "model_prob": 0.707,
-     "fair_odds": 1.41,
-     "league": "champ"
-    },
-    {
-     "match_id": 561971,
-     "home": "Derby County",
-     "away": "Watford",
-     "utc": "2026-11-28T15:00:00Z",
-     "market": "over15",
-     "label": "Over 1.5 goals",
-     "side": null,
-     "model_prob": 0.708,
-     "fair_odds": 1.41,
-     "league": "champ"
-    }
-   ],
-   "tickets": {
-    "top2": {
-     "legs": 2,
-     "model_prob": 0.5006,
-     "fair_odds": 2.0
-    }
-   }
   },
-  "2026-11-29": {
+  {
    "legs": [
-    {
-     "match_id": 559619,
-     "home": "Auxerre",
-     "away": "Marseille",
-     "utc": "2026-11-29T14:00:00Z",
-     "market": "dog15",
-     "label": "Auxerre +1.5 handicap",
-     "side": "home",
-     "model_prob": 0.705,
-     "fair_odds": 1.42,
-     "league": "ligue1"
-    },
     {
      "match_id": 559618,
      "home": "Toulouse",
@@ -128,31 +72,102 @@
      "market": "fav_dc",
      "label": "Toulouse win or draw",
      "side": "home",
+     "model_prob": 0.703,
+     "fair_odds": 1.42,
+     "league": "ligue1",
+     "status": "pending",
+     "score": null
+    },
+    {
+     "match_id": 555106,
+     "home": "Internacional",
+     "away": "Bragantino",
+     "utc": "2026-11-29T21:30:00Z",
+     "market": "over15",
+     "label": "Over 1.5 goals",
+     "side": null,
      "model_prob": 0.71,
      "fair_odds": 1.41,
-     "league": "ligue1"
+     "league": "bsa",
+     "status": "pending",
+     "score": null
     }
    ],
    "tickets": {
     "top2": {
      "legs": 2,
-     "model_prob": 0.5005,
-     "fair_odds": 2.0
+     "model_prob": 0.4991,
+     "fair_odds": 2.0,
+     "status": "pending"
+    }
+   },
+   "date": "2026-11-29",
+   "locked_at": "2026-11-28T19:37:15Z"
+  }
+ ],
+ "live_runs": {
+  "top2": {
+   "current": 0,
+   "longest": 0,
+   "ended_after": [
+    0
+   ]
+  }
+ },
+ "preview": {
+  "2026-11-28": null,
+  "2026-11-29": {
+   "legs": [
+    {
+     "match_id": 559618,
+     "home": "Toulouse",
+     "away": "Stade Rennais",
+     "utc": "2026-11-29T16:15:00Z",
+     "market": "fav_dc",
+     "label": "Toulouse win or draw",
+     "side": "home",
+     "model_prob": 0.703,
+     "fair_odds": 1.42,
+     "league": "ligue1",
+     "status": "pending",
+     "score": null
+    },
+    {
+     "match_id": 555106,
+     "home": "Internacional",
+     "away": "Bragantino",
+     "utc": "2026-11-29T21:30:00Z",
+     "market": "over15",
+     "label": "Over 1.5 goals",
+     "side": null,
+     "model_prob": 0.71,
+     "fair_odds": 1.41,
+     "league": "bsa",
+     "status": "pending",
+     "score": null
+    }
+   ],
+   "tickets": {
+    "top2": {
+     "legs": 2,
+     "model_prob": 0.4991,
+     "fair_odds": 2.0,
+     "status": "pending"
     }
    }
   }
  },
  "backtest": {
-  "updated": "2026-11-27T20:41:28Z",
+  "updated": "2026-11-28T19:37:15Z",
   "legs": {
-   "n": 204,
-   "won": 147,
+   "n": 208,
+   "won": 148,
    "avg_model_prob": 0.711
   },
   "top2": {
-   "days": 102,
+   "days": 104,
    "won": 55,
-   "hit_rate": 0.539,
+   "hit_rate": 0.529,
    "avg_model_prob": 0.504,
    "runs": {
     "current": 0,
@@ -204,12 +219,3335 @@
      0,
      0,
      0,
-     2
+     2,
+     0,
+     0
     ]
    }
   },
-  "days_with_games": 144,
+  "days_with_games": 145,
   "days": [
+   {
+    "legs": [
+     {
+      "match_id": 554798,
+      "home": "Santos",
+      "away": "Corinthians",
+      "utc": "2026-03-15T19:00:00Z",
+      "market": "dog15",
+      "label": "Corinthians +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.766,
+      "fair_odds": 1.31,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554793,
+      "home": "Coritiba",
+      "away": "Clube do Remo",
+      "utc": "2026-03-15T21:30:00Z",
+      "market": "dog15",
+      "label": "Clube do Remo +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6667,
+      "fair_odds": 1.5,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5107,
+      "fair_odds": 1.96,
+      "status": "won"
+     }
+    },
+    "date": "2026-03-15"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554791,
+      "home": "Bragantino",
+      "away": "São Paulo",
+      "utc": "2026-03-15T23:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6164,
+      "fair_odds": 1.62,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "won"
+     },
+     {
+      "match_id": 554794,
+      "home": "Cruzeiro",
+      "away": "Vasco da Gama",
+      "utc": "2026-03-15T23:30:00Z",
+      "market": "dog15",
+      "label": "Vasco da Gama +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.8227,
+      "fair_odds": 1.22,
+      "league": "bsa",
+      "score": "3-3",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5071,
+      "fair_odds": 1.97,
+      "status": "won"
+     }
+    },
+    "date": "2026-03-16"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554800,
+      "home": "Paranaense",
+      "away": "Cruzeiro",
+      "utc": "2026-03-18T22:30:00Z",
+      "market": "dog15",
+      "label": "Cruzeiro +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6631,
+      "fair_odds": 1.51,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554806,
+      "home": "Mirassol",
+      "away": "Coritiba",
+      "utc": "2026-03-18T23:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7588,
+      "fair_odds": 1.32,
+      "league": "bsa",
+      "score": "0-1",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5032,
+      "fair_odds": 1.99,
+      "status": "lost"
+     }
+    },
+    "date": "2026-03-19"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554805,
+      "home": "Grêmio",
+      "away": "Vitória",
+      "utc": "2026-03-19T22:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.823,
+      "fair_odds": 1.22,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "won"
+     },
+     {
+      "match_id": 554804,
+      "home": "Flamengo",
+      "away": "Clube do Remo",
+      "utc": "2026-03-19T23:00:00Z",
+      "market": "dog15",
+      "label": "Clube do Remo +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6104,
+      "fair_odds": 1.64,
+      "league": "bsa",
+      "score": "3-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5024,
+      "fair_odds": 1.99,
+      "status": "lost"
+     }
+    },
+    "date": "2026-03-20"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554811,
+      "home": "Bragantino",
+      "away": "Botafogo",
+      "utc": "2026-03-21T19:00:00Z",
+      "market": "fav_dc",
+      "label": "Bragantino win or draw",
+      "side": "home",
+      "model_prob": 0.7256,
+      "fair_odds": 1.38,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "lost"
+     },
+     {
+      "match_id": 554814,
+      "home": "Fluminense",
+      "away": "Mineiro",
+      "utc": "2026-03-21T21:30:00Z",
+      "market": "dog15",
+      "label": "Mineiro +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6799,
+      "fair_odds": 1.47,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4933,
+      "fair_odds": 2.03,
+      "status": "lost"
+     }
+    },
+    "date": "2026-03-21"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554810,
+      "home": "Paranaense",
+      "away": "Coritiba",
+      "utc": "2026-03-22T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7084,
+      "fair_odds": 1.41,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "won"
+     },
+     {
+      "match_id": 554816,
+      "home": "Clube do Remo",
+      "away": "Bahia",
+      "utc": "2026-03-22T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7097,
+      "fair_odds": 1.41,
+      "league": "bsa",
+      "score": "4-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5028,
+      "fair_odds": 1.99,
+      "status": "won"
+     }
+    },
+    "date": "2026-03-22"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554820,
+      "home": "Bahia",
+      "away": "Paranaense",
+      "utc": "2026-04-01T23:00:00Z",
+      "market": "fav_dc",
+      "label": "Bahia win or draw",
+      "side": "home",
+      "model_prob": 0.7299,
+      "fair_odds": 1.37,
+      "league": "bsa",
+      "score": "3-0",
+      "status": "won"
+     },
+     {
+      "match_id": 554826,
+      "home": "Fluminense",
+      "away": "Corinthians",
+      "utc": "2026-04-02T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6798,
+      "fair_odds": 1.47,
+      "league": "bsa",
+      "score": "3-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4962,
+      "fair_odds": 2.02,
+      "status": "won"
+     }
+    },
+    "date": "2026-04-02"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554822,
+      "home": "Bragantino",
+      "away": "Flamengo",
+      "utc": "2026-04-03T00:30:00Z",
+      "market": "dog15",
+      "label": "Bragantino +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.8275,
+      "fair_odds": 1.21,
+      "league": "bsa",
+      "score": "3-0",
+      "status": "won"
+     },
+     {
+      "match_id": 554828,
+      "home": "Palmeiras",
+      "away": "Grêmio",
+      "utc": "2026-04-03T00:30:00Z",
+      "market": "dog15",
+      "label": "Grêmio +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6053,
+      "fair_odds": 1.65,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5009,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-04-03"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554834,
+      "home": "Coritiba",
+      "away": "Fluminense",
+      "utc": "2026-04-04T23:30:00Z",
+      "market": "dog15",
+      "label": "Fluminense +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7916,
+      "fair_odds": 1.26,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554835,
+      "home": "Flamengo",
+      "away": "Santos",
+      "utc": "2026-04-05T20:30:00Z",
+      "market": "dog15",
+      "label": "Santos +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6294,
+      "fair_odds": 1.59,
+      "league": "bsa",
+      "score": "3-1",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4982,
+      "fair_odds": 2.01,
+      "status": "lost"
+     }
+    },
+    "date": "2026-04-05"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554833,
+      "home": "Corinthians",
+      "away": "Internacional",
+      "utc": "2026-04-05T22:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6319,
+      "fair_odds": 1.58,
+      "league": "bsa",
+      "score": "0-1",
+      "status": "lost"
+     },
+     {
+      "match_id": 554837,
+      "home": "Mirassol",
+      "away": "Bragantino",
+      "utc": "2026-04-05T23:00:00Z",
+      "market": "dog15",
+      "label": "Bragantino +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7805,
+      "fair_odds": 1.28,
+      "league": "bsa",
+      "score": "0-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4932,
+      "fair_odds": 2.03,
+      "status": "lost"
+     }
+    },
+    "date": "2026-04-06"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554849,
+      "home": "Vitória",
+      "away": "São Paulo",
+      "utc": "2026-04-11T19:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.678,
+      "fair_odds": 1.47,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "won"
+     },
+     {
+      "match_id": 554846,
+      "home": "Mirassol",
+      "away": "Bahia",
+      "utc": "2026-04-11T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7271,
+      "fair_odds": 1.38,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.493,
+      "fair_odds": 2.03,
+      "status": "won"
+     }
+    },
+    "date": "2026-04-11"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554845,
+      "home": "Internacional",
+      "away": "Grêmio",
+      "utc": "2026-04-11T23:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6828,
+      "fair_odds": 1.46,
+      "league": "bsa",
+      "score": "0-0",
+      "status": "lost"
+     },
+     {
+      "match_id": 554844,
+      "home": "Fluminense",
+      "away": "Flamengo",
+      "utc": "2026-04-12T21:00:00Z",
+      "market": "dog15",
+      "label": "Flamengo +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7316,
+      "fair_odds": 1.37,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4995,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-04-12"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554857,
+      "home": "Santos",
+      "away": "Fluminense",
+      "utc": "2026-04-19T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7715,
+      "fair_odds": 1.3,
+      "league": "bsa",
+      "score": "2-3",
+      "status": "won"
+     },
+     {
+      "match_id": 554856,
+      "home": "Palmeiras",
+      "away": "Paranaense",
+      "utc": "2026-04-19T21:30:00Z",
+      "market": "dog15",
+      "label": "Paranaense +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6486,
+      "fair_odds": 1.54,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5004,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-04-19"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554863,
+      "home": "Botafogo",
+      "away": "Internacional",
+      "utc": "2026-04-25T21:30:00Z",
+      "market": "dog15",
+      "label": "Internacional +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6677,
+      "fair_odds": 1.5,
+      "league": "bsa",
+      "score": "2-2",
+      "status": "won"
+     },
+     {
+      "match_id": 554868,
+      "home": "Clube do Remo",
+      "away": "Cruzeiro",
+      "utc": "2026-04-25T21:30:00Z",
+      "market": "dog15",
+      "label": "Cruzeiro +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7351,
+      "fair_odds": 1.36,
+      "league": "bsa",
+      "score": "0-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4908,
+      "fair_odds": 2.04,
+      "status": "won"
+     }
+    },
+    "date": "2026-04-25"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554869,
+      "home": "São Paulo",
+      "away": "Mirassol",
+      "utc": "2026-04-26T00:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7452,
+      "fair_odds": 1.34,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "lost"
+     },
+     {
+      "match_id": 554867,
+      "home": "Grêmio",
+      "away": "Coritiba",
+      "utc": "2026-04-26T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6772,
+      "fair_odds": 1.48,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5046,
+      "fair_odds": 1.98,
+      "status": "lost"
+     }
+    },
+    "date": "2026-04-26"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554861,
+      "home": "Mineiro",
+      "away": "Flamengo",
+      "utc": "2026-04-26T23:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7248,
+      "fair_odds": 1.38,
+      "league": "bsa",
+      "score": "0-4",
+      "status": "won"
+     },
+     {
+      "match_id": 554866,
+      "home": "Fluminense",
+      "away": "Chapecoense",
+      "utc": "2026-04-26T23:30:00Z",
+      "market": "fav_win",
+      "label": "Fluminense to win",
+      "side": "home",
+      "model_prob": 0.7347,
+      "fair_odds": 1.36,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5325,
+      "fair_odds": 1.88,
+      "status": "won"
+     }
+    },
+    "date": "2026-04-27"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554871,
+      "home": "Botafogo",
+      "away": "Clube do Remo",
+      "utc": "2026-05-02T19:00:00Z",
+      "market": "fav_win",
+      "label": "Botafogo to win",
+      "side": "home",
+      "model_prob": 0.6535,
+      "fair_odds": 1.53,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "lost"
+     },
+     {
+      "match_id": 554877,
+      "home": "Palmeiras",
+      "away": "Santos",
+      "utc": "2026-05-02T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.8094,
+      "fair_odds": 1.24,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5289,
+      "fair_odds": 1.89,
+      "status": "lost"
+     }
+    },
+    "date": "2026-05-02"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554874,
+      "home": "Flamengo",
+      "away": "Vasco da Gama",
+      "utc": "2026-05-03T19:00:00Z",
+      "market": "fav_win",
+      "label": "Flamengo to win",
+      "side": "home",
+      "model_prob": 0.6712,
+      "fair_odds": 1.49,
+      "league": "bsa",
+      "score": "2-2",
+      "status": "lost"
+     },
+     {
+      "match_id": 554878,
+      "home": "São Paulo",
+      "away": "Bahia",
+      "utc": "2026-05-03T19:00:00Z",
+      "market": "dog15",
+      "label": "Bahia +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7483,
+      "fair_odds": 1.34,
+      "league": "bsa",
+      "score": "2-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5023,
+      "fair_odds": 1.99,
+      "status": "lost"
+     }
+    },
+    "date": "2026-05-03"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554883,
+      "home": "Coritiba",
+      "away": "Internacional",
+      "utc": "2026-05-09T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6427,
+      "fair_odds": 1.56,
+      "league": "bsa",
+      "score": "2-2",
+      "status": "won"
+     },
+     {
+      "match_id": 554884,
+      "home": "Fluminense",
+      "away": "Vitória",
+      "utc": "2026-05-09T21:00:00Z",
+      "market": "fav_dc",
+      "label": "Fluminense win or draw",
+      "side": "home",
+      "model_prob": 0.794,
+      "fair_odds": 1.26,
+      "league": "bsa",
+      "score": "2-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5103,
+      "fair_odds": 1.96,
+      "status": "won"
+     }
+    },
+    "date": "2026-05-09"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554887,
+      "home": "Clube do Remo",
+      "away": "Palmeiras",
+      "utc": "2026-05-10T20:40:00Z",
+      "market": "dog15",
+      "label": "Clube do Remo +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7687,
+      "fair_odds": 1.3,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554886,
+      "home": "Mirassol",
+      "away": "Chapecoense",
+      "utc": "2026-05-10T21:30:00Z",
+      "market": "dog15",
+      "label": "Chapecoense +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6545,
+      "fair_odds": 1.53,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5031,
+      "fair_odds": 1.99,
+      "status": "won"
+     }
+    },
+    "date": "2026-05-10"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554885,
+      "home": "Grêmio",
+      "away": "Flamengo",
+      "utc": "2026-05-10T22:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7017,
+      "fair_odds": 1.43,
+      "league": "bsa",
+      "score": "0-1",
+      "status": "lost"
+     },
+     {
+      "match_id": 554889,
+      "home": "Vasco da Gama",
+      "away": "Paranaense",
+      "utc": "2026-05-10T23:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7616,
+      "fair_odds": 1.31,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5344,
+      "fair_odds": 1.87,
+      "status": "lost"
+     }
+    },
+    "date": "2026-05-11"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554891,
+      "home": "Mineiro",
+      "away": "Mirassol",
+      "utc": "2026-05-16T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7397,
+      "fair_odds": 1.35,
+      "league": "bsa",
+      "score": "3-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554897,
+      "home": "Internacional",
+      "away": "Vasco da Gama",
+      "utc": "2026-05-16T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7129,
+      "fair_odds": 1.4,
+      "league": "bsa",
+      "score": "4-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5273,
+      "fair_odds": 1.9,
+      "status": "won"
+     }
+    },
+    "date": "2026-05-16"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554898,
+      "home": "Palmeiras",
+      "away": "Cruzeiro",
+      "utc": "2026-05-17T00:00:00Z",
+      "market": "fav_win",
+      "label": "Palmeiras to win",
+      "side": "home",
+      "model_prob": 0.65,
+      "fair_odds": 1.54,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "lost"
+     },
+     {
+      "match_id": 554892,
+      "home": "Bahia",
+      "away": "Grêmio",
+      "utc": "2026-05-17T19:00:00Z",
+      "market": "fav_dc",
+      "label": "Bahia win or draw",
+      "side": "home",
+      "model_prob": 0.7691,
+      "fair_odds": 1.3,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4999,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-05-17"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554907,
+      "home": "São Paulo",
+      "away": "Botafogo",
+      "utc": "2026-05-23T20:00:00Z",
+      "market": "dog15",
+      "label": "Botafogo +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6817,
+      "fair_odds": 1.47,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554909,
+      "home": "Vitória",
+      "away": "Internacional",
+      "utc": "2026-05-23T20:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7195,
+      "fair_odds": 1.39,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4905,
+      "fair_odds": 2.04,
+      "status": "won"
+     }
+    },
+    "date": "2026-05-23"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554903,
+      "home": "Flamengo",
+      "away": "Palmeiras",
+      "utc": "2026-05-24T00:00:00Z",
+      "market": "dog15",
+      "label": "Palmeiras +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.741,
+      "fair_odds": 1.35,
+      "league": "bsa",
+      "score": "0-3",
+      "status": "won"
+     },
+     {
+      "match_id": 554900,
+      "home": "Corinthians",
+      "away": "Mineiro",
+      "utc": "2026-05-24T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6751,
+      "fair_odds": 1.48,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5002,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-05-24"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 557167,
+      "home": "LDU de Quito",
+      "away": "Always Ready",
+      "utc": "2026-05-26T22:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6497,
+      "fair_odds": 1.54,
+      "league": "cli",
+      "score": "3-2",
+      "status": "won"
+     },
+     {
+      "match_id": 557094,
+      "home": "Estudiantes LP",
+      "away": "Independiente",
+      "utc": "2026-05-27T00:30:00Z",
+      "market": "dog15",
+      "label": "Independiente +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7754,
+      "fair_odds": 1.29,
+      "league": "cli",
+      "score": "1-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5038,
+      "fair_odds": 1.99,
+      "status": "won"
+     }
+    },
+    "date": "2026-05-27"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 557118,
+      "home": "Club Bolívar",
+      "away": "Rivadavia",
+      "utc": "2026-05-28T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7025,
+      "fair_odds": 1.42,
+      "league": "cli",
+      "score": "1-3",
+      "status": "won"
+     },
+     {
+      "match_id": 557119,
+      "home": "Fluminense",
+      "away": "La Guaira",
+      "utc": "2026-05-28T00:30:00Z",
+      "market": "dog15",
+      "label": "La Guaira +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7068,
+      "fair_odds": 1.41,
+      "league": "cli",
+      "score": "3-1",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4965,
+      "fair_odds": 2.01,
+      "status": "lost"
+     }
+    },
+    "date": "2026-05-28"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 557155,
+      "home": "Palmeiras",
+      "away": "Junior",
+      "utc": "2026-05-28T22:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6852,
+      "fair_odds": 1.46,
+      "league": "cli",
+      "score": "4-1",
+      "status": "won"
+     },
+     {
+      "match_id": 557130,
+      "home": "Cruzeiro",
+      "away": "Barcelona SC",
+      "utc": "2026-05-29T00:30:00Z",
+      "market": "dog15",
+      "label": "Barcelona SC +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7345,
+      "fair_odds": 1.36,
+      "league": "cli",
+      "score": "4-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5033,
+      "fair_odds": 1.99,
+      "status": "lost"
+     }
+    },
+    "date": "2026-05-29"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554910,
+      "home": "Paranaense",
+      "away": "Mirassol",
+      "utc": "2026-05-30T19:00:00Z",
+      "market": "dog15",
+      "label": "Mirassol +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7005,
+      "fair_odds": 1.43,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "won"
+     },
+     {
+      "match_id": 554911,
+      "home": "Bahia",
+      "away": "Botafogo",
+      "utc": "2026-05-30T20:30:00Z",
+      "market": "dog15",
+      "label": "Botafogo +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7059,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4945,
+      "fair_odds": 2.02,
+      "status": "won"
+     }
+    },
+    "date": "2026-05-30"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554912,
+      "home": "Bragantino",
+      "away": "Internacional",
+      "utc": "2026-05-31T14:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6829,
+      "fair_odds": 1.46,
+      "league": "bsa",
+      "score": "3-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554916,
+      "home": "Palmeiras",
+      "away": "Chapecoense",
+      "utc": "2026-05-31T19:00:00Z",
+      "market": "fav_win",
+      "label": "Palmeiras to win",
+      "side": "home",
+      "model_prob": 0.7576,
+      "fair_odds": 1.32,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5174,
+      "fair_odds": 1.93,
+      "status": "won"
+     }
+    },
+    "date": "2026-05-31"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554921,
+      "home": "Botafogo",
+      "away": "Santos",
+      "utc": "2026-07-16T22:30:00Z",
+      "market": "dog15",
+      "label": "Santos +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6467,
+      "fair_odds": 1.55,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554929,
+      "home": "Vitória",
+      "away": "Vasco da Gama",
+      "utc": "2026-07-16T22:30:00Z",
+      "market": "fav_dc",
+      "label": "Vitória win or draw",
+      "side": "home",
+      "model_prob": 0.7685,
+      "fair_odds": 1.3,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.497,
+      "fair_odds": 2.01,
+      "status": "won"
+     }
+    },
+    "date": "2026-07-17"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554925,
+      "home": "Fluminense",
+      "away": "Bragantino",
+      "utc": "2026-07-17T23:00:00Z",
+      "market": "fav_dc",
+      "label": "Fluminense win or draw",
+      "side": "home",
+      "model_prob": 0.7249,
+      "fair_odds": 1.38,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554927,
+      "home": "Mirassol",
+      "away": "Grêmio",
+      "utc": "2026-07-17T23:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6894,
+      "fair_odds": 1.45,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4997,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-07-18"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554926,
+      "home": "Internacional",
+      "away": "Cruzeiro",
+      "utc": "2026-07-23T00:30:00Z",
+      "market": "dog15",
+      "label": "Cruzeiro +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7346,
+      "fair_odds": 1.36,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "won"
+     },
+     {
+      "match_id": 554928,
+      "home": "São Paulo",
+      "away": "Paranaense",
+      "utc": "2026-07-23T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6789,
+      "fair_odds": 1.47,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4987,
+      "fair_odds": 2.01,
+      "status": "won"
+     }
+    },
+    "date": "2026-07-23"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554771,
+      "home": "Botafogo",
+      "away": "Vitória",
+      "utc": "2026-07-23T22:30:00Z",
+      "market": "dog15",
+      "label": "Vitória +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6911,
+      "fair_odds": 1.45,
+      "league": "bsa",
+      "score": "0-0",
+      "status": "won"
+     },
+     {
+      "match_id": 554923,
+      "home": "Corinthians",
+      "away": "Clube do Remo",
+      "utc": "2026-07-23T22:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7055,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "3-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4876,
+      "fair_odds": 2.05,
+      "status": "won"
+     }
+    },
+    "date": "2026-07-24"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554930,
+      "home": "Paranaense",
+      "away": "Internacional",
+      "utc": "2026-07-25T21:30:00Z",
+      "market": "fav_dc",
+      "label": "Paranaense win or draw",
+      "side": "home",
+      "model_prob": 0.7924,
+      "fair_odds": 1.26,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "won"
+     },
+     {
+      "match_id": 554938,
+      "home": "Santos",
+      "away": "Chapecoense",
+      "utc": "2026-07-25T21:30:00Z",
+      "market": "fav_win",
+      "label": "Santos to win",
+      "side": "home",
+      "model_prob": 0.6365,
+      "fair_odds": 1.57,
+      "league": "bsa",
+      "score": "2-2",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5044,
+      "fair_odds": 1.98,
+      "status": "lost"
+     }
+    },
+    "date": "2026-07-25"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554931,
+      "home": "Bahia",
+      "away": "Corinthians",
+      "utc": "2026-07-26T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7066,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554932,
+      "home": "Bragantino",
+      "away": "Coritiba",
+      "utc": "2026-07-26T21:30:00Z",
+      "market": "dog15",
+      "label": "Coritiba +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7024,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "0-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4963,
+      "fair_odds": 2.01,
+      "status": "won"
+     }
+    },
+    "date": "2026-07-26"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554936,
+      "home": "Palmeiras",
+      "away": "Mineiro",
+      "utc": "2026-07-26T22:30:00Z",
+      "market": "fav_win",
+      "label": "Palmeiras to win",
+      "side": "home",
+      "model_prob": 0.6004,
+      "fair_odds": 1.67,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "lost"
+     },
+     {
+      "match_id": 554937,
+      "home": "Clube do Remo",
+      "away": "Vitória",
+      "utc": "2026-07-26T22:30:00Z",
+      "market": "dog15",
+      "label": "Vitória +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.8145,
+      "fair_odds": 1.23,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.489,
+      "fair_odds": 2.04,
+      "status": "lost"
+     }
+    },
+    "date": "2026-07-27"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554946,
+      "home": "Internacional",
+      "away": "Flamengo",
+      "utc": "2026-07-29T22:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7371,
+      "fair_odds": 1.36,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554949,
+      "home": "Vitória",
+      "away": "Palmeiras",
+      "utc": "2026-07-30T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6884,
+      "fair_odds": 1.45,
+      "league": "bsa",
+      "score": "0-4",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5074,
+      "fair_odds": 1.97,
+      "status": "won"
+     }
+    },
+    "date": "2026-07-30"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554943,
+      "home": "Corinthians",
+      "away": "Paranaense",
+      "utc": "2026-07-30T22:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.644,
+      "fair_odds": 1.55,
+      "league": "bsa",
+      "score": "0-0",
+      "status": "lost"
+     },
+     {
+      "match_id": 554944,
+      "home": "Coritiba",
+      "away": "Cruzeiro",
+      "utc": "2026-07-31T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7716,
+      "fair_odds": 1.3,
+      "league": "bsa",
+      "score": "0-1",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4969,
+      "fair_odds": 2.01,
+      "status": "lost"
+     }
+    },
+    "date": "2026-07-31"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554956,
+      "home": "Grêmio",
+      "away": "São Paulo",
+      "utc": "2026-08-08T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6943,
+      "fair_odds": 1.44,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554958,
+      "home": "Clube do Remo",
+      "away": "Mineiro",
+      "utc": "2026-08-08T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7511,
+      "fair_odds": 1.33,
+      "league": "bsa",
+      "score": "2-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5215,
+      "fair_odds": 1.92,
+      "status": "won"
+     }
+    },
+    "date": "2026-08-08"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554953,
+      "home": "Coritiba",
+      "away": "Chapecoense",
+      "utc": "2026-08-08T23:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7926,
+      "fair_odds": 1.26,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554957,
+      "home": "Palmeiras",
+      "away": "Internacional",
+      "utc": "2026-08-09T19:00:00Z",
+      "market": "fav_win",
+      "label": "Palmeiras to win",
+      "side": "home",
+      "model_prob": 0.6323,
+      "fair_odds": 1.58,
+      "league": "bsa",
+      "score": "0-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5012,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-08-09"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 564455,
+      "home": "Fluminense",
+      "away": "Rivadavia",
+      "utc": "2026-08-11T22:00:00Z",
+      "market": "dog15",
+      "label": "Rivadavia +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.8114,
+      "fair_odds": 1.23,
+      "league": "cli",
+      "score": "0-0",
+      "status": "won"
+     },
+     {
+      "match_id": 564456,
+      "home": "Estudiantes LP",
+      "away": "Univ Católica",
+      "utc": "2026-08-12T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6058,
+      "fair_odds": 1.65,
+      "league": "cli",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4915,
+      "fair_odds": 2.03,
+      "status": "won"
+     }
+    },
+    "date": "2026-08-12"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 564459,
+      "home": "Palmeiras",
+      "away": "Cerro Porteño",
+      "utc": "2026-08-12T22:00:00Z",
+      "market": "fav_dc",
+      "label": "Palmeiras win or draw",
+      "side": "home",
+      "model_prob": 0.7758,
+      "fair_odds": 1.29,
+      "league": "cli",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 564460,
+      "home": "Cruzeiro",
+      "away": "Flamengo",
+      "utc": "2026-08-13T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6438,
+      "fair_odds": 1.55,
+      "league": "cli",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4995,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-08-13"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 564461,
+      "home": "Mirassol",
+      "away": "LDU de Quito",
+      "utc": "2026-08-13T22:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6362,
+      "fair_odds": 1.57,
+      "league": "cli",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 564462,
+      "home": "Rosario",
+      "away": "Corinthians",
+      "utc": "2026-08-14T00:30:00Z",
+      "market": "fav_dc",
+      "label": "Rosario win or draw",
+      "side": "home",
+      "model_prob": 0.8038,
+      "fair_odds": 1.24,
+      "league": "cli",
+      "score": "0-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5114,
+      "fair_odds": 1.96,
+      "status": "won"
+     }
+    },
+    "date": "2026-08-14"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554964,
+      "home": "Fluminense",
+      "away": "Palmeiras",
+      "utc": "2026-08-15T19:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6998,
+      "fair_odds": 1.43,
+      "league": "bsa",
+      "score": "3-2",
+      "status": "won"
+     },
+     {
+      "match_id": 554960,
+      "home": "Paranaense",
+      "away": "Bragantino",
+      "utc": "2026-08-15T21:30:00Z",
+      "market": "dog15",
+      "label": "Bragantino +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7635,
+      "fair_odds": 1.31,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5343,
+      "fair_odds": 1.87,
+      "status": "won"
+     }
+    },
+    "date": "2026-08-15"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554967,
+      "home": "São Paulo",
+      "away": "Coritiba",
+      "utc": "2026-08-16T00:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.73,
+      "fair_odds": 1.37,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554961,
+      "home": "Mineiro",
+      "away": "Grêmio",
+      "utc": "2026-08-16T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.73,
+      "fair_odds": 1.37,
+      "league": "bsa",
+      "score": "3-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5329,
+      "fair_odds": 1.88,
+      "status": "won"
+     }
+    },
+    "date": "2026-08-16"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 564457,
+      "home": "Tolima",
+      "away": "Independiente",
+      "utc": "2026-08-19T00:30:00Z",
+      "market": "dog15",
+      "label": "Independiente +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7835,
+      "fair_odds": 1.28,
+      "league": "cli",
+      "score": "0-1",
+      "status": "won"
+     },
+     {
+      "match_id": 564465,
+      "home": "Univ Católica",
+      "away": "Estudiantes LP",
+      "utc": "2026-08-19T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6302,
+      "fair_odds": 1.59,
+      "league": "cli",
+      "score": "0-3",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4938,
+      "fair_odds": 2.03,
+      "status": "won"
+     }
+    },
+    "date": "2026-08-19"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 564467,
+      "home": "Coquimbo Unido",
+      "away": "Platense",
+      "utc": "2026-08-19T22:00:00Z",
+      "market": "dog15",
+      "label": "Platense +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7521,
+      "fair_odds": 1.33,
+      "league": "cli",
+      "score": "6-7",
+      "status": "won"
+     },
+     {
+      "match_id": 564468,
+      "home": "Flamengo",
+      "away": "Cruzeiro",
+      "utc": "2026-08-20T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6773,
+      "fair_odds": 1.48,
+      "league": "cli",
+      "score": "2-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5094,
+      "fair_odds": 1.96,
+      "status": "won"
+     }
+    },
+    "date": "2026-08-20"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554975,
+      "home": "Fluminense",
+      "away": "Clube do Remo",
+      "utc": "2026-08-22T19:00:00Z",
+      "market": "dog15",
+      "label": "Clube do Remo +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6737,
+      "fair_odds": 1.48,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     },
+     {
+      "match_id": 554976,
+      "home": "Internacional",
+      "away": "Mineiro",
+      "utc": "2026-08-22T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6997,
+      "fair_odds": 1.43,
+      "league": "bsa",
+      "score": "0-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4714,
+      "fair_odds": 2.12,
+      "status": "lost"
+     }
+    },
+    "date": "2026-08-22"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554971,
+      "home": "Bragantino",
+      "away": "Grêmio",
+      "utc": "2026-08-23T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7032,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "lost"
+     },
+     {
+      "match_id": 554979,
+      "home": "Vitória",
+      "away": "Bahia",
+      "utc": "2026-08-23T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7104,
+      "fair_odds": 1.41,
+      "league": "bsa",
+      "score": "0-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4996,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-08-23"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554985,
+      "home": "Grêmio",
+      "away": "Chapecoense",
+      "utc": "2026-08-30T21:30:00Z",
+      "market": "dog15",
+      "label": "Chapecoense +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6942,
+      "fair_odds": 1.44,
+      "league": "bsa",
+      "score": "3-1",
+      "status": "lost"
+     },
+     {
+      "match_id": 554986,
+      "home": "Mirassol",
+      "away": "Palmeiras",
+      "utc": "2026-08-30T21:30:00Z",
+      "market": "dog15",
+      "label": "Mirassol +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7189,
+      "fair_odds": 1.39,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4991,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-08-30"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554991,
+      "home": "Bragantino",
+      "away": "Bahia",
+      "utc": "2026-09-05T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.717,
+      "fair_odds": 1.39,
+      "league": "bsa",
+      "score": "2-3",
+      "status": "won"
+     },
+     {
+      "match_id": 554998,
+      "home": "São Paulo",
+      "away": "Mineiro",
+      "utc": "2026-09-05T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7034,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5043,
+      "fair_odds": 1.98,
+      "status": "won"
+     }
+    },
+    "date": "2026-09-05"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554993,
+      "home": "Coritiba",
+      "away": "Mirassol",
+      "utc": "2026-09-06T14:00:00Z",
+      "market": "dog15",
+      "label": "Mirassol +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.705,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "won"
+     },
+     {
+      "match_id": 554990,
+      "home": "Botafogo",
+      "away": "Palmeiras",
+      "utc": "2026-09-06T21:30:00Z",
+      "market": "fav_dc",
+      "label": "Palmeiras win or draw",
+      "side": "away",
+      "model_prob": 0.7096,
+      "fair_odds": 1.41,
+      "league": "bsa",
+      "score": "0-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5003,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-09-06"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561823,
+      "home": "Watford",
+      "away": "Preston NE",
+      "utc": "2026-09-08T18:45:00Z",
+      "market": "fav_dc",
+      "label": "Watford win or draw",
+      "side": "home",
+      "model_prob": 0.7749,
+      "fair_odds": 1.29,
+      "league": "champ",
+      "score": "2-1",
+      "status": "won"
+     },
+     {
+      "match_id": 561830,
+      "home": "Wrexham",
+      "away": "Burnley",
+      "utc": "2026-09-08T18:45:00Z",
+      "market": "dog15",
+      "label": "Burnley +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6463,
+      "fair_odds": 1.55,
+      "league": "champ",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5008,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-09-08"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 557183,
+      "home": "Fluminense",
+      "away": "Platense",
+      "utc": "2026-09-08T22:00:00Z",
+      "market": "dog15",
+      "label": "Platense +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7096,
+      "fair_odds": 1.41,
+      "league": "cli",
+      "score": "2-0",
+      "status": "lost"
+     },
+     {
+      "match_id": 561831,
+      "home": "Charlton",
+      "away": "QPR",
+      "utc": "2026-09-09T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7248,
+      "fair_odds": 1.38,
+      "league": "champ",
+      "score": "0-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5143,
+      "fair_odds": 1.94,
+      "status": "lost"
+     }
+    },
+    "date": "2026-09-09"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 576252,
+      "home": "Independiente",
+      "away": "Flamengo",
+      "utc": "2026-09-11T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7374,
+      "fair_odds": 1.36,
+      "league": "cli",
+      "score": "0-2",
+      "status": "won"
+     },
+     {
+      "match_id": 561842,
+      "home": "West Ham",
+      "away": "Wrexham",
+      "utc": "2026-09-11T19:00:00Z",
+      "market": "fav_dc",
+      "label": "West Ham win or draw",
+      "side": "home",
+      "model_prob": 0.7183,
+      "fair_odds": 1.39,
+      "league": "champ",
+      "score": "6-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5297,
+      "fair_odds": 1.89,
+      "status": "won"
+     }
+    },
+    "date": "2026-09-11"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561843,
+      "home": "Middlesbrough",
+      "away": "Norwich",
+      "utc": "2026-09-12T14:00:00Z",
+      "market": "dog15",
+      "label": "Norwich +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7233,
+      "fair_odds": 1.38,
+      "league": "champ",
+      "score": "4-3",
+      "status": "won"
+     },
+     {
+      "match_id": 555008,
+      "home": "Palmeiras",
+      "away": "São Paulo",
+      "utc": "2026-09-12T21:30:00Z",
+      "market": "dog15",
+      "label": "São Paulo +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6914,
+      "fair_odds": 1.45,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5001,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-09-12"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 558894,
+      "home": "Excelsior",
+      "away": "Utrecht",
+      "utc": "2026-09-13T10:15:00Z",
+      "market": "dog15",
+      "label": "Utrecht +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7,
+      "fair_odds": 1.43,
+      "league": "nl",
+      "score": "1-2",
+      "status": "won"
+     },
+     {
+      "match_id": 567310,
+      "home": "Arouca",
+      "away": "Santa Clara",
+      "utc": "2026-09-13T17:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7147,
+      "fair_odds": 1.4,
+      "league": "ppl",
+      "score": "1-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5003,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-09-13"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 567303,
+      "home": "Rio Ave",
+      "away": "Amadora",
+      "utc": "2026-09-14T17:45:00Z",
+      "market": "dog15",
+      "label": "Rio Ave +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.6313,
+      "fair_odds": 1.58,
+      "league": "ppl",
+      "score": "3-3",
+      "status": "won"
+     },
+     {
+      "match_id": 567302,
+      "home": "Moreirense",
+      "away": "Marítimo",
+      "utc": "2026-09-14T19:15:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.8146,
+      "fair_odds": 1.23,
+      "league": "ppl",
+      "score": "3-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5143,
+      "fair_odds": 1.94,
+      "status": "won"
+     }
+    },
+    "date": "2026-09-14"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561825,
+      "home": "Middlesbrough",
+      "away": "Millwall",
+      "utc": "2026-09-15T18:45:00Z",
+      "market": "dog15",
+      "label": "Millwall +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6644,
+      "fair_odds": 1.51,
+      "league": "champ",
+      "score": "2-2",
+      "status": "won"
+     },
+     {
+      "match_id": 561828,
+      "home": "Bristol City",
+      "away": "Lincoln City",
+      "utc": "2026-09-15T18:45:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.752,
+      "fair_odds": 1.33,
+      "league": "champ",
+      "score": "0-1",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4996,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-09-15"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 564679,
+      "home": "Deportivo",
+      "away": "Sevilla FC",
+      "utc": "2026-09-16T17:00:00Z",
+      "market": "dog15",
+      "label": "Sevilla FC +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.771,
+      "fair_odds": 1.3,
+      "league": "laliga",
+      "score": "0-1",
+      "status": "won"
+     },
+     {
+      "match_id": 564684,
+      "home": "Atleti",
+      "away": "Osasuna",
+      "utc": "2026-09-16T17:00:00Z",
+      "market": "dog15",
+      "label": "Osasuna +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6538,
+      "fair_odds": 1.53,
+      "league": "laliga",
+      "score": "4-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5041,
+      "fair_odds": 1.98,
+      "status": "lost"
+     }
+    },
+    "date": "2026-09-16"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 576250,
+      "home": "LDU de Quito",
+      "away": "Palmeiras",
+      "utc": "2026-09-16T22:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.72,
+      "fair_odds": 1.39,
+      "league": "cli",
+      "score": "6-6",
+      "status": "won"
+     },
+     {
+      "match_id": 564686,
+      "home": "Real Betis",
+      "away": "Getafe",
+      "utc": "2026-09-17T17:00:00Z",
+      "market": "dog15",
+      "label": "Getafe +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7033,
+      "fair_odds": 1.42,
+      "league": "laliga",
+      "score": "1-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5064,
+      "fair_odds": 1.97,
+      "status": "won"
+     }
+    },
+    "date": "2026-09-17"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 576248,
+      "home": "Flamengo",
+      "away": "Independiente",
+      "utc": "2026-09-18T00:30:00Z",
+      "market": "dog15",
+      "label": "Independiente +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6608,
+      "fair_odds": 1.51,
+      "league": "cli",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 561845,
+      "home": "Bristol City",
+      "away": "Watford",
+      "utc": "2026-09-18T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7657,
+      "fair_odds": 1.31,
+      "league": "champ",
+      "score": "1-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.506,
+      "fair_odds": 1.98,
+      "status": "lost"
+     }
+    },
+    "date": "2026-09-18"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561847,
+      "home": "Stoke",
+      "away": "Sheffield Utd",
+      "utc": "2026-09-19T11:30:00Z",
+      "market": "dog15",
+      "label": "Sheffield Utd +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7266,
+      "fair_odds": 1.38,
+      "league": "champ",
+      "score": "2-1",
+      "status": "won"
+     },
+     {
+      "match_id": 561852,
+      "home": "Cardiff",
+      "away": "Charlton",
+      "utc": "2026-09-19T11:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6873,
+      "fair_odds": 1.45,
+      "league": "champ",
+      "score": "3-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4994,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-09-19"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 564696,
+      "home": "Villarreal",
+      "away": "Levante",
+      "utc": "2026-09-20T16:30:00Z",
+      "market": "dog15",
+      "label": "Levante +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7142,
+      "fair_odds": 1.4,
+      "league": "laliga",
+      "score": "3-1",
+      "status": "lost"
+     },
+     {
+      "match_id": 555012,
+      "home": "Corinthians",
+      "away": "Fluminense",
+      "utc": "2026-09-20T19:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7004,
+      "fair_odds": 1.43,
+      "league": "bsa",
+      "score": "1-3",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5002,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-09-20"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 554948,
+      "home": "São Paulo",
+      "away": "Santos",
+      "utc": "2026-10-02T23:00:00Z",
+      "market": "fav_dc",
+      "label": "São Paulo win or draw",
+      "side": "home",
+      "model_prob": 0.726,
+      "fair_odds": 1.38,
+      "league": "bsa",
+      "score": "1-2",
+      "status": "lost"
+     },
+     {
+      "match_id": 554940,
+      "home": "Mineiro",
+      "away": "Bragantino",
+      "utc": "2026-10-03T21:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7076,
+      "fair_odds": 1.41,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5137,
+      "fair_odds": 1.95,
+      "status": "lost"
+     }
+    },
+    "date": "2026-10-03"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 555022,
+      "home": "Bragantino",
+      "away": "Mirassol",
+      "utc": "2026-10-07T22:30:00Z",
+      "market": "fav_dc",
+      "label": "Bragantino win or draw",
+      "side": "home",
+      "model_prob": 0.7738,
+      "fair_odds": 1.29,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 555025,
+      "home": "Internacional",
+      "away": "Corinthians",
+      "utc": "2026-10-07T22:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6474,
+      "fair_odds": 1.54,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.501,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-10-08"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561862,
+      "home": "West Ham",
+      "away": "QPR",
+      "utc": "2026-10-09T19:00:00Z",
+      "market": "dog15",
+      "label": "QPR +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6758,
+      "fair_odds": 1.48,
+      "league": "champ",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 567326,
+      "home": "Braga",
+      "away": "Sporting CP",
+      "utc": "2026-10-09T19:15:00Z",
+      "market": "dog15",
+      "label": "Braga +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7417,
+      "fair_odds": 1.35,
+      "league": "ppl",
+      "score": "1-3",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5012,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-10-09"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 559674,
+      "home": "Lille",
+      "away": "Le Havre",
+      "utc": "2026-10-10T15:15:00Z",
+      "market": "dog15",
+      "label": "Le Havre +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.711,
+      "fair_odds": 1.41,
+      "league": "ligue1",
+      "score": "1-0",
+      "status": "won"
+     },
+     {
+      "match_id": 559672,
+      "home": "PSG",
+      "away": "Le Mans",
+      "utc": "2026-10-10T18:45:00Z",
+      "market": "dog15",
+      "label": "Le Mans +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7041,
+      "fair_odds": 1.42,
+      "league": "ligue1",
+      "score": "3-1",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5006,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-10-10"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 558581,
+      "home": "Lecce",
+      "away": "Bologna",
+      "utc": "2026-10-11T13:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7395,
+      "fair_odds": 1.35,
+      "league": "seriea",
+      "score": "1-2",
+      "status": "won"
+     },
+     {
+      "match_id": 555037,
+      "home": "Palmeiras",
+      "away": "Corinthians",
+      "utc": "2026-10-11T20:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6771,
+      "fair_odds": 1.48,
+      "league": "bsa",
+      "score": "4-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5007,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-10-11"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 555031,
+      "home": "Bahia",
+      "away": "Mirassol",
+      "utc": "2026-10-11T22:30:00Z",
+      "market": "dog15",
+      "label": "Mirassol +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6795,
+      "fair_odds": 1.47,
+      "league": "bsa",
+      "score": "1-0",
+      "status": "won"
+     },
+     {
+      "match_id": 567325,
+      "home": "Famalicão",
+      "away": "Alverca",
+      "utc": "2026-10-12T19:15:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7511,
+      "fair_odds": 1.33,
+      "league": "ppl",
+      "score": "1-4",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5104,
+      "fair_odds": 1.96,
+      "status": "won"
+     }
+    },
+    "date": "2026-10-12"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561873,
+      "home": "Burnley",
+      "away": "Charlton",
+      "utc": "2026-10-13T18:45:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7671,
+      "fair_odds": 1.3,
+      "league": "champ",
+      "score": "2-2",
+      "status": "won"
+     },
+     {
+      "match_id": 561875,
+      "home": "Birmingham",
+      "away": "Preston NE",
+      "utc": "2026-10-13T19:00:00Z",
+      "market": "dog15",
+      "label": "Preston NE +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6502,
+      "fair_odds": 1.54,
+      "league": "champ",
+      "score": "4-0",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4988,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-10-13"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561877,
+      "home": "Portsmouth",
+      "away": "Sheffield Utd",
+      "utc": "2026-10-14T18:45:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7432,
+      "fair_odds": 1.35,
+      "league": "champ",
+      "score": "3-2",
+      "status": "won"
+     },
+     {
+      "match_id": 561880,
+      "home": "QPR",
+      "away": "Derby County",
+      "utc": "2026-10-14T18:45:00Z",
+      "market": "dog15",
+      "label": "Derby County +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7036,
+      "fair_odds": 1.42,
+      "league": "champ",
+      "score": "4-1",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5229,
+      "fair_odds": 1.91,
+      "status": "lost"
+     }
+    },
+    "date": "2026-10-14"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 558872,
+      "home": "Heerenveen",
+      "away": "Excelsior",
+      "utc": "2026-10-16T18:00:00Z",
+      "market": "fav_dc",
+      "label": "Excelsior win or draw",
+      "side": "away",
+      "model_prob": 0.6952,
+      "fair_odds": 1.44,
+      "league": "nl",
+      "score": "4-0",
+      "status": "lost"
+     },
+     {
+      "match_id": 559661,
+      "home": "Le Mans",
+      "away": "Toulouse",
+      "utc": "2026-10-16T18:45:00Z",
+      "market": "dog15",
+      "label": "Toulouse +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.718,
+      "fair_odds": 1.39,
+      "league": "ligue1",
+      "score": "0-3",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4992,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-10-16"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 555047,
+      "home": "Mirassol",
+      "away": "Internacional",
+      "utc": "2026-10-16T23:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7075,
+      "fair_odds": 1.41,
+      "league": "bsa",
+      "score": "2-0",
+      "status": "won"
+     },
+     {
+      "match_id": 565824,
+      "home": "Elversberg",
+      "away": "Augsburg",
+      "utc": "2026-10-17T13:30:00Z",
+      "market": "fav_dc",
+      "label": "Elversberg win or draw",
+      "side": "home",
+      "model_prob": 0.7081,
+      "fair_odds": 1.41,
+      "league": "bundesliga",
+      "score": "4-3",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.501,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-10-17"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 558574,
+      "home": "Udinese",
+      "away": "Lecce",
+      "utc": "2026-10-18T10:30:00Z",
+      "market": "dog15",
+      "label": "Lecce +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.6997,
+      "fair_odds": 1.43,
+      "league": "seriea",
+      "score": "0-3",
+      "status": "won"
+     },
+     {
+      "match_id": 558864,
+      "home": "Groningen",
+      "away": "Ajax",
+      "utc": "2026-10-18T14:45:00Z",
+      "market": "fav_dc",
+      "label": "Ajax win or draw",
+      "side": "away",
+      "model_prob": 0.7148,
+      "fair_odds": 1.4,
+      "league": "nl",
+      "score": "2-5",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5001,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-10-18"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 558576,
+      "home": "Monza",
+      "away": "Cagliari",
+      "utc": "2026-10-19T16:30:00Z",
+      "market": "dog15",
+      "label": "Monza +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7698,
+      "fair_odds": 1.3,
+      "league": "seriea",
+      "score": "4-0",
+      "status": "won"
+     },
+     {
+      "match_id": 567271,
+      "home": "Braga",
+      "away": "Gil Vicente",
+      "utc": "2026-10-19T19:15:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.645,
+      "fair_odds": 1.55,
+      "league": "ppl",
+      "score": "1-2",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4965,
+      "fair_odds": 2.01,
+      "status": "won"
+     }
+    },
+    "date": "2026-10-19"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 555044,
+      "home": "Corinthians",
+      "away": "Vitória",
+      "utc": "2026-10-19T23:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.702,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 561826,
+      "home": "Wolverhampton",
+      "away": "Portsmouth",
+      "utc": "2026-10-20T18:45:00Z",
+      "market": "dog15",
+      "label": "Portsmouth +1.5 handicap",
+      "side": "away",
+      "model_prob": 0.7233,
+      "fair_odds": 1.38,
+      "league": "champ",
+      "score": "1-1",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5078,
+      "fair_odds": 1.97,
+      "status": "won"
+     }
+    },
+    "date": "2026-10-20"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 576425,
+      "home": "Flamengo",
+      "away": "Estudiantes LP",
+      "utc": "2026-10-23T00:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.6272,
+      "fair_odds": 1.59,
+      "league": "cli",
+      "score": "2-3",
+      "status": "won"
+     },
+     {
+      "match_id": 561894,
+      "home": "Bolton",
+      "away": "Middlesbrough",
+      "utc": "2026-10-23T19:00:00Z",
+      "market": "dog15",
+      "label": "Bolton +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7962,
+      "fair_odds": 1.26,
+      "league": "champ",
+      "score": "1-5",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4994,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-10-23"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561898,
+      "home": "Preston NE",
+      "away": "West Brom",
+      "utc": "2026-10-24T14:00:00Z",
+      "market": "dog15",
+      "label": "Preston NE +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7091,
+      "fair_odds": 1.41,
+      "league": "champ",
+      "score": "1-1",
+      "status": "won"
+     },
+     {
+      "match_id": 567335,
+      "home": "Gil Vicente",
+      "away": "Porto",
+      "utc": "2026-10-24T19:30:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.7062,
+      "fair_odds": 1.42,
+      "league": "ppl",
+      "score": "0-1",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5008,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-10-24"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 555050,
+      "home": "Chapecoense",
+      "away": "Fluminense",
+      "utc": "2026-10-24T22:30:00Z",
+      "market": "dog15",
+      "label": "Chapecoense +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7054,
+      "fair_odds": 1.42,
+      "league": "bsa",
+      "score": "2-1",
+      "status": "won"
+     },
+     {
+      "match_id": 560612,
+      "home": "Liverpool",
+      "away": "Brighton Hove",
+      "utc": "2026-10-25T14:00:00Z",
+      "market": "dog15",
+      "label": "Liverpool +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7083,
+      "fair_odds": 1.41,
+      "league": "epl",
+      "score": "2-0",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.4996,
+      "fair_odds": 2.0,
+      "status": "won"
+     }
+    },
+    "date": "2026-10-25"
+   },
    {
     "legs": [
      {
@@ -1070,6 +4408,88 @@
      }
     },
     "date": "2026-11-25"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 558820,
+      "home": "Groningen",
+      "away": "Willem II",
+      "utc": "2026-11-27T19:00:00Z",
+      "market": "fav_win",
+      "label": "Groningen to win",
+      "side": "home",
+      "model_prob": 0.6642,
+      "fair_odds": 1.51,
+      "league": "nl",
+      "score": "1-1",
+      "status": "lost"
+     },
+     {
+      "match_id": 564765,
+      "home": "Levante",
+      "away": "Santander",
+      "utc": "2026-11-27T20:00:00Z",
+      "market": "fav_dc",
+      "label": "Levante win or draw",
+      "side": "home",
+      "model_prob": 0.7581,
+      "fair_odds": 1.32,
+      "league": "laliga",
+      "score": "1-3",
+      "status": "lost"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5035,
+      "fair_odds": 1.99,
+      "status": "lost"
+     }
+    },
+    "date": "2026-11-27"
+   },
+   {
+    "legs": [
+     {
+      "match_id": 561971,
+      "home": "Derby County",
+      "away": "Watford",
+      "utc": "2026-11-28T15:00:00Z",
+      "market": "over15",
+      "label": "Over 1.5 goals",
+      "side": null,
+      "model_prob": 0.708,
+      "fair_odds": 1.41,
+      "league": "champ",
+      "score": "0-0",
+      "status": "lost"
+     },
+     {
+      "match_id": 564759,
+      "home": "Elche",
+      "away": "Atleti",
+      "utc": "2026-11-28T17:30:00Z",
+      "market": "dog15",
+      "label": "Elche +1.5 handicap",
+      "side": "home",
+      "model_prob": 0.7068,
+      "fair_odds": 1.41,
+      "league": "laliga",
+      "score": "2-3",
+      "status": "won"
+     }
+    ],
+    "tickets": {
+     "top2": {
+      "legs": 2,
+      "model_prob": 0.5004,
+      "fair_odds": 2.0,
+      "status": "lost"
+     }
+    },
+    "date": "2026-11-28"
    }
   ],
   "rules": {
