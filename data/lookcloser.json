@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:36:33Z",
+ "updated": "2026-11-29T15:09:56Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -703,7 +703,10 @@
     "High risk"
    ],
    "assessed_at": "2026-11-28T08:52:22Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–0"
   },
   {
    "lg": "nl",
@@ -729,7 +732,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -755,7 +758,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ligue1",
@@ -782,7 +785,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -808,7 +811,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -834,7 +837,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "bundesliga",
@@ -860,7 +863,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -882,7 +885,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -894,7 +897,7 @@
    "dog_name": "Zwolle",
    "fav_side": "away",
    "fp": 62,
-   "dp": 18,
+   "dp": 17,
    "d": 21,
    "s": 8,
    "why": [
@@ -910,7 +913,7 @@
     "sf"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -937,7 +940,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -949,16 +952,16 @@
    "fav_name": "Hoffenheim",
    "dog_name": "Augsburg",
    "fav_side": "home",
-   "fp": 54,
-   "dp": 25,
-   "d": 20,
+   "fp": 50,
+   "dp": 29,
+   "d": 21,
    "s": 5,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
     "📌 <b>Favourite keeps conceding:</b> Hoffenheim have conceded in 9 of 10 games (1 clean sheet), even in 3 of their 4 wins. A usual team in this league concedes in about 75%; this matters for handicap and win-to-nil bets.",
-    "⚠ <b>Table disagrees:</b> Hoffenheim sit 15th, below Augsburg (14th).",
+    "⚠ <b>Table disagrees:</b> Hoffenheim sit 11th, below Augsburg (10th).",
     "📌 <b>Underdog keeps scoring:</b> Augsburg have scored in 10 of 10 games this season, including 4 of their 4 defeats. A usual team in this league scores in about 75%."
    ],
    "tags": [
@@ -966,7 +969,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -978,9 +981,9 @@
    "fav_name": "Arsenal",
    "dog_name": "Man City",
    "fav_side": "home",
-   "fp": 53,
+   "fp": 54,
    "dp": 21,
-   "d": 25,
+   "d": 26,
    "s": 5,
    "why": [
     "Strong underdog away"
@@ -994,7 +997,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1020,7 +1023,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1042,7 +1045,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1054,8 +1057,8 @@
    "fav_name": "Dortmund",
    "dog_name": "Leverkusen",
    "fav_side": "home",
-   "fp": 59,
-   "dp": 19,
+   "fp": 58,
+   "dp": 20,
    "d": 22,
    "s": 1,
    "why": [
@@ -1068,7 +1071,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1090,7 +1093,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1112,7 +1115,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1138,7 +1141,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1150,7 +1153,7 @@
    "fav_name": "Real Sociedad",
    "dog_name": "Sevilla FC",
    "fav_side": "home",
-   "fp": 46,
+   "fp": 45,
    "dp": 31,
    "d": 23,
    "s": 3,
@@ -1166,7 +1169,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1194,7 +1197,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1216,7 +1219,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1244,7 +1247,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1266,7 +1269,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1286,7 +1289,7 @@
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Espanyol have won 1 of 6 home games (17%); in this league home teams win about 43%.",
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Espanyol have won 1 of 6 home games (17%); in this league home teams win about 42%.",
     "ℹ <b>Shock on record:</b> Getafe beat Santander 1–0 at home (they sit #6) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
@@ -1294,7 +1297,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1316,7 +1319,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1338,7 +1341,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -1350,23 +1353,21 @@
    "fav_name": "Coventry City",
    "dog_name": "Ipswich Town",
    "fav_side": "home",
-   "fp": 46,
-   "dp": 31,
+   "fp": 48,
+   "dp": 29,
    "d": 23,
-   "s": 4,
+   "s": 2,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Leaky defence:</b> Coventry City have conceded 2.2 a game over their last 6; the league average is 1.4.",
-    "📌 <b>Favourite keeps conceding:</b> Coventry City have conceded in 11 of 12 games (1 clean sheet), even in 3 of their 4 wins. A usual team in this league concedes in about 71%; this matters for handicap and win-to-nil bets.",
-    "⚠ <b>Table disagrees:</b> Coventry City sit 16th, below Ipswich Town (15th)."
+    "📌 <b>Favourite keeps conceding:</b> Coventry City have conceded in 10 of 11 games (1 clean sheet), even in 3 of their 4 wins. A usual team in this league concedes in about 71%; this matters for handicap and win-to-nil bets."
    ],
    "tags": [
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   }
  ]

@@ -4909,8 +4909,8 @@
   "fair_odds": 1.21,
   "odds": null,
   "created_at": "2026-11-25T13:07:48Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-1"
  },
  {
   "id": "laliga:564761:dog15",
@@ -4926,8 +4926,8 @@
   "fair_odds": 1.26,
   "odds": null,
   "created_at": "2026-11-25T13:07:48Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-2"
  },
  {
   "id": "seriea:558517:over15",
@@ -4977,8 +4977,8 @@
   "fair_odds": 1.16,
   "odds": null,
   "created_at": "2026-11-25T13:07:48Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-0"
  },
  {
   "id": "nl:558827:over15",
@@ -4994,8 +4994,8 @@
   "fair_odds": 1.09,
   "odds": null,
   "created_at": "2026-11-25T13:07:48Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-4"
  },
  {
   "id": "epl:560657:dog15",
@@ -5759,6 +5759,23 @@
   "fair_odds": 1.27,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "epl:560667:dog15",
+  "league": "epl",
+  "match_id": 560667,
+  "utc": "2026-12-02T20:15:00Z",
+  "home": "Brentford",
+  "away": "Arsenal",
+  "market": "dog15",
+  "label": "Underdog +1.5 handicap",
+  "side": "away",
+  "model_prob": 0.794,
+  "fair_odds": 1.26,
+  "odds": null,
+  "created_at": "2026-11-29T15:09:36Z",
   "won": null,
   "score": null
  }

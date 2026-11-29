@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:36:33Z",
+ "updated": "2026-11-29T15:09:56Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -41,7 +41,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -74,7 +74,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ligue1",
@@ -112,7 +112,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -145,7 +145,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -175,7 +175,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "bundesliga",
@@ -211,7 +211,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -273,7 +273,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -282,7 +282,7 @@
    "home_name": "Zwolle",
    "away_name": "AZ",
    "gl": {
-    "s": 2,
+    "s": 1,
     "lines": [
      "⚠ <b>Still:</b> AZ scored in only 3 of their last 6; Under 2.5 happens 34% of the time."
     ],
@@ -302,7 +302,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -335,7 +335,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -348,7 +348,7 @@
     "s": 4,
     "lines": [
      "⚽ <b>Over 2.5 habit:</b> 80% of Hoffenheim’s games and 90% of Augsburg’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 23% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 22% of the time."
     ],
     "tags": [
      "hs"
@@ -357,9 +357,9 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 77,
-    "bt": 74,
-    "xg": "4.0",
+    "o25": 78,
+    "bt": 76,
+    "xg": "4.1",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -368,7 +368,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -404,7 +404,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -427,8 +427,8 @@
     "dp": null,
     "d": null,
     "o25": 63,
-    "bt": 60,
-    "xg": "3.2",
+    "bt": 61,
+    "xg": "3.3",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -437,7 +437,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -472,7 +472,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -487,7 +487,7 @@
      "⚽ <b>Both keep scoring:</b> Real Sociedad in 6 of their last 6, Sevilla FC in 5 of 6.",
      "⚽ <b>Both leaky:</b> Real Sociedad concede 1.7 and Sevilla FC 1.8 a game over their last 6.",
      "⚽ <b>High-scoring form:</b> their recent games average 3.6 goals (league 2.9).",
-     "⚠ <b>Still:</b> Under 2.5 happens 31% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
     ],
     "tags": [
      "bl",
@@ -498,7 +498,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 69,
+    "o25": 68,
     "bt": 69,
     "xg": "3.5",
     "u25": null,
@@ -509,7 +509,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -544,7 +544,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -580,7 +580,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -615,7 +615,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -650,7 +650,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   },
   {
@@ -660,23 +660,25 @@
    "home_name": "Coventry City",
    "away_name": "Ipswich Town",
    "gl": {
-    "s": 8,
+    "s": 10,
     "lines": [
-     "⚽ <b>Both leaky:</b> Coventry City concede 2.2 and Ipswich Town 2.0 a game over their last 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 3.4 goals (league 2.8).",
-     "⚽ <b>Over 2.5 habit:</b> 67% of Coventry City’s games and 67% of Ipswich Town’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 31% of the time."
+     "⚽ <b>Both keep scoring:</b> Coventry City in 5 of their last 6, Ipswich Town in 5 of 6.",
+     "⚽ <b>Both leaky:</b> Coventry City concede 1.8 and Ipswich Town 1.8 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.5 goals (league 2.8).",
+     "⚽ <b>Over 2.5 habit:</b> 64% of Coventry City’s games and 64% of Ipswich Town’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 33% of the time."
     ],
     "tags": [
      "bl",
+     "bs",
      "hs"
     ],
-    "theme": "Both leaky",
+    "theme": "Both leaky, both scoring",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 69,
-    "bt": 69,
+    "o25": 67,
+    "bt": 68,
     "xg": "3.5",
     "u25": null,
     "nb": null,
@@ -686,7 +688,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T11:36:33Z",
+   "assessed_at": "2026-11-29T15:09:56Z",
    "final": false
   }
  ]
