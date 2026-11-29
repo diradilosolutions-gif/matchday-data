@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:09:56Z",
+ "updated": "2026-11-29T21:44:57Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -41,7 +41,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "nl",
@@ -74,7 +77,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "1–2",
+   "total": 3
   },
   {
    "lg": "ligue1",
@@ -112,7 +118,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–2",
+   "total": 2
   },
   {
    "lg": "seriea",
@@ -145,7 +154,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "0–0",
+   "total": 0
   },
   {
    "lg": "epl",
@@ -175,7 +187,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–1",
+   "total": 1
   },
   {
    "lg": "bundesliga",
@@ -211,7 +226,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "2–2",
+   "total": 4
   },
   {
    "lg": "laliga",
@@ -273,7 +291,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "1–5",
+   "total": 6
   },
   {
    "lg": "nl",
@@ -303,7 +324,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "ligue1",
@@ -336,7 +360,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "3–2",
+   "total": 5
   },
   {
    "lg": "bundesliga",
@@ -369,7 +396,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "0–4",
+   "total": 4
   },
   {
    "lg": "seriea",
@@ -405,7 +435,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "4–0",
+   "total": 4
   },
   {
    "lg": "bundesliga",
@@ -438,7 +471,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "1–2",
+   "total": 3
   },
   {
    "lg": "nl",
@@ -473,7 +509,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "0–1",
+   "total": 1
   },
   {
    "lg": "laliga",
@@ -510,7 +549,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -545,7 +584,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -580,7 +619,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   },
   {
@@ -615,7 +654,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   },
   {
@@ -640,7 +679,7 @@
     "dp": null,
     "d": null,
     "o25": 63,
-    "bt": 63,
+    "bt": 62,
     "xg": "3.3",
     "u25": null,
     "nb": null,
@@ -650,7 +689,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   },
   {
@@ -660,25 +699,23 @@
    "home_name": "Coventry City",
    "away_name": "Ipswich Town",
    "gl": {
-    "s": 10,
+    "s": 8,
     "lines": [
-     "⚽ <b>Both keep scoring:</b> Coventry City in 5 of their last 6, Ipswich Town in 5 of 6.",
-     "⚽ <b>Both leaky:</b> Coventry City concede 1.8 and Ipswich Town 1.8 a game over their last 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 3.5 goals (league 2.8).",
-     "⚽ <b>Over 2.5 habit:</b> 64% of Coventry City’s games and 64% of Ipswich Town’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 33% of the time."
+     "⚽ <b>Both leaky:</b> Coventry City concede 2.2 and Ipswich Town 2.0 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.4 goals (league 2.8).",
+     "⚽ <b>Over 2.5 habit:</b> 67% of Coventry City’s games and 67% of Ipswich Town’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
     ],
     "tags": [
      "bl",
-     "bs",
      "hs"
     ],
-    "theme": "Both leaky, both scoring",
+    "theme": "Both leaky",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 67,
-    "bt": 68,
+    "o25": 68,
+    "bt": 69,
     "xg": "3.5",
     "u25": null,
     "nb": null,
@@ -688,7 +725,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   }
  ]

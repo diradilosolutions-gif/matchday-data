@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:09:56Z",
+ "updated": "2026-11-29T21:44:57Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -732,7 +732,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "1–2"
   },
   {
    "lg": "nl",
@@ -758,7 +761,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "ligue1",
@@ -785,7 +791,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "0–2"
   },
   {
    "lg": "seriea",
@@ -811,7 +820,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "0–0"
   },
   {
    "lg": "epl",
@@ -837,7 +849,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–1"
   },
   {
    "lg": "bundesliga",
@@ -863,7 +878,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "2–2"
   },
   {
    "lg": "laliga",
@@ -885,7 +903,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T11:36:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "1–5"
   },
   {
    "lg": "nl",
@@ -914,7 +935,10 @@
    ],
    "theme": "Giant-killers",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "ligue1",
@@ -941,7 +965,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–2"
   },
   {
    "lg": "bundesliga",
@@ -970,7 +997,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–4"
   },
   {
    "lg": "epl",
@@ -998,7 +1028,10 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "2–2"
   },
   {
    "lg": "seriea",
@@ -1024,7 +1057,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "4–0"
   },
   {
    "lg": "ppl",
@@ -1046,7 +1082,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "4–1"
   },
   {
    "lg": "bundesliga",
@@ -1072,7 +1111,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "1–2"
   },
   {
    "lg": "nl",
@@ -1094,7 +1136,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "0–1"
   },
   {
    "lg": "bsa",
@@ -1116,7 +1161,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "2–2"
   },
   {
    "lg": "ligue1",
@@ -1142,7 +1190,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -1170,7 +1218,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -1198,7 +1246,7 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "bsa",
@@ -1220,7 +1268,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "bsa",
@@ -1239,7 +1287,7 @@
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Drops points against weaker teams:</b> Mineiro have taken 22 of 48 points (1.4 a game) against sides 6+ places below them, e.g. D 0–0 at Mirassol, D 1–1 v Corinthians.",
+    "🚩 <b>Main concern</b> · <b>Drops points against weaker teams:</b> Mineiro have taken 19 of 42 points (1.4 a game) against sides 6+ places below them, e.g. D 0–0 at Mirassol, D 1–1 v Corinthians.",
     "⚠ <b>Match-up favours the underdog:</b> Mineiro: no edges · Vasco da Gama: 1 moderate.",
     "⚠ <b>Struggling to score:</b> Mineiro failed to score in 3 of their last 6."
    ],
@@ -1247,7 +1295,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   },
   {
@@ -1259,9 +1307,9 @@
    "fav_name": "Milan",
    "dog_name": "Cagliari",
    "fav_side": "away",
-   "fp": 52,
-   "dp": 23,
-   "d": 25,
+   "fp": 50,
+   "dp": 25,
+   "d": 26,
    "s": 0,
    "why": [
     "Underdog case"
@@ -1269,7 +1317,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   },
   {
@@ -1281,8 +1329,8 @@
    "fav_name": "Espanyol",
    "dog_name": "Getafe",
    "fav_side": "home",
-   "fp": 52,
-   "dp": 19,
+   "fp": 51,
+   "dp": 20,
    "d": 29,
    "s": 4,
    "why": [
@@ -1297,7 +1345,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   },
   {
@@ -1309,8 +1357,8 @@
    "fav_name": "SL Benfica",
    "dog_name": "Famalicão",
    "fav_side": "home",
-   "fp": 54,
-   "dp": 23,
+   "fp": 55,
+   "dp": 22,
    "d": 23,
    "s": 0,
    "why": [
@@ -1319,7 +1367,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   },
   {
@@ -1331,8 +1379,8 @@
    "fav_name": "Braga",
    "dog_name": "Casa Pia",
    "fav_side": "away",
-   "fp": 53,
-   "dp": 19,
+   "fp": 52,
+   "dp": 20,
    "d": 28,
    "s": 0,
    "why": [
@@ -1341,7 +1389,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T15:09:56Z",
+   "assessed_at": "2026-11-29T21:44:57Z",
    "final": false
   },
   {
