@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:37:15Z",
+ "updated": "2026-11-29T05:49:25Z",
  "rules": {
   "legs": 2,
   "target_odds": 2.0,
@@ -33,8 +33,8 @@
      "model_prob": 0.707,
      "fair_odds": 1.41,
      "league": "champ",
-     "status": "pending",
-     "score": null
+     "status": "won",
+     "score": "1-1"
     },
     {
      "match_id": 561971,
@@ -115,44 +115,73 @@
   }
  },
  "preview": {
-  "2026-11-28": null,
   "2026-11-29": {
    "legs": [
     {
-     "match_id": 559618,
-     "home": "Toulouse",
-     "away": "Stade Rennais",
-     "utc": "2026-11-29T16:15:00Z",
-     "market": "fav_dc",
-     "label": "Toulouse win or draw",
+     "match_id": 558821,
+     "home": "Sittard",
+     "away": "Heerenveen",
+     "utc": "2026-11-29T13:30:00Z",
+     "market": "dog15",
+     "label": "Sittard +1.5 handicap",
      "side": "home",
-     "model_prob": 0.703,
+     "model_prob": 0.706,
      "fair_odds": 1.42,
-     "league": "ligue1",
-     "status": "pending",
-     "score": null
+     "league": "nl"
     },
     {
-     "match_id": 555106,
-     "home": "Internacional",
-     "away": "Bragantino",
-     "utc": "2026-11-29T21:30:00Z",
-     "market": "over15",
-     "label": "Over 1.5 goals",
-     "side": null,
-     "model_prob": 0.71,
+     "match_id": 567358,
+     "home": "Porto",
+     "away": "Sporting CP",
+     "utc": "2026-11-29T20:30:00Z",
+     "market": "fav_dc",
+     "label": "Porto win or draw",
+     "side": "home",
+     "model_prob": 0.708,
      "fair_odds": 1.41,
-     "league": "bsa",
-     "status": "pending",
-     "score": null
+     "league": "ppl"
     }
    ],
    "tickets": {
     "top2": {
      "legs": 2,
-     "model_prob": 0.4991,
-     "fair_odds": 2.0,
-     "status": "pending"
+     "model_prob": 0.4998,
+     "fair_odds": 2.0
+    }
+   }
+  },
+  "2026-11-30": {
+   "legs": [
+    {
+     "match_id": 558516,
+     "home": "Lecce",
+     "away": "Atalanta",
+     "utc": "2026-11-30T17:30:00Z",
+     "market": "dog15",
+     "label": "Lecce +1.5 handicap",
+     "side": "home",
+     "model_prob": 0.756,
+     "fair_odds": 1.32,
+     "league": "seriea"
+    },
+    {
+     "match_id": 564763,
+     "home": "Espanyol",
+     "away": "Getafe",
+     "utc": "2026-11-30T20:00:00Z",
+     "market": "over15",
+     "label": "Over 1.5 goals",
+     "side": null,
+     "model_prob": 0.657,
+     "fair_odds": 1.52,
+     "league": "laliga"
+    }
+   ],
+   "tickets": {
+    "top2": {
+     "legs": 2,
+     "model_prob": 0.4967,
+     "fair_odds": 2.01
     }
    }
   }
