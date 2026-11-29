@@ -1,7 +1,7 @@
 name: Update data and picks
 on:
   schedule:
-    - cron: "0 */6 * * *"     # every 6 hours
+        - cron: "23 */6 * * *"    # every 6 hours, at :23 to avoid GitHub's busy times
   workflow_dispatch:           # lets you press "Run workflow" manually
 
 permissions:
