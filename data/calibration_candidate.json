@@ -1,0 +1,85 @@
+{
+ "tested": "2026-11-29T11:11:05Z",
+ "model": "team ratings v2",
+ "fit_matches": 14065,
+ "holdout_matches": 3140,
+ "holdout_from": "2025-11-26",
+ "markets": {
+  "1x2": {
+   "decision": "diagnostic only (would be: switch on)",
+   "params": [
+    1.09111,
+    [
+     -0.00303,
+     0.0016,
+     0.00143
+    ]
+   ],
+   "raw": 1.0006,
+   "cal": 0.9995,
+   "brier_raw": 0.5977,
+   "brier_cal": 0.5969,
+   "use": false
+  },
+  "over15": {
+   "decision": "reject",
+   "params": [
+    0.21043,
+    0.73377
+   ],
+   "raw": 0.5229,
+   "cal": 0.5221,
+   "brier_raw": 0.1702,
+   "brier_cal": 0.17,
+   "use": false
+  },
+  "over25": {
+   "decision": "reject",
+   "params": [
+    -0.03984,
+    0.69533
+   ],
+   "raw": 0.6852,
+   "cal": 0.6834,
+   "brier_raw": 0.2462,
+   "brier_cal": 0.2453,
+   "use": false
+  },
+  "over35": {
+   "decision": "reject",
+   "params": [
+    -0.31759,
+    0.75688
+   ],
+   "raw": 0.6137,
+   "cal": 0.6128,
+   "brier_raw": 0.2114,
+   "brier_cal": 0.2111,
+   "use": false
+  },
+  "btts": {
+   "decision": "reject",
+   "params": [
+    0.00128,
+    0.57975
+   ],
+   "raw": 0.6832,
+   "cal": 0.6832,
+   "brier_raw": 0.245,
+   "brier_cal": 0.2451,
+   "use": false
+  },
+  "dog15": {
+   "decision": "diagnostic only (would be: reject)",
+   "params": [
+    0.00617,
+    1.06625
+   ],
+   "raw": 0.5614,
+   "cal": 0.5616,
+   "brier_raw": 0.188,
+   "brier_cal": 0.188,
+   "use": false
+  }
+ }
+}
