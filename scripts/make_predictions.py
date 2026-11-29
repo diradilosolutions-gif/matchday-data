@@ -11,7 +11,9 @@ from model import finished, predict, load_choice, describe
 
 D = Path(__file__).resolve().parent.parent / "data"
 WINDOW = timedelta(days=10)   # upcoming fixtures shown on the site
-BACK = 60                     # recent results re-predicted for the site's Results tab
+# Every finished game of the season is re-predicted (back-test) when no pre-match prediction was saved,
+# so the site never has to fall back on a rough stand-in formula. Games the model cannot predict
+# (too few games played yet) get no entry and the site marks them "too early to predict".
 
 
 def pct(x):
@@ -103,14 +105,13 @@ def main(now=None):
                                            home=m["home"], away=m["away"])
         # Started or finished games: show the locked pre-match prediction if one was saved,
         # otherwise (games from before this feature) a back-test rebuilt from earlier results only.
-        recent = {str(m["id"]) for m in sorted(fin, key=lambda m: m["utc"])[-BACK:]}
         for m in ms:
             mid = str(m["id"])
             if mid in matches or m["status"] in ("SCHEDULED", "TIMED"):
                 continue
             if mid in A:
                 matches[mid] = dict(A[mid], frozen=True); locked += 1
-            elif enough and mid in recent and m["status"] == "FINISHED":
+            elif enough and m["status"] == "FINISHED":
                 p = predict(fin, m["home"], m["away"], m["utc"], choice)
                 if p:
                     matches[mid] = dict(pack(p), frozen=False); rebuilt += 1
