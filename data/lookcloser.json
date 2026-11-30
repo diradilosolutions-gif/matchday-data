@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:10:51Z",
+ "updated": "2026-11-30T23:52:54Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -1333,7 +1333,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-11-30T08:45:17Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "0–1"
   },
   {
    "lg": "laliga",
@@ -1361,7 +1364,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-11-30T08:45:17Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "0–0"
   },
   {
    "lg": "ppl",
@@ -1452,7 +1458,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T20:10:51Z",
+   "assessed_at": "2026-11-30T23:52:54Z",
    "final": false
   },
   {
@@ -1478,7 +1484,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-30T20:10:51Z",
+   "assessed_at": "2026-11-30T23:52:54Z",
    "final": false
   },
   {
@@ -1500,7 +1506,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T20:10:51Z",
+   "assessed_at": "2026-11-30T23:52:54Z",
    "final": false
   },
   {
@@ -1522,7 +1528,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T20:10:51Z",
+   "assessed_at": "2026-11-30T23:52:54Z",
    "final": false
   },
   {
@@ -1553,7 +1559,7 @@
     "ks"
    ],
    "theme": "Underdog in form",
-   "assessed_at": "2026-11-30T20:10:51Z",
+   "assessed_at": "2026-11-30T23:52:54Z",
    "final": false
   },
   {
@@ -1579,7 +1585,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-30T20:10:51Z",
+   "assessed_at": "2026-11-30T23:52:54Z",
    "final": false
   },
   {
@@ -1600,14 +1606,221 @@
    ],
    "lines": [
     "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Atleti have won 7 and lost just 1 of 8 away games (88% wins; league norm 34%).",
-    "📌 <b>Underdog keeps scoring:</b> Atleti have scored in 13 of 14 games this season, including 1 of their 2 defeats. A usual team in this league scores in about 75%."
+    "📌 <b>Underdog keeps scoring:</b> Atleti have scored in 13 of 14 games this season, including 1 of their 2 defeats. A usual team in this league scores in about 74%."
    ],
    "tags": [
     "sa",
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-11-30T20:10:51Z",
+   "assessed_at": "2026-11-30T23:52:54Z",
+   "final": false
+  },
+  {
+   "lg": "bsa",
+   "id": 555118,
+   "utc": "2026-12-03T00:30:00Z",
+   "home_name": "Santos",
+   "away_name": "Botafogo",
+   "fav_name": "Santos",
+   "dog_name": "Botafogo",
+   "fav_side": "home",
+   "fp": 57,
+   "dp": 20,
+   "d": 23,
+   "s": 8,
+   "why": [
+    "Already beaten them"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Already done it to them:</b> Botafogo beat them 2–1 at home on Fri 17 Jul this season.",
+    "⚠ <b>Drops points against weaker teams:</b> Santos have taken 22 of 45 points (1.5 a game) against sides 6+ places below them, e.g. D 1–1 v Mirassol, L 0–2 v Grêmio.",
+    "ℹ <b>Shock on record:</b> Botafogo beat Cruzeiro 4–0 at home (they sit #3) this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "ab",
+    "sf",
+    "ks"
+   ],
+   "theme": "Already beaten them",
+   "assessed_at": "2026-11-30T23:52:54Z",
+   "final": false
+  },
+  {
+   "lg": "bsa",
+   "id": 555110,
+   "utc": "2026-12-03T00:30:00Z",
+   "home_name": "Paranaense",
+   "away_name": "São Paulo",
+   "fav_name": "Paranaense",
+   "dog_name": "São Paulo",
+   "fav_side": "home",
+   "fp": 48,
+   "dp": 25,
+   "d": 27,
+   "s": 6,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Form has dipped:</b> 4 points from their last 6 (D L L L W L, latest on the right), against 1.5 a game over the season.",
+    "⚠ <b>Leaky defence:</b> Paranaense have conceded 2.2 a game over their last 6; the league average is 1.3.",
+    "ℹ <b>Shock on record:</b> São Paulo beat Flamengo 2–1 at home (they sit #1) this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "sf",
+    "ks"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-11-30T23:52:54Z",
+   "final": false
+  },
+  {
+   "lg": "bsa",
+   "id": 555111,
+   "utc": "2026-12-03T00:30:00Z",
+   "home_name": "Bahia",
+   "away_name": "Mineiro",
+   "fav_name": "Bahia",
+   "dog_name": "Mineiro",
+   "fav_side": "home",
+   "fp": 46,
+   "dp": 26,
+   "d": 29,
+   "s": 5,
+   "why": [
+    "Already beaten them"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Already done it to them:</b> Mineiro drew with them 1–1 at home on Wed 22 Jul this season."
+   ],
+   "tags": [
+    "ab"
+   ],
+   "theme": "Already beaten them",
+   "assessed_at": "2026-11-30T23:52:54Z",
+   "final": false
+  },
+  {
+   "lg": "bsa",
+   "id": 555119,
+   "utc": "2026-12-03T00:30:00Z",
+   "home_name": "Vasco da Gama",
+   "away_name": "Vitória",
+   "fav_name": "Vasco da Gama",
+   "dog_name": "Vitória",
+   "fav_side": "home",
+   "fp": 53,
+   "dp": 22,
+   "d": 25,
+   "s": 5,
+   "why": [
+    "Already beaten them"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Already done it to them:</b> Vitória beat them 1–0 at home on Fri 17 Jul this season."
+   ],
+   "tags": [
+    "ab"
+   ],
+   "theme": "Already beaten them",
+   "assessed_at": "2026-11-30T23:52:54Z",
+   "final": false
+  },
+  {
+   "lg": "bsa",
+   "id": 555114,
+   "utc": "2026-12-03T00:30:00Z",
+   "home_name": "Flamengo",
+   "away_name": "Chapecoense",
+   "fav_name": "Flamengo",
+   "dog_name": "Chapecoense",
+   "fav_side": "home",
+   "fp": 84,
+   "dp": 5,
+   "d": 11,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "ℹ <b>Shock on record:</b> Chapecoense beat Santos 4–2 at home (they sit #7); beat Palmeiras 3–0 at home when given just 12% this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-11-30T23:52:54Z",
+   "final": false
+  },
+  {
+   "lg": "bsa",
+   "id": 555113,
+   "utc": "2026-12-03T00:30:00Z",
+   "home_name": "Cruzeiro",
+   "away_name": "Internacional",
+   "fav_name": "Cruzeiro",
+   "dog_name": "Internacional",
+   "fav_side": "home",
+   "fp": 57,
+   "dp": 19,
+   "d": 24,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-11-30T23:52:54Z",
+   "final": false
+  },
+  {
+   "lg": "bsa",
+   "id": 555116,
+   "utc": "2026-12-03T00:30:00Z",
+   "home_name": "Palmeiras",
+   "away_name": "Coritiba",
+   "fav_name": "Palmeiras",
+   "dog_name": "Coritiba",
+   "fav_side": "home",
+   "fp": 68,
+   "dp": 11,
+   "d": 21,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-11-30T23:52:54Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560662,
+   "utc": "2026-12-03T20:00:00Z",
+   "home_name": "Tottenham",
+   "away_name": "Fulham",
+   "fav_name": "Tottenham",
+   "dog_name": "Fulham",
+   "fav_side": "home",
+   "fp": 47,
+   "dp": 22,
+   "d": 31,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Fulham have scored in 10 of 12 games this season, including 4 of their 5 defeats. A usual team in this league scores in about 72%."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-11-30T23:52:54Z",
    "final": false
   }
  ]
