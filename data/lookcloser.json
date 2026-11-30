@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:32:38Z",
+ "updated": "2026-11-30T08:45:17Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -1332,7 +1332,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1360,7 +1360,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1382,7 +1382,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1404,7 +1404,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1452,7 +1452,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1478,7 +1478,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1500,7 +1500,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1522,7 +1522,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1553,7 +1553,7 @@
     "ks"
    ],
    "theme": "Underdog in form",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1579,7 +1579,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   },
   {
@@ -1607,7 +1607,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-11-30T04:32:38Z",
+   "assessed_at": "2026-11-30T08:45:17Z",
    "final": false
   }
  ]
