@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:44:57Z",
+ "updated": "2026-11-30T04:32:38Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -1190,7 +1190,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "1–3"
   },
   {
    "lg": "laliga",
@@ -1218,7 +1221,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "2–4"
   },
   {
    "lg": "ppl",
@@ -1246,7 +1252,10 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–0"
   },
   {
    "lg": "bsa",
@@ -1268,7 +1277,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-11-29T15:09:56Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–1"
   },
   {
    "lg": "bsa",
@@ -1296,7 +1308,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-11-29T21:44:57Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–2"
   },
   {
    "lg": "seriea",
@@ -1317,7 +1332,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T21:44:57Z",
+   "assessed_at": "2026-11-30T04:32:38Z",
    "final": false
   },
   {
@@ -1329,7 +1344,7 @@
    "fav_name": "Espanyol",
    "dog_name": "Getafe",
    "fav_side": "home",
-   "fp": 51,
+   "fp": 50,
    "dp": 20,
    "d": 29,
    "s": 4,
@@ -1337,15 +1352,15 @@
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Espanyol have won 1 of 6 home games (17%); in this league home teams win about 42%.",
-    "ℹ <b>Shock on record:</b> Getafe beat Santander 1–0 at home (they sit #6) this season. Worth knowing, though one-off upsets happen to most teams."
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Espanyol have won 1 of 6 home games (17%); in this league home teams win about 41%.",
+    "ℹ <b>Shock on record:</b> Getafe beat Santander 1–0 at home (they sit #7) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
     "sf",
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-11-29T21:44:57Z",
+   "assessed_at": "2026-11-30T04:32:38Z",
    "final": false
   },
   {
@@ -1357,7 +1372,7 @@
    "fav_name": "SL Benfica",
    "dog_name": "Famalicão",
    "fav_side": "home",
-   "fp": 55,
+   "fp": 56,
    "dp": 22,
    "d": 23,
    "s": 0,
@@ -1367,7 +1382,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T21:44:57Z",
+   "assessed_at": "2026-11-30T04:32:38Z",
    "final": false
   },
   {
@@ -1389,7 +1404,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-11-29T21:44:57Z",
+   "assessed_at": "2026-11-30T04:32:38Z",
    "final": false
   },
   {
@@ -1416,6 +1431,183 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-11-29T15:09:56Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564855,
+   "utc": "2026-12-02T18:00:00Z",
+   "home_name": "Real Sociedad",
+   "away_name": "Real Madrid",
+   "fav_name": "Real Madrid",
+   "dog_name": "Real Sociedad",
+   "fav_side": "away",
+   "fp": 60,
+   "dp": 21,
+   "d": 20,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-11-30T04:32:38Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560665,
+   "utc": "2026-12-02T19:30:00Z",
+   "home_name": "Chelsea",
+   "away_name": "Crystal Palace",
+   "fav_name": "Chelsea",
+   "dog_name": "Crystal Palace",
+   "fav_side": "home",
+   "fp": 67,
+   "dp": 17,
+   "d": 17,
+   "s": 2,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "📌 <b>Favourite keeps conceding:</b> Chelsea have conceded in 10 of 12 games (2 clean sheets), even in 3 of their 5 wins. A usual team in this league concedes in about 72%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-11-30T04:32:38Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560664,
+   "utc": "2026-12-02T19:30:00Z",
+   "home_name": "Hull City",
+   "away_name": "Nottingham",
+   "fav_name": "Hull City",
+   "dog_name": "Nottingham",
+   "fav_side": "home",
+   "fp": 49,
+   "dp": 23,
+   "d": 28,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-11-30T04:32:38Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560663,
+   "utc": "2026-12-02T19:30:00Z",
+   "home_name": "Liverpool",
+   "away_name": "Sunderland",
+   "fav_name": "Liverpool",
+   "dog_name": "Sunderland",
+   "fav_side": "home",
+   "fp": 62,
+   "dp": 14,
+   "d": 24,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-11-30T04:32:38Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560667,
+   "utc": "2026-12-02T20:15:00Z",
+   "home_name": "Brentford",
+   "away_name": "Arsenal",
+   "fav_name": "Brentford",
+   "dog_name": "Arsenal",
+   "fav_side": "home",
+   "fp": 46,
+   "dp": 27,
+   "d": 27,
+   "s": 10,
+   "why": [
+    "Underdog in form"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Arsenal have won 4 and lost just 1 of 6 away games (67% wins; league norm 31%).",
+    "⚠ <b>Underdog in form:</b> Arsenal are unbeaten in their last 6 (W W W W D D).",
+    "⚠ <b>Table disagrees:</b> Brentford sit 6th, below Arsenal (1st).",
+    "📌 <b>Underdog keeps scoring:</b> Arsenal have scored in 11 of 12 games this season. A usual team in this league scores in about 72%."
+   ],
+   "tags": [
+    "sa",
+    "if",
+    "ks"
+   ],
+   "theme": "Underdog in form",
+   "assessed_at": "2026-11-30T04:32:38Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560670,
+   "utc": "2026-12-02T20:15:00Z",
+   "home_name": "Newcastle",
+   "away_name": "Man United",
+   "fav_name": "Newcastle",
+   "dog_name": "Man United",
+   "fav_side": "home",
+   "fp": 58,
+   "dp": 20,
+   "d": 22,
+   "s": 3,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Newcastle have won 1 of 6 home games (17%); in this league home teams win about 42%."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-11-30T04:32:38Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564857,
+   "utc": "2026-12-02T20:30:00Z",
+   "home_name": "Barça",
+   "away_name": "Atleti",
+   "fav_name": "Barça",
+   "dog_name": "Atleti",
+   "fav_side": "home",
+   "fp": 56,
+   "dp": 24,
+   "d": 20,
+   "s": 5,
+   "why": [
+    "Strong underdog away"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Atleti have won 7 and lost just 1 of 8 away games (88% wins; league norm 34%).",
+    "📌 <b>Underdog keeps scoring:</b> Atleti have scored in 13 of 14 games this season, including 1 of their 2 defeats. A usual team in this league scores in about 75%."
+   ],
+   "tags": [
+    "sa",
+    "ks"
+   ],
+   "theme": "Strong underdog away",
+   "assessed_at": "2026-11-30T04:32:38Z",
    "final": false
   }
  ]
