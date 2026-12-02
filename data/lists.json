@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:37:53Z",
+ "updated": "2026-12-02T03:05:29Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -770,7 +770,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-01T02:37:53Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "laliga",
@@ -805,7 +808,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   },
   {
@@ -843,7 +846,7 @@
     "dog_name": "Sunderland",
     "fav_side": "home"
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   },
   {
@@ -879,7 +882,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   },
   {
@@ -889,7 +892,7 @@
    "home_name": "Newcastle",
    "away_name": "Man United",
    "gl": {
-    "s": 1,
+    "s": 2,
     "lines": [
      "⚠ <b>Still:</b> Man United scored in only 2 of their last 6; Under 2.5 happens 34% of the time."
     ],
@@ -909,7 +912,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   },
   {
@@ -945,7 +948,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   },
   {
@@ -978,7 +981,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   },
   {
@@ -1011,7 +1014,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   },
   {
@@ -1044,7 +1047,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   },
   {
@@ -1077,7 +1080,234 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-01T02:37:53Z",
+   "assessed_at": "2026-12-02T03:05:29Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558812,
+   "utc": "2026-12-04T19:00:00Z",
+   "home_name": "Telstar",
+   "away_name": "Groningen",
+   "gl": {
+    "s": 10,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Telstar in 5 of their last 6, Groningen in 6 of 6.",
+     "⚽ <b>Both leaky:</b> Telstar concede 2.5 and Groningen 3.0 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 4.7 goals (league 3.8).",
+     "⚽ <b>Over 2.5 habit:</b> 71% of Telstar’s games and 86% of Groningen’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 20% of the time."
+    ],
+    "tags": [
+     "bl",
+     "bs",
+     "hs"
+    ],
+    "theme": "Both leaky, both scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 80,
+    "bt": 77,
+    "xg": "4.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-02T03:05:29Z",
+   "final": false
+  },
+  {
+   "lg": "bundesliga",
+   "id": 565882,
+   "utc": "2026-12-04T19:30:00Z",
+   "home_name": "Bayern",
+   "away_name": "SC Paderborn",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 28% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 72,
+    "bt": 58,
+    "xg": "3.7",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-02T03:05:29Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558502,
+   "utc": "2026-12-04T19:45:00Z",
+   "home_name": "Bologna",
+   "away_name": "Roma",
+   "gl": {
+    "s": 6,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Bologna in 5 of their last 6, Roma in 6 of 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 4.0 goals (league 3.1).",
+     "⚠ <b>Still:</b> Under 2.5 happens 38% of the time."
+    ],
+    "tags": [
+     "bs",
+     "hs"
+    ],
+    "theme": "Two attacking sides",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 62,
+    "bt": 62,
+    "xg": "3.2",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-02T03:05:29Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559609,
+   "utc": "2026-12-04T19:45:00Z",
+   "home_name": "Toulouse",
+   "away_name": "PSG",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> PSG kept 3 clean sheets in their last 6; Under 2.5 happens 38% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 62,
+    "bt": 64,
+    "xg": "3.2",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-02T03:05:29Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 561979,
+   "utc": "2026-12-04T20:00:00Z",
+   "home_name": "Sheffield Utd",
+   "away_name": "West Ham",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Sheffield Utd in 6 of their last 6, West Ham in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 36% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 64,
+    "bt": 66,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-02T03:05:29Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567365,
+   "utc": "2026-12-04T20:15:00Z",
+   "home_name": "Sporting CP",
+   "away_name": "Marítimo",
+   "sf": {
+    "s": 9,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Sporting CP: 4 strong · Marítimo: no edges.",
+     "✅ <b>Strong home record:</b> Sporting CP take 2.2 points a game (league norm 1.4), 4 won and 1 lost of 6.",
+     "✅ <b>Underdog poor away:</b> Marítimo take 0.8 points a game (league norm 1.4), 1 won of 5.",
+     "✅ <b>Clean record:</b> no upset signs. Marítimo have won 0 of their 4 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Underdog out of form:</b> Marítimo have 1 points from their last 6 (L D L L L L).",
+     "✅ <b>Table agrees:</b> Sporting CP 3rd, Marítimo 16th.",
+     "⚠ <b>Still:</b> they fail to win 39% of the time (draw 21%, Marítimo 18%)."
+    ],
+    "tags": [
+     "fs",
+     "ow",
+     "mu"
+    ],
+    "theme": "Everything lines up",
+    "fp": 61,
+    "dp": 18,
+    "d": 21,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Sporting CP",
+    "dog_name": "Marítimo",
+    "fav_side": "home"
+   },
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 36% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 65,
+    "bt": 61,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-02T03:05:29Z",
    "final": false
   }
  ]
