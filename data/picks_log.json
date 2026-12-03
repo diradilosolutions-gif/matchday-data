@@ -5640,8 +5640,8 @@
   "fair_odds": 1.28,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-1"
  },
  {
   "id": "bsa:555112:dog15",
@@ -5657,8 +5657,8 @@
   "fair_odds": 1.24,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-1"
  },
  {
   "id": "bsa:555113:over15",
@@ -5674,8 +5674,8 @@
   "fair_odds": 1.24,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-2"
  },
  {
   "id": "bsa:555114:over15",
@@ -5691,8 +5691,8 @@
   "fair_odds": 1.11,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
-  "won": null,
-  "score": null
+  "won": false,
+  "score": "0-0"
  },
  {
   "id": "bsa:555115:dog15",
@@ -5708,8 +5708,8 @@
   "fair_odds": 1.28,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-0"
  },
  {
   "id": "bsa:555117:dog15",
@@ -5725,8 +5725,8 @@
   "fair_odds": 1.2,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "0-3"
  },
  {
   "id": "bsa:555118:over15",
@@ -5742,8 +5742,8 @@
   "fair_odds": 1.23,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "4-0"
  },
  {
   "id": "bsa:555119:over15",
@@ -5759,8 +5759,8 @@
   "fair_odds": 1.27,
   "odds": null,
   "created_at": "2026-11-29T05:49:25Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-0"
  },
  {
   "id": "epl:560667:dog15",
