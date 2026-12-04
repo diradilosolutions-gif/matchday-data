@@ -1036,7 +1036,7 @@ function rolloverRecordHtml(){var R=MDP_LIVE.roll;if(!R)return'';var L=(R.log||[
    It reads the risk check's own flags (the same lines as on the game card) and ranks games by how much of
    that evidence points the underdog's way. Not a tip and not back-tested: saved before kick-off and tracked. */
 var MDP_LC={},MDP_LCW=[
- [/Giant-killers/,4,'gk'],[/Already done it to them/,4,'ab'],
+ [/Giant-killers/,2,'gk'],[/Already done it to them/,4,'ab'],  // giant-killers: thin evidence (few games, failed the 5 Nov upset test), so supporting only
  [/Underdog strong/,3,'sa'],[/Underdog in form/,3,'if'],[/Underdog unbeaten/,2,'sa'],
  [/Leaky defence|Favourite keeps conceding/,2,'sf'],[/Form has dipped/,2,'sf'],[/Poor (home|away) record/,2,'sf'],[/Drops points against weaker teams/,2,'sf'],
  [/Struggling to score/,1,'sf'],[/Underdog keeps scoring/,1,'ks'],[/Shock on record/,1,'ks']],
@@ -1048,9 +1048,9 @@ function mdpLookCloser(m){if(!m||!mdpClear(m))return null;var r=rk(m);MDP_MU=nul
  // supporting evidence that is not a risk-check line
  if(rank[fav]!==undefined&&rank[dog]!==undefined&&rank[fav]>rank[dog]&&histOf(fav,m).length>=8){sc+=2;lines.push({w:2,t:'⚠ <b>Table disagrees:</b> '+mdpEscape(T[fav])+' sit '+ord(rank[fav])+', below '+mdpEscape(T[dog])+' ('+ord(rank[dog])+').'})}
  if(M&&M.wD>M.wF){sc+=2;lines.push({w:2,t:'⚠ <b>Match-up favours the underdog:</b> '+mdpEscape(M.sum)+'.'})}
- if(!lines.some(function(l){return/Giant-killers|Already done it|Underdog strong|Underdog in form|Underdog unbeaten|Underdog keeps scoring|Shock on record|Match-up favours/.test(l.t)}))sc=Math.min(sc,4); // needs something about the underdog itself
+ if(!lines.some(function(l){return/Already done it|Underdog strong|Underdog in form|Underdog unbeaten|Underdog keeps scoring|Shock on record|Match-up favours/.test(l.t)}))sc=Math.min(sc,4); // needs something about the underdog itself
  lines.sort(function(p,q){return q.w-p.w});
- var tk=Object.keys(tags),theme=tags.gk?'Giant-killers':tags.ab?'Already beaten them':(tags.if||tags.sa)&&tags.sf?'Strong underdog v shaky favourite':tags.if?'Underdog in form':tags.sa?'Strong underdog '+(dog==h?'at home':'away'):tags.sf?'Shaky favourite':'Underdog case';
+ var tk=Object.keys(tags),theme=tags.ab?'Already beaten them':(tags.if||tags.sa)&&tags.sf?'Strong underdog v shaky favourite':tags.if?'Underdog in form':tags.sa?'Strong underdog '+(dog==h?'at home':'away'):tags.gk?'Giant-killers':tags.sf?'Shaky favourite':'Underdog case';
  return{s:sc,lines:lines.map(function(l){return l.t}),tags:tk,theme:theme,why:[theme],fav:fav,dog:dog,fp:Math.round(Math.max(m[4],m[6])),dp:Math.round(Math.min(m[4],m[6])),d:Math.round(m[5])}}
 /* Finished games are scored in the pre-match state (table, history and model numbers as they stood before kick-off),
    the same way the "Pre-match view" is built, so a past list does not use hindsight. */
@@ -1667,11 +1667,13 @@ var MDP_XTHEMES={
  sf:{h:'SHAKY FAVOURITES',sub:'FAVOURITES WITH REAL WEAKNESSES',st:['SHAKY','FAVOURITES']},
  sa:{h:'STRONG UNDERDOGS',sub:'UNDERDOGS WITH REAL FORM BEHIND THEM',st:['STRONG','DOGS']},
  mix:{h:'UNDERDOGS WITH A CASE',sub:'UNDERDOGS WHO CAN PULL OFF AN UPSET',st:['DOGS OF','THE DAY']}};
-function mdpXThemeOf(x){var t=(x.theme||'')+' '+(x.tags||[]).join(' ');if(/Giant|Already beaten|\bgk\b|\bab\b/i.test(t))return'gk';if(/Shaky|\bsf\b/i.test(t))return'sf';if(/Strong underdog|in form|\bsa\b|\bif\b/i.test(t))return'sa';return'mix'}
+function mdpXThemeOf(x){var t=(x.theme||'')+' '+(x.tags||[]).join(' '),th=x.theme||'';
+ // "Giant killers" headline only when it is the game's main theme; as a tag it is supporting evidence only
+ if(/Giant|Already beaten/i.test(th)||/\bab\b/.test(t))return'gk';if(/Shaky|\bsf\b/i.test(t))return'sf';if(/Strong underdog|in form|\bsa\b|\bif\b/i.test(t))return'sa';return'mix'}
 function mdpXAutoTheme(X){var c={};X.forEach(function(x){var k=mdpXThemeOf(x);c[k]=(c[k]||0)+1});var best='mix',n=0;Object.keys(c).forEach(function(k){if(k!='mix'&&c[k]>n){best=k;n=c[k]}});return n*2>=X.length?best:'mix'}
 var MDP_XLINE={gk:/Giant-killers|Already done it/i,sf:/keeps conceding|Leaky|Form has dipped|Poor (home|away)|Drops points|Struggling to score|Table disagrees/i,sa:/Underdog strong|Underdog in form|Underdog unbeaten/i};
 function mdpXLineFor(x,tk){var L=(x.lines||[]).map(mdpXStrip).filter(Boolean),re=MDP_XLINE[tk||mdpXThemeOf(x)];var hit=re&&L.filter(function(l){return re.test(l)})[0];var out=hit||L[0]||x.theme||'';if(/^(Form has dipped|Leaky defence|Struggling to score)/i.test(out.replace(/^[^A-Za-z]+/,''))&&out.indexOf(x.fn)<0)out=x.fn+': '+out.replace(/^[^A-Za-z]+/,'');return out}
-var MDP_XRANK=[/Giant-killers/i,/Already done it|already beaten/i,/Underdog strong/i,/Underdog in form/i,/Underdog unbeaten/i,/Table disagrees/i,/Match-up favours/i,/keeps conceding|Leaky/i,/Form has dipped/i,/Poor (home|away)/i,/Drops points/i,/Struggling to score/i,/Underdog keeps scoring/i,/Shock on record/i];
+var MDP_XRANK=[/Already done it|already beaten/i,/Underdog strong/i,/Underdog in form/i,/Giant-killers/i,/Underdog unbeaten/i,/Table disagrees/i,/Match-up favours/i,/keeps conceding|Leaky/i,/Form has dipped/i,/Poor (home|away)/i,/Drops points/i,/Struggling to score/i,/Underdog keeps scoring/i,/Shock on record/i];
 function mdpXPoint(l,x){var t=mdpXShort(l);var b=t.replace(/^[^A-Za-z]+/,'');if(/^(Form has dipped|Leaky defence|Struggling to score)/i.test(b)&&b.indexOf(x.fn)<0)b=x.fn+': '+b;
  b=b.replace(/^(Giant-killers|Underdog strong (home|away)|Underdog in form|Underdog unbeaten (home|away)?|Favourite keeps conceding|Underdog keeps scoring|Shock on record|Already done it to them|Table disagrees|Match-up favours the underdog|Poor (home|away) record|Drops points against weaker teams)\s*:\s*/i,function(m){return m.replace(/\s*:\s*$/,'')+': '});b=b.replace(/\s+this season/i,'').replace(/ games?,? when the model expected about ([\d.]+)/i,' (model expected ~$1)').replace(/,? when the model expected about ([\d.]+)/i,' (model expected ~$1)').replace(/\)?:\s*beat .*$/i,function(m){return m.charAt(0)==')'?')':''})
   .replace(/\s*\([^)]*latest on the right\)/i,'').replace(/,\s*against [\d.]+ a game over the season\.?/i,'').replace(/points from their last/i,'pts from last').replace(/ games, including .*$/i,' games').replace(/ games \(\d+ clean sheets?\)/i,' games').replace(/; league norm/i,', norm').replace(/ lost just /i,' lost ').replace(/ away games/i,' away').replace(/ home games/i,' at home').replace(/\s+/g,' ').trim();
