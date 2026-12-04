@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:52:02Z",
+ "updated": "2026-12-04T08:05:01Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -1902,7 +1902,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-03T07:52:02Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "nl",
@@ -1929,7 +1932,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1951,7 +1954,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1966,20 +1969,18 @@
    "fp": 54,
    "dp": 22,
    "d": 23,
-   "s": 8,
+   "s": 4,
    "why": [
-    "Giant-killers"
+    "Underdog in form"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Giant-killers:</b> as underdogs this season Bologna have won 3 of 4 games, when the model expected about 1: beat Milan 4–2 away (given 23%); beat Cagliari 2–0 away (given 30%); beat Lecce 2–1 away (given 33%).",
-    "⚠ <b>Underdog in form:</b> Bologna are unbeaten in their last 6 (W W W W D D)."
+    "🚩 <b>Main concern</b> · <b>Underdog in form:</b> Bologna are unbeaten in their last 6 (W W W W D D)."
    ],
    "tags": [
-    "gk",
     "if"
    ],
-   "theme": "Giant-killers",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "theme": "Underdog in form",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2001,7 +2002,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2023,7 +2024,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2051,7 +2052,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2077,7 +2078,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2105,7 +2106,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2132,7 +2133,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2158,7 +2159,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2180,7 +2181,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2202,7 +2203,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2230,7 +2231,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2256,7 +2257,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2270,7 +2271,7 @@
    "fav_side": "home",
    "fp": 62,
    "dp": 15,
-   "d": 22,
+   "d": 23,
    "s": 2,
    "why": [
     "Shaky favourite"
@@ -2282,7 +2283,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2304,7 +2305,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2318,7 +2319,7 @@
    "fav_side": "home",
    "fp": 48,
    "dp": 24,
-   "d": 27,
+   "d": 28,
    "s": 0,
    "why": [
     "Underdog case"
@@ -2326,7 +2327,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2348,7 +2349,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2374,7 +2375,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2396,7 +2397,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2422,7 +2423,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2449,7 +2450,7 @@
     "sa"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2477,7 +2478,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2504,7 +2505,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2516,8 +2517,8 @@
    "fav_name": "Brighton Hove",
    "dog_name": "Nottingham",
    "fav_side": "away",
-   "fp": 47,
-   "dp": 25,
+   "fp": 48,
+   "dp": 24,
    "d": 28,
    "s": 2,
    "why": [
@@ -2530,7 +2531,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2556,7 +2557,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2582,7 +2583,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2608,7 +2609,7 @@
     "sa"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2634,7 +2635,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2660,7 +2661,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2682,7 +2683,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2704,7 +2705,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2724,7 +2725,7 @@
     "Strong underdog away"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Man City have won 3 and lost just 2 of 6 away games (50% wins; league norm 29%).",
+    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Man City have won 3 and lost just 2 of 6 away games (50% wins; league norm 28%).",
     "⚠ <b>Table disagrees:</b> Brentford sit 6th, below Man City (2nd).",
     "📌 <b>Underdog keeps scoring:</b> Man City have scored in 12 of 13 games this season, including 2 of their 3 defeats. A usual team in this league scores in about 72%."
    ],
@@ -2733,7 +2734,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2755,7 +2756,376 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558815,
+   "utc": "2026-12-06T11:15:00Z",
+   "home_name": "Heerenveen",
+   "away_name": "Cambuur",
+   "fav_name": "Heerenveen",
+   "dog_name": "Cambuur",
+   "fav_side": "home",
+   "fp": 49,
+   "dp": 30,
+   "d": 21,
+   "s": 2,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Cambuur have scored in 13 of 14 games this season, including 4 of their 5 defeats. A usual team in this league scores in about 85%.",
+    "ℹ <b>Shock on record:</b> Cambuur beat NEC 3–0 at home when given just 12% this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 561987,
+   "utc": "2026-12-06T12:00:00Z",
+   "home_name": "Burnley",
+   "away_name": "Preston NE",
+   "fav_name": "Burnley",
+   "dog_name": "Preston NE",
+   "fav_side": "home",
+   "fp": 49,
+   "dp": 27,
+   "d": 24,
+   "s": 4,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Burnley have won 0 of 9 home games (0%); in this league home teams win about 44%.",
+    "ℹ <b>Shock on record:</b> Preston NE beat Blackburn 2–1 at home (they sit #9) this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "sf",
+    "ks"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558811,
+   "utc": "2026-12-06T13:30:00Z",
+   "home_name": "Ajax",
+   "away_name": "Utrecht",
+   "fav_name": "Ajax",
+   "dog_name": "Utrecht",
+   "fav_side": "home",
+   "fp": 69,
+   "dp": 16,
+   "d": 16,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Utrecht have scored in 13 of 14 games this season, including 6 of their 7 defeats. A usual team in this league scores in about 85%."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558818,
+   "utc": "2026-12-06T13:30:00Z",
+   "home_name": "Go Ahead",
+   "away_name": "Twente",
+   "fav_name": "Twente",
+   "dog_name": "Go Ahead",
+   "fav_side": "away",
+   "fp": 73,
+   "dp": 12,
+   "d": 16,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558504,
+   "utc": "2026-12-06T14:00:00Z",
+   "home_name": "Lazio",
+   "away_name": "Atalanta",
+   "fav_name": "Lazio",
+   "dog_name": "Atalanta",
+   "fav_side": "home",
+   "fp": 72,
+   "dp": 8,
+   "d": 20,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Atalanta have scored in 11 of 13 games this season, including 3 of their 5 defeats. A usual team in this league scores in about 75%."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559603,
+   "utc": "2026-12-06T14:00:00Z",
+   "home_name": "Troyes",
+   "away_name": "Olympique Lyon",
+   "fav_name": "Olympique Lyon",
+   "dog_name": "Troyes",
+   "fav_side": "away",
+   "fp": 46,
+   "dp": 26,
+   "d": 28,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560675,
+   "utc": "2026-12-06T14:00:00Z",
+   "home_name": "Newcastle",
+   "away_name": "Sunderland",
+   "fav_name": "Newcastle",
+   "dog_name": "Sunderland",
+   "fav_side": "home",
+   "fp": 54,
+   "dp": 20,
+   "d": 26,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564775,
+   "utc": "2026-12-06T15:15:00Z",
+   "home_name": "Athletic",
+   "away_name": "Real Madrid",
+   "fav_name": "Real Madrid",
+   "dog_name": "Athletic",
+   "fav_side": "away",
+   "fp": 53,
+   "dp": 23,
+   "d": 24,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567366,
+   "utc": "2026-12-06T15:30:00Z",
+   "home_name": "Amadora",
+   "away_name": "Gil Vicente",
+   "fav_name": "Gil Vicente",
+   "dog_name": "Amadora",
+   "fav_side": "away",
+   "fp": 49,
+   "dp": 25,
+   "d": 26,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "bundesliga",
+   "id": 565880,
+   "utc": "2026-12-06T16:30:00Z",
+   "home_name": "Elversberg",
+   "away_name": "Stuttgart",
+   "fav_name": "Elversberg",
+   "dog_name": "Stuttgart",
+   "fav_side": "home",
+   "fp": 47,
+   "dp": 29,
+   "d": 23,
+   "s": 11,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Leaky defence:</b> Elversberg have conceded 2.7 a game over their last 6; the league average is 1.7.",
+    "📌 <b>Favourite keeps conceding:</b> Elversberg have conceded in 10 of 11 games (1 clean sheet), even in 4 of their 4 wins. A usual team in this league concedes in about 75%; this matters for handicap and win-to-nil bets.",
+    "⚠ <b>Table disagrees:</b> Elversberg sit 13th, below Stuttgart (9th).",
+    "⚠ <b>Match-up favours the underdog:</b> Elversberg: no edges · Stuttgart: 1 moderate.",
+    "⚠ <b>Struggling to score:</b> Elversberg failed to score in 3 of their last 6.",
+    "ℹ <b>Shock on record:</b> Stuttgart beat Leverkusen 4–2 away when given just 15% this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "sf",
+    "ks"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558500,
+   "utc": "2026-12-06T17:00:00Z",
+   "home_name": "Juventus",
+   "away_name": "Udinese",
+   "fav_name": "Juventus",
+   "dog_name": "Udinese",
+   "fav_side": "home",
+   "fp": 58,
+   "dp": 19,
+   "d": 23,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567370,
+   "utc": "2026-12-06T18:00:00Z",
+   "home_name": "Estoril Praia",
+   "away_name": "Vitória SC",
+   "fav_name": "Vitória SC",
+   "dog_name": "Estoril Praia",
+   "fav_side": "away",
+   "fp": 55,
+   "dp": 19,
+   "d": 26,
+   "s": 3,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Poor away record:</b> Vitória SC have won 0 of 5 away games (0%); in this league away teams win about 39%."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559607,
+   "utc": "2026-12-06T19:45:00Z",
+   "home_name": "Marseille",
+   "away_name": "Nice",
+   "fav_name": "Marseille",
+   "dog_name": "Nice",
+   "fav_side": "home",
+   "fp": 47,
+   "dp": 30,
+   "d": 23,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558505,
+   "utc": "2026-12-06T19:45:00Z",
+   "home_name": "Milan",
+   "away_name": "Parma",
+   "fav_name": "Milan",
+   "dog_name": "Parma",
+   "fav_side": "home",
+   "fp": 71,
+   "dp": 11,
+   "d": 18,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564771,
+   "utc": "2026-12-06T20:00:00Z",
+   "home_name": "Atleti",
+   "away_name": "Real Betis",
+   "fav_name": "Atleti",
+   "dog_name": "Real Betis",
+   "fav_side": "home",
+   "fp": 54,
+   "dp": 21,
+   "d": 25,
+   "s": 5,
+   "why": [
+    "Strong underdog away"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Real Betis have won 3 and lost just 1 of 7 away games (43% wins; league norm 34%).",
+    "📌 <b>Underdog keeps scoring:</b> Real Betis have scored in 12 of 14 games this season, including 2 of their 3 defeats. A usual team in this league scores in about 74%."
+   ],
+   "tags": [
+    "sa",
+    "ks"
+   ],
+   "theme": "Strong underdog away",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   }
  ]

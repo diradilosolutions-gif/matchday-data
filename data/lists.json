@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:52:02Z",
+ "updated": "2026-12-04T08:05:01Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -1145,7 +1145,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1175,7 +1175,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1210,7 +1210,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1240,7 +1240,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1273,7 +1273,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1334,7 +1334,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1371,7 +1371,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1401,7 +1401,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1431,7 +1431,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1464,7 +1464,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1494,7 +1494,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1558,7 +1558,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1596,7 +1596,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1631,7 +1631,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1661,7 +1661,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1694,7 +1694,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1740,7 +1740,7 @@
      "⚽ <b>Both leaky:</b> Aston Villa concede 1.5 and Crystal Palace 2.5 a game over their last 6.",
      "⚽ <b>High-scoring form:</b> their recent games average 3.4 goals (league 2.8).",
      "⚽ <b>Over 2.5 habit:</b> 62% of Aston Villa’s games and 69% of Crystal Palace’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 29% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 30% of the time."
     ],
     "tags": [
      "bl",
@@ -1750,7 +1750,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 71,
+    "o25": 70,
     "bt": 65,
     "xg": "3.6",
     "u25": null,
@@ -1761,7 +1761,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1796,7 +1796,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1831,7 +1831,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1864,7 +1864,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1894,7 +1894,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1954,7 +1954,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -1992,7 +1992,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2028,7 +2028,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2063,7 +2063,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2096,7 +2096,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2131,7 +2131,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2161,7 +2161,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2221,7 +2221,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2256,7 +2256,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2286,7 +2286,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2316,7 +2316,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2349,7 +2349,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2382,7 +2382,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   },
   {
@@ -2412,7 +2412,369 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-03T07:52:02Z",
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558815,
+   "utc": "2026-12-06T11:15:00Z",
+   "home_name": "Heerenveen",
+   "away_name": "Cambuur",
+   "gl": {
+    "s": 8,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Heerenveen in 6 of their last 6, Cambuur in 6 of 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 4.7 goals (league 3.8).",
+     "⚽ <b>Over 2.5 habit:</b> 64% of Heerenveen’s games and 86% of Cambuur’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 23% of the time."
+    ],
+    "tags": [
+     "bs",
+     "hs"
+    ],
+    "theme": "Two attacking sides",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 77,
+    "bt": 75,
+    "xg": "4.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 561987,
+   "utc": "2026-12-06T12:00:00Z",
+   "home_name": "Burnley",
+   "away_name": "Preston NE",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 37% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 63,
+    "bt": 64,
+    "xg": "3.2",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558811,
+   "utc": "2026-12-06T13:30:00Z",
+   "home_name": "Ajax",
+   "away_name": "Utrecht",
+   "gl": {
+    "s": 6,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Ajax in 6 of their last 6, Utrecht in 6 of 6.",
+     "⚽ <b>Over 2.5 habit:</b> 71% of Ajax’s games and 93% of Utrecht’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 15% of the time."
+    ],
+    "tags": [
+     "bs",
+     "hs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 85,
+    "bt": 76,
+    "xg": "4.7",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558818,
+   "utc": "2026-12-06T13:30:00Z",
+   "home_name": "Go Ahead",
+   "away_name": "Twente",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Twente kept 3 clean sheets in their last 6; Under 2.5 happens 25% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 75,
+    "bt": 64,
+    "xg": "3.9",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564775,
+   "utc": "2026-12-06T15:15:00Z",
+   "home_name": "Athletic",
+   "away_name": "Real Madrid",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Athletic in 5 of their last 6, Real Madrid in 6 of 6.",
+     "⚠ <b>Still:</b> Real Madrid kept 3 clean sheets in their last 6; Under 2.5 happens 41% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 59,
+    "bt": 60,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558810,
+   "utc": "2026-12-06T15:45:00Z",
+   "home_name": "Den Haag",
+   "away_name": "Excelsior",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Den Haag concede 2.2 and Excelsior 2.8 a game over their last 6.",
+     "⚽ <b>Over 2.5 habit:</b> 71% of Den Haag’s games and 79% of Excelsior’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Excelsior scored in only 2 of their last 6; Under 2.5 happens 30% of the time."
+    ],
+    "tags": [
+     "bl",
+     "hs"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 70,
+    "bt": 70,
+    "xg": "3.6",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559608,
+   "utc": "2026-12-06T16:15:00Z",
+   "home_name": "Stade Rennais",
+   "away_name": "Brest",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Stade Rennais in 6 of their last 6, Brest in 6 of 6.",
+     "⚠ <b>Still:</b> Brest kept 4 clean sheets in their last 6; Under 2.5 happens 32% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 68,
+    "bt": 69,
+    "xg": "3.5",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "bundesliga",
+   "id": 565880,
+   "utc": "2026-12-06T16:30:00Z",
+   "home_name": "Elversberg",
+   "away_name": "Stuttgart",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Elversberg scored in only 3 of their last 6; Under 2.5 happens 32% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 68,
+    "bt": 68,
+    "xg": "3.5",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558500,
+   "utc": "2026-12-06T17:00:00Z",
+   "home_name": "Juventus",
+   "away_name": "Udinese",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Juventus kept 3 clean sheets in their last 6; Under 2.5 happens 41% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 59,
+    "bt": 58,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559607,
+   "utc": "2026-12-06T19:45:00Z",
+   "home_name": "Marseille",
+   "away_name": "Nice",
+   "gl": {
+    "s": 9,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Marseille in 6 of their last 6, Nice in 6 of 6.",
+     "⚽ <b>Both leaky:</b> Marseille concede 1.5 and Nice 1.5 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 4.3 goals (league 3.0).",
+     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
+    ],
+    "tags": [
+     "bl",
+     "bs",
+     "hs"
+    ],
+    "theme": "Both leaky, both scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 68,
+    "bt": 68,
+    "xg": "3.5",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558505,
+   "utc": "2026-12-06T19:45:00Z",
+   "home_name": "Milan",
+   "away_name": "Parma",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Over 2.5 habit:</b> 62% of Milan’s games and 69% of Parma’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
+    ],
+    "tags": [
+     "hs"
+    ],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 65,
+    "bt": 55,
+    "xg": "3.4",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-04T08:05:01Z",
    "final": false
   }
  ]
