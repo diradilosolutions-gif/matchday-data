@@ -124,9 +124,13 @@ _FIT_CACHE = {}
 
 def fit_v2(fin, before_utc=None, half_life=180, prior=4.0, window_days=400):
     """Fit attack/defence ratings from games before `before_utc`. Cached per kick-off time."""
+    # The cache entry keeps a reference to `fin`, so Python cannot reuse its id for another league's list
+    # while the entry exists. (Bug fixed 4 Dec 2026: two leagues with the same number of finished games could
+    # get each other's ratings, and those games then showed no prediction.)
     key = (id(fin), len(fin), before_utc, half_life, prior, window_days)
-    if key in _FIT_CACHE:
-        return _FIT_CACHE[key]
+    hit = _FIT_CACHE.get(key)
+    if hit is not None and hit[0] is fin:
+        return hit[1]
     now = _ts(before_utc) if before_utc else max(_ts(m["utc"]) for m in fin) + 1
     games, counts = [], {}
     for m in fin:
@@ -139,7 +143,7 @@ def fit_v2(fin, before_utc=None, half_life=180, prior=4.0, window_days=400):
         counts[m["home"]] = counts.get(m["home"], 0) + 1
         counts[m["away"]] = counts.get(m["away"], 0) + 1
     if len(games) < 20:
-        _FIT_CACHE[key] = None
+        _FIT_CACHE[key] = (fin, None)
         return None
     W = sum(g[4] for g in games)
     mu_h = sum(g[2] * g[4] for g in games) / W   # league home scoring rate
@@ -164,7 +168,7 @@ def fit_v2(fin, before_utc=None, half_life=180, prior=4.0, window_days=400):
         att = {t: v / la for t, v in att.items()}
         dfn = {t: v / ld for t, v in dfn.items()}
     fit = {"mu_h": mu_h, "mu_a": mu_a, "att": att, "def": dfn, "n": counts}
-    _FIT_CACHE[key] = fit
+    _FIT_CACHE[key] = (fin, fit)
     if len(_FIT_CACHE) > 5000:
         _FIT_CACHE.clear()
     return fit
