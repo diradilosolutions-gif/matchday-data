@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:42:32Z",
+ "updated": "2026-12-06T20:45:17Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -3188,7 +3188,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "0–0"
   },
   {
    "lg": "ligue1",
@@ -3271,9 +3274,9 @@
    "fav_name": "Sevilla FC",
    "dog_name": "Málaga",
    "fav_side": "home",
-   "fp": 60,
-   "dp": 19,
-   "d": 22,
+   "fp": 61,
+   "dp": 18,
+   "d": 21,
    "s": 0,
    "why": [
     "Underdog case"
@@ -3281,7 +3284,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3307,7 +3310,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3333,7 +3336,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3345,9 +3348,9 @@
    "fav_name": "Swansea",
    "dog_name": "Bolton",
    "fav_side": "home",
-   "fp": 60,
-   "dp": 20,
-   "d": 21,
+   "fp": 59,
+   "dp": 19,
+   "d": 22,
    "s": 3,
    "why": [
     "Giant-killers"
@@ -3359,7 +3362,7 @@
     "gk"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3371,9 +3374,9 @@
    "fav_name": "Wrexham",
    "dog_name": "Charlton",
    "fav_side": "home",
-   "fp": 49,
+   "fp": 50,
    "dp": 22,
-   "d": 29,
+   "d": 28,
    "s": 0,
    "why": [
     "Underdog case"
@@ -3381,7 +3384,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3393,8 +3396,8 @@
    "fav_name": "West Brom",
    "dog_name": "Cardiff",
    "fav_side": "home",
-   "fp": 66,
-   "dp": 15,
+   "fp": 64,
+   "dp": 16,
    "d": 20,
    "s": 0,
    "why": [
@@ -3403,7 +3406,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3415,20 +3418,20 @@
    "fav_name": "West Ham",
    "dog_name": "Middlesbrough",
    "fav_side": "home",
-   "fp": 49,
-   "dp": 28,
+   "fp": 47,
+   "dp": 29,
    "d": 23,
    "s": 4,
    "why": [
     "Underdog case"
    ],
    "lines": [
-    "⚠ <b>Table disagrees:</b> West Ham sit 9th, below Middlesbrough (4th).",
-    "⚠ <b>Match-up favours the underdog:</b> West Ham: no edges · Middlesbrough: 1 moderate."
+    "⚠ <b>Table disagrees:</b> West Ham sit 9th, below Middlesbrough (2nd).",
+    "⚠ <b>Match-up favours the underdog:</b> West Ham: 1 marginal · Middlesbrough: 1 moderate, 1 marginal."
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3452,7 +3455,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3476,7 +3479,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3488,7 +3491,7 @@
    "fav_name": "Birmingham",
    "dog_name": "Watford",
    "fav_side": "home",
-   "fp": 67,
+   "fp": 68,
    "dp": 11,
    "d": 21,
    "s": 1,
@@ -3496,13 +3499,13 @@
     "Underdog case"
    ],
    "lines": [
-    "ℹ <b>Shock on record:</b> Watford beat Southampton 2–1 at home (they sit #5) this season. Worth knowing, though one-off upsets happen to most teams."
+    "ℹ <b>Shock on record:</b> Watford beat Southampton 2–1 at home (they sit #1) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3524,7 +3527,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   },
   {
@@ -3546,7 +3549,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:42:32Z",
+   "assessed_at": "2026-12-06T20:45:17Z",
    "final": false
   }
  ]
