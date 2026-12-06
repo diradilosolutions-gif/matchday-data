@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:51:38Z",
+ "updated": "2026-12-06T19:22:25Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -2554,7 +2554,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "champ",
@@ -2584,7 +2587,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -2619,7 +2622,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "4–0",
+   "total": 4
   },
   {
    "lg": "nl",
@@ -2649,7 +2655,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "3–2",
+   "total": 5
   },
   {
    "lg": "seriea",
@@ -2685,7 +2694,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "2–2",
+   "total": 4
   },
   {
    "lg": "laliga",
@@ -2718,7 +2730,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "nl",
@@ -2753,7 +2768,8 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true,
+   "void": true
   },
   {
    "lg": "ligue1",
@@ -2786,7 +2802,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "4–3",
+   "total": 7
   },
   {
    "lg": "bundesliga",
@@ -2816,7 +2835,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -2846,7 +2865,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "4–0",
+   "total": 4
   },
   {
    "lg": "ligue1",
@@ -2883,7 +2905,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -2948,7 +2970,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -2980,7 +3002,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -2995,7 +3017,7 @@
      "⚽ <b>Both keep scoring:</b> Sevilla FC in 5 of their last 6, Málaga in 5 of 6.",
      "⚽ <b>Both leaky:</b> Sevilla FC concede 1.7 and Málaga 2.5 a game over their last 6.",
      "⚽ <b>High-scoring form:</b> their recent games average 3.5 goals (league 3.0).",
-     "⚠ <b>Still:</b> Under 2.5 happens 36% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
     ],
     "tags": [
      "bl",
@@ -3006,7 +3028,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 64,
+    "o25": 65,
     "bt": 61,
     "xg": "3.3",
     "u25": null,
@@ -3017,7 +3039,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3052,7 +3074,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3085,7 +3107,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3123,7 +3145,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3158,7 +3180,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3224,7 +3246,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3259,7 +3281,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3294,7 +3316,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3329,7 +3351,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3364,7 +3386,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3397,7 +3419,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3430,7 +3452,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3460,7 +3482,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   },
   {
@@ -3493,7 +3515,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T07:51:38Z",
+   "assessed_at": "2026-12-06T19:22:25Z",
    "final": false
   }
  ]

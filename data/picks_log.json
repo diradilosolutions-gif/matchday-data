@@ -6592,8 +6592,8 @@
   "fair_odds": 1.25,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-2"
  },
  {
   "id": "epl:560672:dog15",
@@ -6609,8 +6609,8 @@
   "fair_odds": 1.17,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-1"
  },
  {
   "id": "laliga:564777:dog15",
@@ -6643,8 +6643,8 @@
   "fair_odds": 1.25,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-0"
  },
  {
   "id": "laliga:564768:dog15",
@@ -6660,8 +6660,8 @@
   "fair_odds": 1.26,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-0"
  },
  {
   "id": "laliga:564775:over15",
@@ -6677,8 +6677,8 @@
   "fair_odds": 1.22,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-1"
  },
  {
   "id": "laliga:564774:dog15",
@@ -6728,8 +6728,8 @@
   "fair_odds": 1.24,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-2"
  },
  {
   "id": "seriea:558504:over15",
@@ -6745,8 +6745,8 @@
   "fair_odds": 1.11,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-2"
  },
  {
   "id": "seriea:558500:over15",
@@ -6762,8 +6762,8 @@
   "fair_odds": 1.22,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "4-0"
  },
  {
   "id": "seriea:558505:over15",
@@ -6830,8 +6830,8 @@
   "fair_odds": 1.14,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "4-3"
  },
  {
   "id": "ligue1:559607:over15",
@@ -6881,8 +6881,8 @@
   "fair_odds": 1.09,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-1"
  },
  {
   "id": "nl:558811:over15",
@@ -6898,8 +6898,8 @@
   "fair_odds": 1.05,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "4-0"
  },
  {
   "id": "nl:558818:over15",
@@ -6915,8 +6915,8 @@
   "fair_odds": 1.1,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-2"
  },
  {
   "id": "nl:558810:over15",
@@ -6949,8 +6949,8 @@
   "fair_odds": 1.2,
   "odds": null,
   "created_at": "2026-12-03T03:31:09Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-2"
  },
  {
   "id": "ppl:567373:dog15",
