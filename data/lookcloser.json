@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:48:48Z",
+ "updated": "2026-12-06T07:51:38Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -2884,7 +2884,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -2912,7 +2912,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -2938,7 +2938,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -2960,7 +2960,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -2986,7 +2986,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3008,7 +3008,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3020,7 +3020,7 @@
    "fav_name": "Newcastle",
    "dog_name": "Sunderland",
    "fav_side": "home",
-   "fp": 55,
+   "fp": 54,
    "dp": 20,
    "d": 26,
    "s": 0,
@@ -3030,7 +3030,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3042,7 +3042,7 @@
    "fav_name": "Real Madrid",
    "dog_name": "Athletic",
    "fav_side": "away",
-   "fp": 52,
+   "fp": 53,
    "dp": 23,
    "d": 24,
    "s": 0,
@@ -3052,7 +3052,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3064,8 +3064,8 @@
    "fav_name": "Gil Vicente",
    "dog_name": "Amadora",
    "fav_side": "away",
-   "fp": 49,
-   "dp": 25,
+   "fp": 50,
+   "dp": 24,
    "d": 26,
    "s": 0,
    "why": [
@@ -3074,7 +3074,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3106,7 +3106,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3128,7 +3128,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3140,8 +3140,8 @@
    "fav_name": "Vitória SC",
    "dog_name": "Estoril Praia",
    "fav_side": "away",
-   "fp": 55,
-   "dp": 19,
+   "fp": 56,
+   "dp": 18,
    "d": 26,
    "s": 3,
    "why": [
@@ -3154,7 +3154,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3176,7 +3176,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3198,7 +3198,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3210,8 +3210,8 @@
    "fav_name": "Atleti",
    "dog_name": "Real Betis",
    "fav_side": "home",
-   "fp": 55,
-   "dp": 20,
+   "fp": 54,
+   "dp": 21,
    "d": 25,
    "s": 5,
    "why": [
@@ -3219,14 +3219,14 @@
    ],
    "lines": [
     "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Real Betis have won 3 and lost just 1 of 7 away games (43% wins; league norm 34%).",
-    "📌 <b>Underdog keeps scoring:</b> Real Betis have scored in 12 of 14 games this season, including 2 of their 3 defeats. A usual team in this league scores in about 75%."
+    "📌 <b>Underdog keeps scoring:</b> Real Betis have scored in 12 of 14 games this season, including 2 of their 3 defeats. A usual team in this league scores in about 74%."
    ],
    "tags": [
     "sa",
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3238,9 +3238,9 @@
    "fav_name": "Sevilla FC",
    "dog_name": "Málaga",
    "fav_side": "home",
-   "fp": 61,
-   "dp": 18,
-   "d": 21,
+   "fp": 60,
+   "dp": 19,
+   "d": 22,
    "s": 0,
    "why": [
     "Underdog case"
@@ -3248,7 +3248,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3274,7 +3274,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3300,7 +3300,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3312,9 +3312,9 @@
    "fav_name": "Swansea",
    "dog_name": "Bolton",
    "fav_side": "home",
-   "fp": 60,
-   "dp": 20,
-   "d": 21,
+   "fp": 59,
+   "dp": 19,
+   "d": 22,
    "s": 3,
    "why": [
     "Giant-killers"
@@ -3326,7 +3326,7 @@
     "gk"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3338,9 +3338,9 @@
    "fav_name": "Wrexham",
    "dog_name": "Charlton",
    "fav_side": "home",
-   "fp": 49,
+   "fp": 50,
    "dp": 22,
-   "d": 29,
+   "d": 28,
    "s": 0,
    "why": [
     "Underdog case"
@@ -3348,7 +3348,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3360,8 +3360,8 @@
    "fav_name": "West Brom",
    "dog_name": "Cardiff",
    "fav_side": "home",
-   "fp": 66,
-   "dp": 15,
+   "fp": 64,
+   "dp": 16,
    "d": 20,
    "s": 0,
    "why": [
@@ -3370,7 +3370,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3382,20 +3382,20 @@
    "fav_name": "West Ham",
    "dog_name": "Middlesbrough",
    "fav_side": "home",
-   "fp": 49,
-   "dp": 28,
+   "fp": 47,
+   "dp": 29,
    "d": 23,
    "s": 4,
    "why": [
     "Underdog case"
    ],
    "lines": [
-    "⚠ <b>Table disagrees:</b> West Ham sit 9th, below Middlesbrough (4th).",
-    "⚠ <b>Match-up favours the underdog:</b> West Ham: no edges · Middlesbrough: 1 marginal."
+    "⚠ <b>Table disagrees:</b> West Ham sit 9th, below Middlesbrough (2nd).",
+    "⚠ <b>Match-up favours the underdog:</b> West Ham: 1 marginal · Middlesbrough: 1 moderate, 1 marginal."
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3419,7 +3419,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3443,7 +3443,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3455,7 +3455,7 @@
    "fav_name": "Birmingham",
    "dog_name": "Watford",
    "fav_side": "home",
-   "fp": 67,
+   "fp": 68,
    "dp": 11,
    "d": 21,
    "s": 1,
@@ -3463,13 +3463,13 @@
     "Underdog case"
    ],
    "lines": [
-    "ℹ <b>Shock on record:</b> Watford beat Southampton 2–1 at home (they sit #5) this season. Worth knowing, though one-off upsets happen to most teams."
+    "ℹ <b>Shock on record:</b> Watford beat Southampton 2–1 at home (they sit #1) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3491,7 +3491,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   },
   {
@@ -3513,7 +3513,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T05:48:48Z",
+   "assessed_at": "2026-12-06T07:51:38Z",
    "final": false
   }
  ]
