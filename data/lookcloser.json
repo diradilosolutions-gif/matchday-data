@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:22:25Z",
+ "updated": "2026-12-06T19:42:32Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -2916,7 +2916,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "nl",
@@ -3131,7 +3134,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "5–2"
   },
   {
    "lg": "seriea",
@@ -3254,7 +3260,7 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-12-06T19:22:25Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -3265,9 +3271,9 @@
    "fav_name": "Sevilla FC",
    "dog_name": "Málaga",
    "fav_side": "home",
-   "fp": 61,
-   "dp": 18,
-   "d": 21,
+   "fp": 60,
+   "dp": 19,
+   "d": 22,
    "s": 0,
    "why": [
     "Underdog case"
@@ -3275,7 +3281,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3301,7 +3307,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3327,7 +3333,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3339,9 +3345,9 @@
    "fav_name": "Swansea",
    "dog_name": "Bolton",
    "fav_side": "home",
-   "fp": 59,
-   "dp": 19,
-   "d": 22,
+   "fp": 60,
+   "dp": 20,
+   "d": 21,
    "s": 3,
    "why": [
     "Giant-killers"
@@ -3353,7 +3359,7 @@
     "gk"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3365,9 +3371,9 @@
    "fav_name": "Wrexham",
    "dog_name": "Charlton",
    "fav_side": "home",
-   "fp": 50,
+   "fp": 49,
    "dp": 22,
-   "d": 28,
+   "d": 29,
    "s": 0,
    "why": [
     "Underdog case"
@@ -3375,7 +3381,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3387,8 +3393,8 @@
    "fav_name": "West Brom",
    "dog_name": "Cardiff",
    "fav_side": "home",
-   "fp": 64,
-   "dp": 16,
+   "fp": 66,
+   "dp": 15,
    "d": 20,
    "s": 0,
    "why": [
@@ -3397,7 +3403,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3409,20 +3415,20 @@
    "fav_name": "West Ham",
    "dog_name": "Middlesbrough",
    "fav_side": "home",
-   "fp": 47,
-   "dp": 29,
+   "fp": 49,
+   "dp": 28,
    "d": 23,
    "s": 4,
    "why": [
     "Underdog case"
    ],
    "lines": [
-    "⚠ <b>Table disagrees:</b> West Ham sit 9th, below Middlesbrough (2nd).",
-    "⚠ <b>Match-up favours the underdog:</b> West Ham: 1 marginal · Middlesbrough: 1 moderate, 1 marginal."
+    "⚠ <b>Table disagrees:</b> West Ham sit 9th, below Middlesbrough (4th).",
+    "⚠ <b>Match-up favours the underdog:</b> West Ham: no edges · Middlesbrough: 1 moderate."
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3446,7 +3452,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3470,7 +3476,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3482,7 +3488,7 @@
    "fav_name": "Birmingham",
    "dog_name": "Watford",
    "fav_side": "home",
-   "fp": 68,
+   "fp": 67,
    "dp": 11,
    "d": 21,
    "s": 1,
@@ -3490,13 +3496,13 @@
     "Underdog case"
    ],
    "lines": [
-    "ℹ <b>Shock on record:</b> Watford beat Southampton 2–1 at home (they sit #1) this season. Worth knowing, though one-off upsets happen to most teams."
+    "ℹ <b>Shock on record:</b> Watford beat Southampton 2–1 at home (they sit #5) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3518,7 +3524,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   },
   {
@@ -3540,7 +3546,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-06T19:22:25Z",
+   "assessed_at": "2026-12-06T19:42:32Z",
    "final": false
   }
  ]
