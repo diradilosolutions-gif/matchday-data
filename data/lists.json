@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:45:17Z",
+ "updated": "2026-12-07T04:45:42Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -2911,7 +2911,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "1–0",
+   "total": 1
   },
   {
    "lg": "seriea",
@@ -2976,7 +2979,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-06T07:51:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "1–0",
+   "total": 1
   },
   {
    "lg": "seriea",
@@ -3008,7 +3014,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3018,23 +3024,21 @@
    "home_name": "Sevilla FC",
    "away_name": "Málaga",
    "gl": {
-    "s": 8,
+    "s": 6,
     "lines": [
      "⚽ <b>Both keep scoring:</b> Sevilla FC in 5 of their last 6, Málaga in 5 of 6.",
      "⚽ <b>Both leaky:</b> Sevilla FC concede 1.7 and Málaga 2.5 a game over their last 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 3.5 goals (league 3.0).",
-     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 36% of the time."
     ],
     "tags": [
      "bl",
-     "bs",
-     "hs"
+     "bs"
     ],
     "theme": "Both leaky, both scoring",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 65,
+    "o25": 64,
     "bt": 61,
     "xg": "3.3",
     "u25": null,
@@ -3045,7 +3049,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3080,7 +3084,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3113,7 +3117,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3123,13 +3127,13 @@
    "home_name": "Swansea",
    "away_name": "Bolton",
    "gl": {
-    "s": 9,
+    "s": 10,
     "lines": [
      "⚽ <b>Both keep scoring:</b> Swansea in 6 of their last 6, Bolton in 6 of 6.",
-     "⚽ <b>Both leaky:</b> Swansea concede 1.5 and Bolton 2.0 a game over their last 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 3.6 goals (league 2.8).",
-     "⚽ <b>Over 2.5 habit:</b> 72% of Swansea’s games and 67% of Bolton’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 34% of the time."
+     "⚽ <b>Both leaky:</b> Swansea concede 1.8 and Bolton 1.7 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.7 goals (league 2.8).",
+     "⚽ <b>Over 2.5 habit:</b> 74% of Swansea’s games and 68% of Bolton’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 31% of the time."
     ],
     "tags": [
      "bl",
@@ -3140,9 +3144,9 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 66,
-    "bt": 63,
-    "xg": "3.4",
+    "o25": 69,
+    "bt": 65,
+    "xg": "3.6",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -3151,7 +3155,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3163,8 +3167,8 @@
    "gl": {
     "s": 5,
     "lines": [
-     "⚽ <b>Both keep scoring:</b> Blackburn in 5 of their last 6, Norwich in 6 of 6.",
-     "⚽ <b>Over 2.5 habit:</b> 72% of Blackburn’s games and 72% of Norwich’s had 3+ goals this season.",
+     "⚽ <b>Both keep scoring:</b> Blackburn in 6 of their last 6, Norwich in 6 of 6.",
+     "⚽ <b>Over 2.5 habit:</b> 74% of Blackburn’s games and 68% of Norwich’s had 3+ goals this season.",
      "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
     ],
     "tags": [
@@ -3175,9 +3179,9 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 66,
+    "o25": 65,
     "bt": 67,
-    "xg": "3.4",
+    "xg": "3.3",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -3186,7 +3190,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3195,44 +3199,11 @@
    "utc": "2026-12-08T19:45:00Z",
    "home_name": "West Brom",
    "away_name": "Cardiff",
-   "sf": {
-    "s": 12,
-    "lines": [
-     "✅ <b>Match-up backs them:</b> West Brom: 3 strong, 1 moderate · Cardiff: no edges.",
-     "✅ <b>Strong home record:</b> West Brom take 2.0 points a game (league norm 1.6), 5 won and 1 lost of 9.",
-     "✅ <b>In form:</b> West Brom have 14 points from their last 6 (W D W D W W, latest on the right).",
-     "✅ <b>Clean record:</b> no upset signs. Cardiff have won 1 of their 8 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
-     "✅ <b>Underdog poor away:</b> Cardiff take 0.2 points a game (league norm 1.2), 0 won of 9.",
-     "✅ <b>Underdog out of form:</b> Cardiff have 4 points from their last 6 (L D W L L L).",
-     "✅ <b>Underdog struggling to score:</b> Cardiff scored in only 3 of their last 6.",
-     "✅ <b>Table agrees:</b> West Brom 4th, Cardiff 19th.",
-     "⚠ <b>Still:</b> they fail to win 36% of the time (draw 20%, Cardiff 16%)."
-    ],
-    "tags": [
-     "fs",
-     "ow",
-     "mu"
-    ],
-    "theme": "Everything lines up",
-    "fp": 64,
-    "dp": 16,
-    "d": 20,
-    "o25": null,
-    "bt": null,
-    "xg": null,
-    "u25": null,
-    "nb": null,
-    "hp": null,
-    "ap": null,
-    "fav_name": "West Brom",
-    "dog_name": "Cardiff",
-    "fav_side": "home"
-   },
    "gl": {
-    "s": 3,
+    "s": 4,
     "lines": [
      "⚽ <b>High-scoring form:</b> their recent games average 3.8 goals (league 2.8).",
-     "⚠ <b>Still:</b> Cardiff scored in only 3 of their last 6; Under 2.5 happens 34% of the time."
+     "⚠ <b>Still:</b> West Brom kept 3 clean sheets in their last 6; Under 2.5 happens 33% of the time."
     ],
     "tags": [
      "hs"
@@ -3241,7 +3212,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 66,
+    "o25": 67,
     "bt": 60,
     "xg": "3.4",
     "u25": null,
@@ -3252,7 +3223,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3287,7 +3258,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3322,7 +3293,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3357,7 +3328,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3392,7 +3363,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3425,7 +3396,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3458,7 +3429,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3488,7 +3459,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   },
   {
@@ -3498,20 +3469,17 @@
    "home_name": "West Ham",
    "away_name": "Middlesbrough",
    "gl": {
-    "s": 3,
+    "s": 2,
     "lines": [
-     "⚽ <b>Over 2.5 habit:</b> 63% of West Ham’s games and 61% of Middlesbrough’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Middlesbrough kept 3 clean sheets in their last 6; Under 2.5 happens 32% of the time."
+     "⚠ <b>Still:</b> Middlesbrough scored in only 3 of their last 6; Under 2.5 happens 33% of the time."
     ],
-    "tags": [
-     "hs"
-    ],
+    "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 68,
-    "bt": 68,
+    "o25": 67,
+    "bt": 67,
     "xg": "3.5",
     "u25": null,
     "nb": null,
@@ -3521,7 +3489,265 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-06T20:45:17Z",
+   "assessed_at": "2026-12-07T04:45:42Z",
+   "final": false
+  },
+  {
+   "lg": "ucl",
+   "id": 575422,
+   "utc": "2026-12-09T17:45:00Z",
+   "home_name": "Real Betis",
+   "away_name": "Como 1907",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Real Betis in 5 of their last 5, Como 1907 in 5 of 5.",
+     "⚠ <b>Still:</b> Under 2.5 happens 22% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 78,
+    "bt": 77,
+    "xg": "4.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-07T04:45:42Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 561997,
+   "utc": "2026-12-09T20:00:00Z",
+   "home_name": "Southampton",
+   "away_name": "Burnley",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Southampton in 5 of their last 6, Burnley in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 68,
+    "bt": 59,
+    "xg": "3.5",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-07T04:45:42Z",
+   "final": false
+  },
+  {
+   "lg": "ucl",
+   "id": 575280,
+   "utc": "2026-12-09T20:00:00Z",
+   "home_name": "Arsenal",
+   "away_name": "Real Madrid",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Arsenal in 5 of their last 5, Real Madrid in 5 of 5.",
+     "⚠ <b>Still:</b> Under 2.5 happens 25% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 75,
+    "bt": 74,
+    "xg": "3.9",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-07T04:45:42Z",
+   "final": false
+  },
+  {
+   "lg": "ucl",
+   "id": 575317,
+   "utc": "2026-12-09T20:00:00Z",
+   "home_name": "LASK",
+   "away_name": "Fenerbahçe",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both leaky:</b> LASK concede 2.0 and Fenerbahçe 2.2 a game over their last 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 24% of the time."
+    ],
+    "tags": [
+     "bl"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 76,
+    "bt": 73,
+    "xg": "4.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-07T04:45:42Z",
+   "final": false
+  },
+  {
+   "lg": "ucl",
+   "id": 575315,
+   "utc": "2026-12-09T20:00:00Z",
+   "home_name": "RC Lens",
+   "away_name": "Bodø/Glimt",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Both leaky:</b> RC Lens concede 3.8 and Bodø/Glimt 1.8 a game over their last 6.",
+     "⚠ <b>Still:</b> Bodø/Glimt kept 3 clean sheets in their last 5; Under 2.5 happens 30% of the time."
+    ],
+    "tags": [
+     "bl"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 70,
+    "bt": 71,
+    "xg": "3.6",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-07T04:45:42Z",
+   "final": false
+  },
+  {
+   "lg": "ucl",
+   "id": 575286,
+   "utc": "2026-12-09T20:00:00Z",
+   "home_name": "Dortmund",
+   "away_name": "Inter",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Dortmund in 4 of their last 5, Inter in 5 of 5.",
+     "⚠ <b>Still:</b> Inter kept 3 clean sheets in their last 5; Under 2.5 happens 36% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 64,
+    "bt": 66,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-07T04:45:42Z",
+   "final": false
+  },
+  {
+   "lg": "ucl",
+   "id": 575295,
+   "utc": "2026-12-09T20:00:00Z",
+   "home_name": "Liverpool",
+   "away_name": "Porto",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 21% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 79,
+    "bt": 74,
+    "xg": "4.2",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-07T04:45:42Z",
+   "final": false
+  },
+  {
+   "lg": "ucl",
+   "id": 575322,
+   "utc": "2026-12-09T20:00:00Z",
+   "home_name": "Stuttgart",
+   "away_name": "Lille",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 34% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 66,
+    "bt": 64,
+    "xg": "3.4",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-07T04:45:42Z",
    "final": false
   }
  ]
