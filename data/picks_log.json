@@ -6983,8 +6983,8 @@
   "fair_odds": 1.17,
   "odds": null,
   "created_at": "2026-12-04T08:04:39Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "6-1"
  },
  {
   "id": "seriea:558506:over15",
@@ -7000,8 +7000,8 @@
   "fair_odds": 1.25,
   "odds": null,
   "created_at": "2026-12-04T08:04:39Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-1"
  },
  {
   "id": "seriea:558506:dog15",
@@ -7017,8 +7017,8 @@
   "fair_odds": 1.22,
   "odds": null,
   "created_at": "2026-12-04T08:04:39Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-1"
  },
  {
   "id": "seriea:558503:dog15",
@@ -7034,8 +7034,8 @@
   "fair_odds": 1.24,
   "odds": null,
   "created_at": "2026-12-04T08:04:39Z",
-  "won": null,
-  "score": null
+  "won": false,
+  "score": "3-1"
  },
  {
   "id": "ppl:567367:over15",
@@ -7051,8 +7051,8 @@
   "fair_odds": 1.28,
   "odds": null,
   "created_at": "2026-12-04T08:04:39Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "4-2"
  },
  {
   "id": "champ:561990:over15",
@@ -7612,6 +7612,108 @@
   "fair_odds": 1.27,
   "odds": null,
   "created_at": "2026-12-05T20:44:12Z",
+  "won": false,
+  "score": "4-2"
+ },
+ {
+  "id": "laliga:564783:over15",
+  "league": "laliga",
+  "match_id": 564783,
+  "utc": "2026-12-11T20:00:00Z",
+  "home": "Elche",
+  "away": "Sevilla FC",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.85,
+  "fair_odds": 1.18,
+  "odds": null,
+  "created_at": "2026-12-08T02:20:19Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "seriea:558491:over15",
+  "league": "seriea",
+  "match_id": 558491,
+  "utc": "2026-12-11T19:45:00Z",
+  "home": "Udinese",
+  "away": "Frosinone",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.908,
+  "fair_odds": 1.1,
+  "odds": null,
+  "created_at": "2026-12-08T02:20:19Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ligue1:559602:over15",
+  "league": "ligue1",
+  "match_id": 559602,
+  "utc": "2026-12-11T19:45:00Z",
+  "home": "Auxerre",
+  "away": "Toulouse",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.828,
+  "fair_odds": 1.21,
+  "odds": null,
+  "created_at": "2026-12-08T02:20:19Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "champ:562006:over15",
+  "league": "champ",
+  "match_id": 562006,
+  "utc": "2026-12-11T20:00:00Z",
+  "home": "Bolton",
+  "away": "Wrexham",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.789,
+  "fair_odds": 1.27,
+  "odds": null,
+  "created_at": "2026-12-08T02:20:19Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "champ:562006:dog15",
+  "league": "champ",
+  "match_id": 562006,
+  "utc": "2026-12-11T20:00:00Z",
+  "home": "Bolton",
+  "away": "Wrexham",
+  "market": "dog15",
+  "label": "Underdog +1.5 handicap",
+  "side": "away",
+  "model_prob": 0.801,
+  "fair_odds": 1.25,
+  "odds": null,
+  "created_at": "2026-12-08T02:20:19Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ppl:567375:dog15",
+  "league": "ppl",
+  "match_id": 567375,
+  "utc": "2026-12-11T20:15:00Z",
+  "home": "Acad. Viseu",
+  "away": "Arouca",
+  "market": "dog15",
+  "label": "Underdog +1.5 handicap",
+  "side": "home",
+  "model_prob": 0.823,
+  "fair_odds": 1.22,
+  "odds": null,
+  "created_at": "2026-12-08T02:20:19Z",
   "won": null,
   "score": null
  }
