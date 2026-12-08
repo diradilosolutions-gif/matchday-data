@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:49:28Z",
+ "updated": "2026-12-08T22:26:09Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -3091,7 +3091,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T02:20:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "4–2",
+   "total": 6
   },
   {
    "lg": "ucl",
@@ -3124,7 +3127,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T02:20:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "3–2",
+   "total": 5
   },
   {
    "lg": "champ",
@@ -3162,7 +3168,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "1–2",
+   "total": 3
   },
   {
    "lg": "champ",
@@ -3197,7 +3206,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "2–2",
+   "total": 4
   },
   {
    "lg": "champ",
@@ -3230,7 +3242,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "ucl",
@@ -3265,7 +3280,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "ucl",
@@ -3300,7 +3318,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "ucl",
@@ -3335,7 +3356,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "ucl",
@@ -3370,7 +3394,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "3–3",
+   "total": 6
   },
   {
    "lg": "ucl",
@@ -3403,7 +3430,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "ucl",
@@ -3436,7 +3466,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "0–0",
+   "total": 0
   },
   {
    "lg": "ucl",
@@ -3466,7 +3499,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "3–5",
+   "total": 8
   },
   {
    "lg": "champ",
@@ -3496,7 +3532,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "0–2",
+   "total": 2
   },
   {
    "lg": "ucl",
@@ -3528,7 +3567,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3541,7 +3580,7 @@
     "s": 5,
     "lines": [
      "⚽ <b>Both keep scoring:</b> Southampton in 5 of their last 6, Burnley in 5 of 6.",
-     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 33% of the time."
     ],
     "tags": [
      "bs"
@@ -3550,7 +3589,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 68,
+    "o25": 67,
     "bt": 59,
     "xg": "3.5",
     "u25": null,
@@ -3561,7 +3600,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3594,7 +3633,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3627,7 +3666,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3640,7 +3679,7 @@
     "s": 4,
     "lines": [
      "⚽ <b>Both leaky:</b> RC Lens concede 3.8 and Bodø/Glimt 1.8 a game over their last 6.",
-     "⚠ <b>Still:</b> Bodø/Glimt kept 3 clean sheets in their last 5; Under 2.5 happens 30% of the time."
+     "⚠ <b>Still:</b> Bodø/Glimt kept 3 clean sheets in their last 5; Under 2.5 happens 29% of the time."
     ],
     "tags": [
      "bl"
@@ -3649,7 +3688,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 70,
+    "o25": 71,
     "bt": 71,
     "xg": "3.6",
     "u25": null,
@@ -3660,7 +3699,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3693,7 +3732,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3705,16 +3744,16 @@
    "gl": {
     "s": 3,
     "lines": [
-     "⚠ <b>Still:</b> Under 2.5 happens 21% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 20% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 79,
+    "o25": 80,
     "bt": 74,
-    "xg": "4.2",
+    "xg": "4.3",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -3723,7 +3762,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3735,16 +3774,16 @@
    "gl": {
     "s": 2,
     "lines": [
-     "⚠ <b>Still:</b> Under 2.5 happens 34% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 66,
-    "bt": 64,
-    "xg": "3.4",
+    "o25": 65,
+    "bt": 63,
+    "xg": "3.3",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -3753,7 +3792,100 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558491,
+   "utc": "2026-12-11T19:45:00Z",
+   "home_name": "Udinese",
+   "away_name": "Frosinone",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Udinese concede 2.0 and Frosinone 1.8 a game over their last 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 25% of the time."
+    ],
+    "tags": [
+     "bl"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 75,
+    "bt": 73,
+    "xg": "3.9",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-08T22:26:09Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559602,
+   "utc": "2026-12-11T19:45:00Z",
+   "home_name": "Auxerre",
+   "away_name": "Toulouse",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Toulouse scored in only 3 of their last 6; Under 2.5 happens 39% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 61,
+    "bt": 63,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-08T22:26:09Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564783,
+   "utc": "2026-12-11T20:00:00Z",
+   "home_name": "Elche",
+   "away_name": "Sevilla FC",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Elche scored in only 3 of their last 6; Under 2.5 happens 36% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 64,
+    "bt": 66,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   }
  ]

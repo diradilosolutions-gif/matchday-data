@@ -7068,8 +7068,8 @@
   "fair_odds": 1.17,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-2"
  },
  {
   "id": "champ:561990:dog15",
@@ -7085,8 +7085,8 @@
   "fair_odds": 1.28,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-2"
  },
  {
   "id": "champ:561991:over15",
@@ -7102,8 +7102,8 @@
   "fair_odds": 1.17,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-1"
  },
  {
   "id": "champ:561993:over15",
@@ -7119,8 +7119,8 @@
   "fair_odds": 1.25,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-2"
  },
  {
   "id": "champ:561993:dog15",
@@ -7136,8 +7136,8 @@
   "fair_odds": 1.23,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-2"
  },
  {
   "id": "champ:561994:over15",
@@ -7153,8 +7153,8 @@
   "fair_odds": 1.17,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-2"
  },
  {
   "id": "champ:561995:dog15",
@@ -7170,8 +7170,8 @@
   "fair_odds": 1.25,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "0-1"
  },
  {
   "id": "champ:561989:over15",
@@ -7187,8 +7187,8 @@
   "fair_odds": 1.14,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "0-2"
  },
  {
   "id": "ucl:575413:over15",
@@ -7204,8 +7204,8 @@
   "fair_odds": 1.08,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "4-2"
  },
  {
   "id": "ucl:575414:over15",
@@ -7221,8 +7221,8 @@
   "fair_odds": 1.11,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-2"
  },
  {
   "id": "ucl:575415:over15",
@@ -7238,8 +7238,8 @@
   "fair_odds": 1.05,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-1"
  },
  {
   "id": "ucl:575416:over15",
@@ -7255,8 +7255,8 @@
   "fair_odds": 1.07,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-1"
  },
  {
   "id": "ucl:575417:over15",
@@ -7272,8 +7272,8 @@
   "fair_odds": 1.1,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-5"
  },
  {
   "id": "ucl:575418:over15",
@@ -7289,8 +7289,8 @@
   "fair_odds": 1.08,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-1"
  },
  {
   "id": "ucl:575419:over15",
@@ -7306,8 +7306,8 @@
   "fair_odds": 1.11,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": false,
+  "score": "0-0"
  },
  {
   "id": "ucl:575420:over15",
@@ -7323,8 +7323,8 @@
   "fair_odds": 1.1,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-1"
  },
  {
   "id": "ucl:575421:over15",
@@ -7340,8 +7340,8 @@
   "fair_odds": 1.14,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-3"
  },
  {
   "id": "ucl:575421:dog15",
@@ -7357,8 +7357,8 @@
   "fair_odds": 1.26,
   "odds": null,
   "created_at": "2026-12-04T21:01:32Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-3"
  },
  {
   "id": "laliga:564698:over15",
@@ -8190,6 +8190,142 @@
   "fair_odds": 1.25,
   "odds": null,
   "created_at": "2026-12-08T18:49:07Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "laliga:564785:over15",
+  "league": "laliga",
+  "match_id": 564785,
+  "utc": "2026-12-12T20:00:00Z",
+  "home": "Real Betis",
+  "away": "Santander",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.925,
+  "fair_odds": 1.08,
+  "odds": null,
+  "created_at": "2026-12-08T22:25:49Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ligue1:559595:over15",
+  "league": "ligue1",
+  "match_id": 559595,
+  "utc": "2026-12-12T19:45:00Z",
+  "home": "Nice",
+  "away": "RC Lens",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.847,
+  "fair_odds": 1.18,
+  "odds": null,
+  "created_at": "2026-12-08T22:25:49Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ligue1:559597:over15",
+  "league": "ligue1",
+  "match_id": 559597,
+  "utc": "2026-12-12T19:45:00Z",
+  "home": "Angers SCO",
+  "away": "Strasbourg",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.879,
+  "fair_odds": 1.14,
+  "odds": null,
+  "created_at": "2026-12-08T22:25:49Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ligue1:559598:over15",
+  "league": "ligue1",
+  "match_id": 559598,
+  "utc": "2026-12-12T19:45:00Z",
+  "home": "Brest",
+  "away": "Troyes",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.827,
+  "fair_odds": 1.21,
+  "odds": null,
+  "created_at": "2026-12-08T22:25:49Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ligue1:559599:over15",
+  "league": "ligue1",
+  "match_id": 559599,
+  "utc": "2026-12-12T19:45:00Z",
+  "home": "Le Havre",
+  "away": "Le Mans",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.827,
+  "fair_odds": 1.21,
+  "odds": null,
+  "created_at": "2026-12-08T22:25:49Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "nl:558802:over15",
+  "league": "nl",
+  "match_id": 558802,
+  "utc": "2026-12-12T20:00:00Z",
+  "home": "Zwolle",
+  "away": "Excelsior",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.823,
+  "fair_odds": 1.22,
+  "odds": null,
+  "created_at": "2026-12-08T22:25:49Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "nl:558802:dog15",
+  "league": "nl",
+  "match_id": 558802,
+  "utc": "2026-12-12T20:00:00Z",
+  "home": "Zwolle",
+  "away": "Excelsior",
+  "market": "dog15",
+  "label": "Underdog +1.5 handicap",
+  "side": "home",
+  "model_prob": 0.799,
+  "fair_odds": 1.25,
+  "odds": null,
+  "created_at": "2026-12-08T22:25:49Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ppl:567376:dog15",
+  "league": "ppl",
+  "match_id": 567376,
+  "utc": "2026-12-12T20:30:00Z",
+  "home": "Gil Vicente",
+  "away": "Sporting CP",
+  "market": "dog15",
+  "label": "Underdog +1.5 handicap",
+  "side": "home",
+  "model_prob": 0.81,
+  "fair_odds": 1.23,
+  "odds": null,
+  "created_at": "2026-12-08T22:25:49Z",
   "won": null,
   "score": null
  }

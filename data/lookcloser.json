@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:49:28Z",
+ "updated": "2026-12-08T22:26:09Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -3323,7 +3323,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-08T02:20:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "4–2"
   },
   {
    "lg": "ucl",
@@ -3349,7 +3352,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T02:20:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–2"
   },
   {
    "lg": "champ",
@@ -3375,7 +3381,10 @@
    ],
    "theme": "Giant-killers",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "1–2"
   },
   {
    "lg": "champ",
@@ -3397,7 +3406,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–0"
   },
   {
    "lg": "champ",
@@ -3419,7 +3431,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "champ",
@@ -3444,7 +3459,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–2"
   },
   {
    "lg": "ucl",
@@ -3468,7 +3486,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "0–0"
   },
   {
    "lg": "ucl",
@@ -3492,7 +3513,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "champ",
@@ -3518,7 +3542,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "3–3"
   },
   {
    "lg": "ucl",
@@ -3540,7 +3567,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–1"
   },
   {
    "lg": "ucl",
@@ -3562,7 +3592,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-08T18:49:28Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "3–5"
   },
   {
    "lg": "ucl",
@@ -3573,9 +3606,9 @@
    "fav_name": "Shaktar",
    "dog_name": "Sl. Bratislava",
    "fav_side": "away",
-   "fp": 48,
+   "fp": 49,
    "dp": 26,
-   "d": 26,
+   "d": 25,
    "s": 2,
    "why": [
     "Shaky favourite"
@@ -3587,7 +3620,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3599,7 +3632,7 @@
    "fav_name": "Stoke",
    "dog_name": "Lincoln City",
    "fav_side": "away",
-   "fp": 48,
+   "fp": 49,
    "dp": 24,
    "d": 28,
    "s": 0,
@@ -3609,7 +3642,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3648,7 +3681,7 @@
    "fav_name": "LASK",
    "dog_name": "Fenerbahçe",
    "fav_side": "home",
-   "fp": 55,
+   "fp": 54,
    "dp": 25,
    "d": 21,
    "s": 1,
@@ -3662,7 +3695,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3676,19 +3709,19 @@
    "fav_side": "home",
    "fp": 56,
    "dp": 22,
-   "d": 22,
+   "d": 23,
    "s": 1,
    "why": [
     "Underdog case"
    ],
    "lines": [
-    "ℹ <b>Shock on record:</b> Lille beat Bayern 2–1 at home (they sit #15) this season. Worth knowing, though one-off upsets happen to most teams."
+    "ℹ <b>Shock on record:</b> Lille beat Bayern 2–1 at home (they sit #16) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3714,7 +3747,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   },
   {
@@ -3736,7 +3769,106 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T18:49:28Z",
+   "assessed_at": "2026-12-08T22:26:09Z",
+   "final": false
+  },
+  {
+   "lg": "bundesliga",
+   "id": 565888,
+   "utc": "2026-12-11T19:30:00Z",
+   "home_name": "HSV",
+   "away_name": "Schalke",
+   "fav_name": "HSV",
+   "dog_name": "Schalke",
+   "fav_side": "home",
+   "fp": 55,
+   "dp": 19,
+   "d": 26,
+   "s": 2,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Struggling to score:</b> HSV failed to score in 3 of their last 6."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-08T22:26:09Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559602,
+   "utc": "2026-12-11T19:45:00Z",
+   "home_name": "Auxerre",
+   "away_name": "Toulouse",
+   "fav_name": "Toulouse",
+   "dog_name": "Auxerre",
+   "fav_side": "away",
+   "fp": 45,
+   "dp": 30,
+   "d": 25,
+   "s": 5,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Struggling to score:</b> Toulouse failed to score in 3 of their last 6.",
+    "📌 <b>Favourite keeps conceding:</b> Toulouse have conceded in 11 of 13 games (2 clean sheets), even in 3 of their 4 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets.",
+    "📌 <b>Underdog keeps scoring:</b> Auxerre have scored in 11 of 13 games this season, including 5 of their 7 defeats. A usual team in this league scores in about 76%."
+   ],
+   "tags": [
+    "sf",
+    "ks"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-08T22:26:09Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558491,
+   "utc": "2026-12-11T19:45:00Z",
+   "home_name": "Udinese",
+   "away_name": "Frosinone",
+   "fav_name": "Frosinone",
+   "dog_name": "Udinese",
+   "fav_side": "away",
+   "fp": 53,
+   "dp": 26,
+   "d": 21,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-08T22:26:09Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564783,
+   "utc": "2026-12-11T20:00:00Z",
+   "home_name": "Elche",
+   "away_name": "Sevilla FC",
+   "fav_name": "Sevilla FC",
+   "dog_name": "Elche",
+   "fav_side": "away",
+   "fp": 46,
+   "dp": 30,
+   "d": 24,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-08T22:26:09Z",
    "final": false
   }
  ]
