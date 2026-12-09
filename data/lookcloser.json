@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:26:09Z",
+ "updated": "2026-12-09T11:43:53Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -3620,7 +3620,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3642,7 +3642,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3695,7 +3695,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3721,7 +3721,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3747,7 +3747,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3769,7 +3769,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3795,7 +3795,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3824,7 +3824,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3846,7 +3846,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   },
   {
@@ -3868,7 +3868,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-08T22:26:09Z",
+   "assessed_at": "2026-12-09T11:43:53Z",
    "final": false
   }
  ]
