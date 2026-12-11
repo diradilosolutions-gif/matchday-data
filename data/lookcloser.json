@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:09:12Z",
+ "updated": "2026-12-11T15:26:28Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -3816,7 +3816,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -3845,7 +3845,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -3867,7 +3867,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -3879,8 +3879,8 @@
    "fav_name": "Sevilla FC",
    "dog_name": "Elche",
    "fav_side": "away",
-   "fp": 46,
-   "dp": 30,
+   "fp": 47,
+   "dp": 29,
    "d": 24,
    "s": 0,
    "why": [
@@ -3889,7 +3889,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -3915,7 +3915,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -3941,7 +3941,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -3963,7 +3963,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -3990,7 +3990,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4017,7 +4017,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4039,7 +4039,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4066,7 +4066,7 @@
     "sa"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4092,7 +4092,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4118,7 +4118,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4140,7 +4140,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4162,7 +4162,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4174,9 +4174,9 @@
    "fav_name": "Villarreal",
    "dog_name": "Rayo Vallecano",
    "fav_side": "home",
-   "fp": 51,
-   "dp": 25,
-   "d": 25,
+   "fp": 55,
+   "dp": 22,
+   "d": 23,
    "s": 2,
    "why": [
     "Shaky favourite"
@@ -4188,7 +4188,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4210,7 +4210,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4232,7 +4232,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4254,7 +4254,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4284,7 +4284,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4313,7 +4313,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4339,7 +4339,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4361,7 +4361,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4387,7 +4387,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4417,7 +4417,7 @@
     "if"
    ],
    "theme": "Underdog in form",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4444,7 +4444,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4472,7 +4472,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4498,7 +4498,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4520,7 +4520,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4532,8 +4532,8 @@
    "fav_name": "Real Betis",
    "dog_name": "Santander",
    "fav_side": "home",
-   "fp": 61,
-   "dp": 20,
+   "fp": 60,
+   "dp": 21,
    "d": 19,
    "s": 3,
    "why": [
@@ -4546,7 +4546,7 @@
     "gk"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4568,7 +4568,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4580,8 +4580,8 @@
    "fav_name": "Atleti",
    "dog_name": "Valencia",
    "fav_side": "home",
-   "fp": 63,
-   "dp": 15,
+   "fp": 62,
+   "dp": 16,
    "d": 22,
    "s": 8,
    "why": [
@@ -4597,7 +4597,7 @@
     "sa"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4627,7 +4627,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4655,7 +4655,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4681,7 +4681,7 @@
     "sa"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4707,7 +4707,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4733,7 +4733,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4755,7 +4755,29 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564781,
+   "utc": "2026-12-13T15:15:00Z",
+   "home_name": "Deportivo",
+   "away_name": "Athletic",
+   "fav_name": "Athletic",
+   "dog_name": "Deportivo",
+   "fav_side": "away",
+   "fp": 46,
+   "dp": 27,
+   "d": 26,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4777,7 +4799,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4799,7 +4821,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4811,8 +4833,8 @@
    "fav_name": "Real Sociedad",
    "dog_name": "Getafe",
    "fav_side": "home",
-   "fp": 54,
-   "dp": 22,
+   "fp": 53,
+   "dp": 23,
    "d": 24,
    "s": 4,
    "why": [
@@ -4827,7 +4849,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4858,7 +4880,7 @@
     "ks"
    ],
    "theme": "Strong underdog v shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4888,7 +4910,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4915,7 +4937,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4937,7 +4959,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   },
   {
@@ -4959,7 +4981,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-10T23:09:12Z",
+   "assessed_at": "2026-12-11T15:26:28Z",
    "final": false
   }
  ]
