@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:40:13Z",
+ "updated": "2026-12-11T22:09:33Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -3846,7 +3846,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-11T15:26:28Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "seriea",
@@ -3868,7 +3871,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-11T15:26:28Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "2–3"
   },
   {
    "lg": "laliga",
@@ -3890,7 +3896,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-11T15:26:28Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "0–0"
   },
   {
    "lg": "champ",
@@ -3909,13 +3918,13 @@
     "Underdog case"
    ],
    "lines": [
-    "ℹ <b>Shock on record:</b> Preston NE beat Blackburn 2–1 at home (they sit #12) this season. Worth knowing, though one-off upsets happen to most teams."
+    "ℹ <b>Shock on record:</b> Preston NE beat Blackburn 2–1 at home (they sit #13) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -3927,7 +3936,7 @@
    "fav_name": "QPR",
    "dog_name": "Watford",
    "fav_side": "home",
-   "fp": 59,
+   "fp": 60,
    "dp": 15,
    "d": 25,
    "s": 1,
@@ -3941,7 +3950,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -3963,7 +3972,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -3990,7 +3999,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4017,7 +4026,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4039,7 +4048,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4054,19 +4063,18 @@
    "fp": 46,
    "dp": 30,
    "d": 24,
-   "s": 6,
+   "s": 4,
    "why": [
     "Strong underdog at home"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Underdog strong at home:</b> Cardiff have won 5 and lost just 1 of 10 home games (50% wins; league norm 43%).",
-    "⚠ <b>Match-up favours the underdog:</b> Southampton: 1 strong · Cardiff: 1 strong, 1 marginal."
+    "🚩 <b>Main concern</b> · <b>Underdog strong at home:</b> Cardiff have won 5 and lost just 1 of 10 home games (50% wins; league norm 43%)."
    ],
    "tags": [
     "sa"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4079,7 +4087,7 @@
    "dog_name": "Burnley",
    "fav_side": "home",
    "fp": 58,
-   "dp": 20,
+   "dp": 19,
    "d": 23,
    "s": 1,
    "why": [
@@ -4092,7 +4100,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4112,13 +4120,13 @@
     "Underdog case"
    ],
    "lines": [
-    "ℹ <b>Shock on record:</b> Derby County beat Portsmouth 2–0 away (they sit #11) this season. Worth knowing, though one-off upsets happen to most teams."
+    "ℹ <b>Shock on record:</b> Derby County beat Portsmouth 2–0 away (they sit #12) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4140,7 +4148,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4154,7 +4162,7 @@
    "fav_side": "home",
    "fp": 69,
    "dp": 13,
-   "d": 19,
+   "d": 18,
    "s": 0,
    "why": [
     "Underdog case"
@@ -4162,7 +4170,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4188,7 +4196,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4210,7 +4218,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4232,7 +4240,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4254,7 +4262,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4266,7 +4274,7 @@
    "fav_name": "Lecce",
    "dog_name": "Sassuolo",
    "fav_side": "home",
-   "fp": 47,
+   "fp": 46,
    "dp": 30,
    "d": 24,
    "s": 8,
@@ -4274,8 +4282,8 @@
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Lecce have won 1 of 6 home games (17%); in this league home teams win about 49%.",
-    "⚠ <b>Leaky defence:</b> Lecce have conceded 2.2 a game over their last 6; the league average is 1.5.",
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Lecce have won 1 of 6 home games (17%); in this league home teams win about 48%.",
+    "⚠ <b>Leaky defence:</b> Lecce have conceded 2.2 a game over their last 6; the league average is 1.6.",
     "⚠ <b>Match-up favours the underdog:</b> Lecce: no edges · Sassuolo: 2 marginal.",
     "ℹ <b>Shock on record:</b> Sassuolo beat Juventus 3–2 at home (they sit #7) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
@@ -4284,7 +4292,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4313,7 +4321,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4339,7 +4347,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4361,7 +4369,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4387,7 +4395,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4417,7 +4425,7 @@
     "if"
    ],
    "theme": "Underdog in form",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4438,13 +4446,13 @@
    ],
    "lines": [
     "🚩 <b>Main concern</b> · <b>Struggling to score:</b> Strasbourg failed to score in 3 of their last 6.",
-    "📌 <b>Favourite keeps conceding:</b> Strasbourg have conceded in 13 of 13 games (0 clean sheets), even in 4 of their 4 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets."
+    "📌 <b>Favourite keeps conceding:</b> Strasbourg have conceded in 13 of 13 games (0 clean sheets), even in 4 of their 4 wins. A usual team in this league concedes in about 77%; this matters for handicap and win-to-nil bets."
    ],
    "tags": [
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4464,7 +4472,7 @@
     "Shaky favourite"
    ],
    "lines": [
-    "📌 <b>Favourite keeps conceding:</b> Le Mans have conceded in 12 of 13 games (1 clean sheet), even in 3 of their 3 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets.",
+    "📌 <b>Favourite keeps conceding:</b> Le Mans have conceded in 12 of 13 games (1 clean sheet), even in 3 of their 3 wins. A usual team in this league concedes in about 77%; this matters for handicap and win-to-nil bets.",
     "ℹ <b>Shock on record:</b> Le Havre beat RC Lens 1–0 away when given just 14% this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
@@ -4472,7 +4480,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4487,18 +4495,14 @@
    "fp": 46,
    "dp": 30,
    "d": 24,
-   "s": 2,
+   "s": 0,
    "why": [
-    "Shaky favourite"
+    "Underdog case"
    ],
-   "lines": [
-    "📌 <b>Favourite keeps conceding:</b> Nice have conceded in 11 of 13 games (2 clean sheets), even in 5 of their 6 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets."
-   ],
-   "tags": [
-    "sf"
-   ],
-   "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4520,7 +4524,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4546,7 +4550,7 @@
     "gk"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4568,7 +4572,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4590,14 +4594,14 @@
    "lines": [
     "🚩 <b>Main concern</b> · <b>Giant-killers:</b> as underdogs this season Valencia have won 4 of 8 games, when the model expected about 2: beat Alavés 1–0 away (given 13%); beat Elche 1–0 away (given 18%); beat Rayo Vallecano 1–0 away (given 23%).",
     "⚠ <b>Underdog strong away:</b> Valencia have won 4 and lost just 2 of 7 away games (57% wins; league norm 34%).",
-    "⚠ <b>Match-up favours the underdog:</b> Atleti: no edges · Valencia: 1 moderate."
+    "⚠ <b>Match-up favours the underdog:</b> Atleti: no edges · Valencia: 1 marginal."
    ],
    "tags": [
     "gk",
     "sa"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4627,7 +4631,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4655,7 +4659,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4681,7 +4685,7 @@
     "sa"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4696,18 +4700,20 @@
    "fp": 48,
    "dp": 28,
    "d": 24,
-   "s": 2,
+   "s": 3,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
-    "📌 <b>Favourite keeps conceding:</b> Norwich have conceded in 18 of 20 games (2 clean sheets), even in 6 of their 8 wins. A usual team in this league concedes in about 77%; this matters for handicap and win-to-nil bets."
+    "📌 <b>Favourite keeps conceding:</b> Norwich have conceded in 18 of 20 games (2 clean sheets), even in 6 of their 8 wins. A usual team in this league concedes in about 77%; this matters for handicap and win-to-nil bets.",
+    "ℹ <b>Shock on record:</b> Lincoln City beat Bolton 1–0 away (they sit #8) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
-    "sf"
+    "sf",
+    "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4733,7 +4739,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4755,7 +4761,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4767,7 +4773,7 @@
    "fav_name": "Athletic",
    "dog_name": "Deportivo",
    "fav_side": "away",
-   "fp": 46,
+   "fp": 47,
    "dp": 27,
    "d": 26,
    "s": 0,
@@ -4777,7 +4783,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4799,7 +4805,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4821,7 +4827,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4849,7 +4855,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4880,7 +4886,7 @@
     "ks"
    ],
    "theme": "Strong underdog v shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4910,7 +4916,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4937,7 +4943,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4959,7 +4965,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   },
   {
@@ -4981,7 +4987,85 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-11T21:40:13Z",
+   "assessed_at": "2026-12-11T22:09:33Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558497,
+   "utc": "2026-12-14T17:30:00Z",
+   "home_name": "Atalanta",
+   "away_name": "Genoa",
+   "fav_name": "Atalanta",
+   "dog_name": "Genoa",
+   "fav_side": "home",
+   "fp": 50,
+   "dp": 26,
+   "d": 24,
+   "s": 2,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "📌 <b>Favourite keeps conceding:</b> Atalanta have conceded in 12 of 14 games (2 clean sheets), even in 3 of their 5 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-11T22:09:33Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558496,
+   "utc": "2026-12-14T19:45:00Z",
+   "home_name": "Juventus",
+   "away_name": "Monza",
+   "fav_name": "Juventus",
+   "dog_name": "Monza",
+   "fav_side": "home",
+   "fp": 58,
+   "dp": 20,
+   "d": 21,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Monza have scored in 12 of 14 games this season, including 7 of their 9 defeats. A usual team in this league scores in about 76%."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-11T22:09:33Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567381,
+   "utc": "2026-12-14T20:15:00Z",
+   "home_name": "SL Benfica",
+   "away_name": "Braga",
+   "fav_name": "SL Benfica",
+   "dog_name": "Braga",
+   "fav_side": "home",
+   "fp": 61,
+   "dp": 17,
+   "d": 22,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Braga have scored in 11 of 13 games this season, including 3 of their 4 defeats. A usual team in this league scores in about 72%."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-11T22:09:33Z",
    "final": false
   }
  ]

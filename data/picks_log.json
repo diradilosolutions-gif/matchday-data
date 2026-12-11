@@ -7629,8 +7629,8 @@
   "fair_odds": 1.18,
   "odds": null,
   "created_at": "2026-12-08T02:20:19Z",
-  "won": null,
-  "score": null
+  "won": false,
+  "score": "0-0"
  },
  {
   "id": "seriea:558491:over15",
@@ -7646,8 +7646,8 @@
   "fair_odds": 1.1,
   "odds": null,
   "created_at": "2026-12-08T02:20:19Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-3"
  },
  {
   "id": "ligue1:559602:over15",
@@ -7663,8 +7663,8 @@
   "fair_odds": 1.21,
   "odds": null,
   "created_at": "2026-12-08T02:20:19Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-1"
  },
  {
   "id": "champ:562006:over15",
@@ -7680,8 +7680,8 @@
   "fair_odds": 1.27,
   "odds": null,
   "created_at": "2026-12-08T02:20:19Z",
-  "won": null,
-  "score": null
+  "won": false,
+  "score": "1-0"
  },
  {
   "id": "champ:562006:dog15",
@@ -7697,8 +7697,8 @@
   "fair_odds": 1.25,
   "odds": null,
   "created_at": "2026-12-08T02:20:19Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-0"
  },
  {
   "id": "ppl:567375:dog15",
