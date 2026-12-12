@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:48:01Z",
+ "updated": "2026-12-12T17:44:33Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -3954,7 +3954,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "3–3",
+   "total": 6
   },
   {
    "lg": "bundesliga",
@@ -3989,7 +3992,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "bundesliga",
@@ -4022,7 +4028,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "4–2",
+   "total": 6
   },
   {
    "lg": "bundesliga",
@@ -4052,7 +4061,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "4–1",
+   "total": 5
   },
   {
    "lg": "bundesliga",
@@ -4082,7 +4094,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "1–4",
+   "total": 5
   },
   {
    "lg": "champ",
@@ -4141,7 +4156,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "champ",
@@ -4174,7 +4192,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "3–0",
+   "total": 3
   },
   {
    "lg": "epl",
@@ -4204,7 +4225,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "0–3",
+   "total": 3
   },
   {
    "lg": "champ",
@@ -4237,7 +4261,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "champ",
@@ -4267,7 +4294,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "4–1",
+   "total": 5
   },
   {
    "lg": "laliga",
@@ -4300,7 +4330,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "nl",
@@ -4365,7 +4398,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "1–0",
+   "total": 1
   },
   {
    "lg": "ppl",
@@ -4406,7 +4442,10 @@
     "fav_side": "away"
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "seriea",
@@ -4441,7 +4480,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -4508,7 +4547,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -4541,7 +4580,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "bundesliga",
@@ -4574,7 +4613,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -4607,7 +4646,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -4640,7 +4679,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ligue1",
@@ -4672,7 +4711,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4705,7 +4744,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4735,7 +4774,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4765,7 +4804,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4785,7 +4824,7 @@
     "dp": null,
     "d": null,
     "o25": 78,
-    "bt": 74,
+    "bt": 73,
     "xg": "4.2",
     "u25": null,
     "nb": null,
@@ -4795,7 +4834,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4825,7 +4864,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4860,7 +4899,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4896,7 +4935,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4919,7 +4958,7 @@
     "dp": null,
     "d": null,
     "o25": 58,
-    "bt": 55,
+    "bt": 54,
     "xg": "3.0",
     "u25": null,
     "nb": null,
@@ -4929,7 +4968,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4966,7 +5005,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5001,7 +5040,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5068,7 +5107,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5098,7 +5137,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5122,7 +5161,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 67,
+    "o25": 66,
     "bt": 68,
     "xg": "3.4",
     "u25": null,
@@ -5133,7 +5172,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5168,7 +5207,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5201,7 +5240,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5236,7 +5275,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5250,9 +5289,9 @@
     "lines": [
      "⚽ <b>Both keep scoring:</b> Coventry City in 5 of their last 6, Aston Villa in 5 of 6.",
      "⚽ <b>Both leaky:</b> Coventry City concede 2.0 and Aston Villa 1.8 a game over their last 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 3.8 goals (league 2.8).",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.8 goals (league 2.7).",
      "⚽ <b>Over 2.5 habit:</b> 64% of Coventry City’s games and 64% of Aston Villa’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 36% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
     ],
     "tags": [
      "bl",
@@ -5264,7 +5303,7 @@
     "dp": null,
     "d": null,
     "o25": 65,
-    "bt": 66,
+    "bt": 67,
     "xg": "3.3",
     "u25": null,
     "nb": null,
@@ -5274,7 +5313,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5298,7 +5337,7 @@
     "d": null,
     "o25": 65,
     "bt": 65,
-    "xg": "3.4",
+    "xg": "3.3",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -5307,7 +5346,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5342,7 +5381,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5365,7 +5404,7 @@
     "dp": null,
     "d": null,
     "o25": 58,
-    "bt": 58,
+    "bt": 59,
     "xg": "3.0",
     "u25": null,
     "nb": null,
@@ -5375,7 +5414,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5389,7 +5428,7 @@
     "lines": [
      "⚽ <b>Both keep scoring:</b> Bremen in 5 of their last 6, Leverkusen in 5 of 6.",
      "⚽ <b>Over 2.5 habit:</b> 75% of Bremen’s games and 92% of Leverkusen’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 23% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 24% of the time."
     ],
     "tags": [
      "bs",
@@ -5399,7 +5438,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 77,
+    "o25": 76,
     "bt": 74,
     "xg": "4.0",
     "u25": null,
@@ -5410,7 +5449,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5423,7 +5462,7 @@
     "s": 6,
     "lines": [
      "⚽ <b>Both leaky:</b> Crystal Palace concede 2.7 and Man United 2.8 a game over their last 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 4.2 goals (league 2.8).",
+     "⚽ <b>High-scoring form:</b> their recent games average 4.2 goals (league 2.7).",
      "⚠ <b>Still:</b> Man United scored in only 3 of their last 6; Under 2.5 happens 26% of the time."
     ],
     "tags": [
@@ -5435,7 +5474,7 @@
     "dp": null,
     "d": null,
     "o25": 74,
-    "bt": 73,
+    "bt": 74,
     "xg": "3.9",
     "u25": null,
     "nb": null,
@@ -5445,7 +5484,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5480,7 +5519,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5503,7 +5542,7 @@
     "dp": null,
     "d": null,
     "o25": 65,
-    "bt": 54,
+    "bt": 53,
     "xg": "3.4",
     "u25": null,
     "nb": null,
@@ -5513,7 +5552,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5526,7 +5565,7 @@
     "s": 10,
     "lines": [
      "✅ <b>Match-up backs them:</b> Porto: 4 strong · Amadora: no edges.",
-     "✅ <b>Strong home record:</b> Porto take 3.0 points a game (league norm 1.4), 6 won and 0 lost of 6.",
+     "✅ <b>Strong home record:</b> Porto take 3.0 points a game (league norm 1.5), 6 won and 0 lost of 6.",
      "✅ <b>In form:</b> Porto have 16 points from their last 6 (W W W W W D, latest on the right).",
      "✅ <b>Clean record:</b> no upset signs. Amadora have won 1 of their 4 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
      "✅ <b>Underdog out of form:</b> Amadora have 4 points from their last 6 (L L L L D W).",
@@ -5578,7 +5617,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5613,7 +5652,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5643,7 +5682,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5676,7 +5715,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:48:01Z",
+ "updated": "2026-12-12T17:44:33Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -3925,7 +3925,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "1–3"
   },
   {
    "lg": "champ",
@@ -3951,7 +3954,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–2"
   },
   {
    "lg": "seriea",
@@ -3973,7 +3979,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "0–0"
   },
   {
    "lg": "bundesliga",
@@ -4000,7 +4009,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "1–4"
   },
   {
    "lg": "bundesliga",
@@ -4027,7 +4039,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "4–2"
   },
   {
    "lg": "bundesliga",
@@ -4049,7 +4064,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–1"
   },
   {
    "lg": "champ",
@@ -4076,7 +4094,10 @@
    ],
    "theme": "Strong underdog at home",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": false,
+   "score": "4–1"
   },
   {
    "lg": "champ",
@@ -4102,7 +4123,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–0"
   },
   {
    "lg": "champ",
@@ -4128,7 +4152,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–1"
   },
   {
    "lg": "champ",
@@ -4150,7 +4177,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "champ",
@@ -4172,7 +4202,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–0"
   },
   {
    "lg": "laliga",
@@ -4198,7 +4231,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–0"
   },
   {
    "lg": "nl",
@@ -4220,7 +4256,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": false,
+   "score": "1–0"
   },
   {
    "lg": "ppl",
@@ -4242,7 +4281,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": false,
+   "score": "2–0"
   },
   {
    "lg": "ligue1",
@@ -4264,7 +4306,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -4294,7 +4336,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "bundesliga",
@@ -4323,7 +4365,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -4349,7 +4391,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -4371,7 +4413,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -4397,7 +4439,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-12T09:48:01Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -4426,7 +4468,7 @@
     "if"
    ],
    "theme": "Underdog in form",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4453,7 +4495,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4481,7 +4523,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4507,7 +4549,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4529,7 +4571,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4555,7 +4597,7 @@
     "gk"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4568,7 +4610,7 @@
    "dog_name": "Telstar",
    "fav_side": "home",
    "fp": 72,
-   "dp": 13,
+   "dp": 12,
    "d": 16,
    "s": 0,
    "why": [
@@ -4577,7 +4619,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4606,7 +4648,7 @@
     "sa"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4626,7 +4668,7 @@
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Poor away record:</b> Den Haag have won 0 of 7 away games (0%); in this league away teams win about 40%.",
+    "🚩 <b>Main concern</b> · <b>Poor away record:</b> Den Haag have won 0 of 7 away games (0%); in this league away teams win about 39%.",
     "📌 <b>Favourite keeps conceding:</b> Den Haag have conceded in 14 of 14 games (0 clean sheets), even in 2 of their 2 wins. A usual team in this league concedes in about 84%; this matters for handicap and win-to-nil bets.",
     "⚠ <b>Match-up favours the underdog:</b> Den Haag: 1 strong · Willem II: 1 strong, 1 marginal.",
     "ℹ <b>Shock on record:</b> Willem II beat Feyenoord 1–0 at home when given just 6% this season. Worth knowing, though one-off upsets happen to most teams."
@@ -4636,7 +4678,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4664,7 +4706,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4676,21 +4718,21 @@
    "fav_name": "Arsenal",
    "dog_name": "Bournemouth",
    "fav_side": "home",
-   "fp": 53,
-   "dp": 21,
+   "fp": 52,
+   "dp": 22,
    "d": 27,
    "s": 4,
    "why": [
     "Strong underdog away"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Bournemouth have won 3 and lost just 2 of 6 away games (50% wins; league norm 28%)."
+    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Bournemouth have won 3 and lost just 2 of 6 away games (50% wins; league norm 29%)."
    ],
    "tags": [
     "sa"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4704,7 +4746,7 @@
    "fav_side": "away",
    "fp": 48,
    "dp": 28,
-   "d": 24,
+   "d": 25,
    "s": 2,
    "why": [
     "Shaky favourite"
@@ -4716,7 +4758,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4742,7 +4784,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4764,7 +4806,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4777,7 +4819,7 @@
    "dog_name": "Deportivo",
    "fav_side": "away",
    "fp": 46,
-   "dp": 27,
+   "dp": 28,
    "d": 26,
    "s": 0,
    "why": [
@@ -4786,7 +4828,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4798,7 +4840,7 @@
    "fav_name": "AZ",
    "dog_name": "NEC",
    "fav_side": "home",
-   "fp": 45,
+   "fp": 46,
    "dp": 30,
    "d": 24,
    "s": 0,
@@ -4808,7 +4850,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4830,7 +4872,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4843,7 +4885,7 @@
    "dog_name": "Getafe",
    "fav_side": "home",
    "fp": 53,
-   "dp": 23,
+   "dp": 22,
    "d": 24,
    "s": 4,
    "why": [
@@ -4858,7 +4900,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4873,23 +4915,21 @@
    "fp": 51,
    "dp": 28,
    "d": 21,
-   "s": 9,
+   "s": 7,
    "why": [
-    "Strong underdog v shaky favourite"
+    "Strong underdog away"
    ],
    "lines": [
     "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Leverkusen have won 3 and lost just 2 of 6 away games (50% wins; league norm 29%).",
-    "⚠ <b>Drops points against weaker teams:</b> Bremen have taken 6 of 15 points (1.2 a game) against sides 6+ places below them, e.g. L 0–1 at Stuttgart, D 3–3 v M'gladbach.",
     "⚠ <b>Table disagrees:</b> Bremen sit 6th, below Leverkusen (3rd).",
-    "📌 <b>Underdog keeps scoring:</b> Leverkusen have scored in 11 of 12 games this season, including 2 of their 3 defeats. A usual team in this league scores in about 76%."
+    "📌 <b>Underdog keeps scoring:</b> Leverkusen have scored in 11 of 12 games this season, including 2 of their 3 defeats. A usual team in this league scores in about 77%."
    ],
    "tags": [
     "sa",
-    "sf",
     "ks"
    ],
-   "theme": "Strong underdog v shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "theme": "Strong underdog away",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4901,25 +4941,24 @@
    "fav_name": "Crystal Palace",
    "dog_name": "Man United",
    "fav_side": "home",
-   "fp": 47,
-   "dp": 31,
+   "fp": 45,
+   "dp": 33,
    "d": 22,
-   "s": 11,
+   "s": 4,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Crystal Palace have won 1 of 6 home games (17%); in this league home teams win about 42%.",
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Crystal Palace have won 1 of 6 home games (17%); in this league home teams win about 41%.",
     "⚠ <b>Leaky defence:</b> Crystal Palace have conceded 2.7 a game over their last 6; the league average is 1.4.",
-    "📌 <b>Favourite keeps conceding:</b> Crystal Palace have conceded in 13 of 14 games (1 clean sheet), even in 2 of their 2 wins. A usual team in this league concedes in about 73%; this matters for handicap and win-to-nil bets.",
-    "⚠ <b>Table disagrees:</b> Crystal Palace sit 20th, below Man United (19th).",
-    "⚠ <b>Match-up favours the underdog:</b> Crystal Palace: 1 marginal · Man United: 1 moderate."
+    "📌 <b>Favourite keeps conceding:</b> Crystal Palace have conceded in 13 of 14 games (1 clean sheet), even in 2 of their 2 wins. A usual team in this league concedes in about 72%; this matters for handicap and win-to-nil bets.",
+    "⚠ <b>Table disagrees:</b> Crystal Palace sit 20th, below Man United (19th)."
    ],
    "tags": [
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4946,7 +4985,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4968,7 +5007,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -4990,7 +5029,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5016,7 +5055,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5042,7 +5081,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   },
   {
@@ -5062,13 +5101,13 @@
     "Underdog case"
    ],
    "lines": [
-    "📌 <b>Underdog keeps scoring:</b> Braga have scored in 11 of 13 games this season, including 3 of their 4 defeats. A usual team in this league scores in about 72%."
+    "📌 <b>Underdog keeps scoring:</b> Braga have scored in 11 of 13 games this season, including 3 of their 4 defeats. A usual team in this league scores in about 71%."
    ],
    "tags": [
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-12T09:48:01Z",
+   "assessed_at": "2026-12-12T17:44:33Z",
    "final": false
   }
  ]
