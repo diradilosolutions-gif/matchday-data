@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:09:33Z",
+ "updated": "2026-12-12T09:48:01Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -3953,7 +3953,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -3988,7 +3988,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4021,7 +4021,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4051,7 +4051,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4081,7 +4081,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4097,8 +4097,8 @@
      "✅ <b>Underdog out of form:</b> Bristol City have 1 points from their last 6 (L L D L L L).",
      "✅ <b>Underdog struggling to score:</b> Bristol City scored in only 2 of their last 6.",
      "✅ <b>Clean record:</b> no upset signs. Bristol City have won 1 of their 10 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
-     "✅ <b>Table agrees:</b> West Ham 14th, Bristol City 20th.",
-     "⚠ <b>Still:</b> they fail to win 31% of the time (draw 18%, Bristol City 13%)."
+     "✅ <b>Table agrees:</b> West Ham 13th, Bristol City 20th.",
+     "⚠ <b>Still:</b> they fail to win 31% of the time (draw 19%, Bristol City 13%)."
     ],
     "tags": [
      "ow",
@@ -4107,7 +4107,7 @@
     "theme": "Match-up mismatch",
     "fp": 69,
     "dp": 13,
-    "d": 18,
+    "d": 19,
     "o25": null,
     "bt": null,
     "xg": null,
@@ -4140,7 +4140,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4173,7 +4173,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4203,7 +4203,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4236,7 +4236,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4246,15 +4246,12 @@
    "home_name": "Cardiff",
    "away_name": "Southampton",
    "gl": {
-    "s": 4,
+    "s": 2,
     "lines": [
-     "⚽ <b>High-scoring form:</b> their recent games average 3.3 goals (league 2.8).",
      "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
     ],
-    "tags": [
-     "hs"
-    ],
-    "theme": "High-scoring form",
+    "tags": [],
+    "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
@@ -4269,7 +4266,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4291,7 +4288,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 62,
+    "o25": 61,
     "bt": 61,
     "xg": "3.2",
     "u25": null,
@@ -4302,7 +4299,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4367,7 +4364,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4408,7 +4405,7 @@
     "dog_name": "Estoril Praia",
     "fav_side": "away"
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4422,7 +4419,7 @@
     "lines": [
      "⚽ <b>Both leaky:</b> Lecce concede 2.2 and Sassuolo 2.8 a game over their last 6.",
      "⚽ <b>Over 2.5 habit:</b> 64% of Lecce’s games and 71% of Sassuolo’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Sassuolo scored in only 3 of their last 6; Under 2.5 happens 35% of the time."
+     "⚠ <b>Still:</b> Sassuolo scored in only 3 of their last 6; Under 2.5 happens 36% of the time."
     ],
     "tags": [
      "bl",
@@ -4443,7 +4440,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4488,7 +4485,7 @@
     "s": 7,
     "lines": [
      "⚽ <b>Both keep scoring:</b> Málaga in 5 of their last 6, Barça in 6 of 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 4.3 goals (league 3.0).",
+     "⚽ <b>High-scoring form:</b> their recent games average 4.3 goals (league 3.1).",
      "⚠ <b>Still:</b> Under 2.5 happens 11% of the time."
     ],
     "tags": [
@@ -4510,7 +4507,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4543,7 +4540,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4576,7 +4573,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4609,7 +4606,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4642,7 +4639,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4675,7 +4672,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4708,7 +4705,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4727,7 +4724,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 61,
+    "o25": 60,
     "bt": 63,
     "xg": "3.1",
     "u25": null,
@@ -4738,7 +4735,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4768,7 +4765,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4780,14 +4777,14 @@
    "gl": {
     "s": 3,
     "lines": [
-     "⚠ <b>Still:</b> Under 2.5 happens 21% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 22% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 79,
+    "o25": 78,
     "bt": 74,
     "xg": "4.2",
     "u25": null,
@@ -4798,7 +4795,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4828,7 +4825,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4863,7 +4860,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4899,7 +4896,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4932,7 +4929,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -4969,7 +4966,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5004,7 +5001,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5071,7 +5068,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5101,7 +5098,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5136,7 +5133,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5171,7 +5168,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5204,7 +5201,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5217,7 +5214,7 @@
     "s": 7,
     "lines": [
      "⚽ <b>Both keep scoring:</b> Stade Rennais in 6 of their last 6, Monaco in 6 of 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 3.7 goals (league 2.9).",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.7 goals (league 3.0).",
      "⚠ <b>Still:</b> Under 2.5 happens 29% of the time."
     ],
     "tags": [
@@ -5239,7 +5236,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5277,7 +5274,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5310,7 +5307,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5345,7 +5342,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5368,7 +5365,7 @@
     "dp": null,
     "d": null,
     "o25": 58,
-    "bt": 59,
+    "bt": 58,
     "xg": "3.0",
     "u25": null,
     "nb": null,
@@ -5378,7 +5375,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5413,7 +5410,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5448,7 +5445,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5483,7 +5480,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5516,7 +5513,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5581,7 +5578,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5616,7 +5613,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5646,7 +5643,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   },
   {
@@ -5679,7 +5676,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-11T22:09:33Z",
+   "assessed_at": "2026-12-12T09:48:01Z",
    "final": false
   }
  ]
