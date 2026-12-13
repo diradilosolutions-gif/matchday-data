@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:13:27Z",
+ "updated": "2026-12-13T21:58:57Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -4975,7 +4975,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "laliga",
@@ -5156,7 +5159,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "3–3",
+   "total": 6
   },
   {
    "lg": "champ",
@@ -5254,7 +5260,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "ppl",
@@ -5289,7 +5298,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "2–2",
+   "total": 4
   },
   {
    "lg": "nl",
@@ -5322,7 +5334,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–1",
+   "total": 1
   },
   {
    "lg": "ligue1",
@@ -5357,7 +5372,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "4–2",
+   "total": 6
   },
   {
    "lg": "epl",
@@ -5395,7 +5413,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–6",
+   "total": 6
   },
   {
    "lg": "bundesliga",
@@ -5463,7 +5484,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "1–0",
+   "total": 1
   },
   {
    "lg": "laliga",
@@ -5496,7 +5520,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "bundesliga",
@@ -5531,7 +5558,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -5566,7 +5593,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "nl",
@@ -5601,7 +5631,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "laliga",
@@ -5634,7 +5667,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -5699,7 +5732,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -5733,7 +5766,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T16:13:27Z",
+   "assessed_at": "2026-12-13T21:58:57Z",
    "final": false
   },
   {
@@ -5745,15 +5778,15 @@
    "gl": {
     "s": 2,
     "lines": [
-     "⚠ <b>Still:</b> Juventus kept 3 clean sheets in their last 6; Under 2.5 happens 33% of the time."
+     "⚠ <b>Still:</b> Juventus kept 3 clean sheets in their last 6; Under 2.5 happens 32% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 67,
-    "bt": 64,
+    "o25": 68,
+    "bt": 65,
     "xg": "3.5",
     "u25": null,
     "nb": null,
@@ -5763,7 +5796,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T16:13:27Z",
+   "assessed_at": "2026-12-13T21:58:57Z",
    "final": false
   },
   {
@@ -5796,7 +5829,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T16:13:27Z",
+   "assessed_at": "2026-12-13T21:58:57Z",
    "final": false
   }
  ]

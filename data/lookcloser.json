@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:13:27Z",
+ "updated": "2026-12-13T21:58:57Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -4867,7 +4867,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "3–3"
   },
   {
    "lg": "laliga",
@@ -4889,7 +4892,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "nl",
@@ -4911,7 +4917,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–1"
   },
   {
    "lg": "bundesliga",
@@ -4961,7 +4970,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–0"
   },
   {
    "lg": "bundesliga",
@@ -4990,7 +5002,7 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -5020,7 +5032,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–1"
   },
   {
    "lg": "nl",
@@ -5047,7 +5062,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–1"
   },
   {
    "lg": "laliga",
@@ -5069,7 +5087,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -5091,7 +5109,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -5116,7 +5134,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-13T16:13:27Z",
+   "assessed_at": "2026-12-13T21:58:57Z",
    "final": false
   },
   {
@@ -5128,7 +5146,7 @@
    "fav_name": "Juventus",
    "dog_name": "Monza",
    "fav_side": "home",
-   "fp": 58,
+   "fp": 59,
    "dp": 20,
    "d": 21,
    "s": 1,
@@ -5142,7 +5160,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-13T16:13:27Z",
+   "assessed_at": "2026-12-13T21:58:57Z",
    "final": false
   },
   {
@@ -5168,7 +5186,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-13T16:13:27Z",
+   "assessed_at": "2026-12-13T21:58:57Z",
    "final": false
   }
  ]
