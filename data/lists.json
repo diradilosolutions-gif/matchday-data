@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:43:38Z",
+ "updated": "2026-12-13T16:13:27Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -4936,7 +4936,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "4–1",
+   "total": 5
   },
   {
    "lg": "seriea",
@@ -4972,7 +4975,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -5005,7 +5008,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "2–2",
+   "total": 4
   },
   {
    "lg": "nl",
@@ -5042,7 +5048,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "6–5",
+   "total": 11
   },
   {
    "lg": "nl",
@@ -5077,7 +5086,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "0–0",
+   "total": 0
   },
   {
    "lg": "seriea",
@@ -5144,7 +5156,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -5174,7 +5186,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "2–2",
+   "total": 4
   },
   {
    "lg": "bundesliga",
@@ -5209,7 +5224,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -5239,7 +5254,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -5274,7 +5289,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -5307,7 +5322,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ligue1",
@@ -5342,7 +5357,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -5380,7 +5395,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "bundesliga",
@@ -5413,7 +5428,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -5447,7 +5462,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5460,7 +5475,7 @@
     "s": 3,
     "lines": [
      "⚽ <b>Both leaky:</b> Real Sociedad concede 2.7 and Getafe 2.2 a game over their last 6.",
-     "⚠ <b>Still:</b> Getafe scored in only 1 of their last 6; Under 2.5 happens 41% of the time."
+     "⚠ <b>Still:</b> Getafe scored in only 1 of their last 6; Under 2.5 happens 42% of the time."
     ],
     "tags": [
      "bl"
@@ -5469,7 +5484,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 59,
+    "o25": 58,
     "bt": 59,
     "xg": "3.0",
     "u25": null,
@@ -5480,7 +5495,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5515,7 +5530,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5540,7 +5555,7 @@
     "dp": null,
     "d": null,
     "o25": 74,
-    "bt": 74,
+    "bt": 73,
     "xg": "3.9",
     "u25": null,
     "nb": null,
@@ -5550,7 +5565,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5564,7 +5579,7 @@
     "lines": [
      "⚽ <b>Both keep scoring:</b> Ajax in 6 of their last 6, Cambuur in 6 of 6.",
      "⚽ <b>Over 2.5 habit:</b> 73% of Ajax’s games and 87% of Cambuur’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Ajax kept 3 clean sheets in their last 6; Under 2.5 happens 20% of the time."
+     "⚠ <b>Still:</b> Ajax kept 3 clean sheets in their last 6; Under 2.5 happens 19% of the time."
     ],
     "tags": [
      "bs",
@@ -5574,8 +5589,8 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 80,
-    "bt": 74,
+    "o25": 81,
+    "bt": 75,
     "xg": "4.3",
     "u25": null,
     "nb": null,
@@ -5585,7 +5600,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5618,7 +5633,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5683,7 +5698,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5718,7 +5733,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5748,7 +5763,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   },
   {
@@ -5781,7 +5796,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-13T04:43:38Z",
+   "assessed_at": "2026-12-13T16:13:27Z",
    "final": false
   }
  ]
