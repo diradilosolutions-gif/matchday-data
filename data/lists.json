@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:15:31Z",
+ "updated": "2026-12-13T04:43:38Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -4730,7 +4730,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T17:44:33Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "1–0",
+   "total": 1
   },
   {
    "lg": "ligue1",
@@ -4763,7 +4766,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T17:44:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "1–2",
+   "total": 3
   },
   {
    "lg": "ligue1",
@@ -4793,7 +4799,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T17:44:33Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "ligue1",
@@ -4823,7 +4832,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T17:44:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–1",
+   "total": 1
   },
   {
    "lg": "laliga",
@@ -4853,7 +4865,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T17:44:33Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "nl",
@@ -4883,7 +4898,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-12T17:44:33Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–2",
+   "total": 2
   },
   {
    "lg": "nl",
@@ -4917,7 +4935,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -4932,7 +4950,7 @@
      "⚽ <b>Both keep scoring:</b> Lazio in 6 of their last 6, Roma in 5 of 6.",
      "⚽ <b>High-scoring form:</b> their recent games average 4.2 goals (league 3.1).",
      "⚽ <b>Over 2.5 habit:</b> 71% of Lazio’s games and 71% of Roma’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 33% of the time."
     ],
     "tags": [
      "bs",
@@ -4942,7 +4960,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 68,
+    "o25": 67,
     "bt": 69,
     "xg": "3.5",
     "u25": null,
@@ -4953,7 +4971,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -4986,7 +5004,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5023,7 +5041,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5058,7 +5076,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5076,7 +5094,7 @@
      "✅ <b>Clean record:</b> no upset signs. Torino have won 0 of their 5 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
      "✅ <b>Clean sheets:</b> Inter kept 3 in their last 6.",
      "✅ <b>Table agrees:</b> Inter 3rd, Torino 13th.",
-     "⚠ <b>Still:</b> they fail to win 33% of the time (draw 17%, Torino 16%)."
+     "⚠ <b>Still:</b> they fail to win 33% of the time (draw 17%, Torino 15%)."
     ],
     "tags": [
      "fs",
@@ -5085,7 +5103,7 @@
     ],
     "theme": "Everything lines up",
     "fp": 67,
-    "dp": 16,
+    "dp": 15,
     "d": 17,
     "o25": null,
     "bt": null,
@@ -5125,7 +5143,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5137,7 +5155,7 @@
    "gl": {
     "s": 1,
     "lines": [
-     "⚠ <b>Still:</b> Lincoln City scored in only 3 of their last 6; Under 2.5 happens 39% of the time."
+     "⚠ <b>Still:</b> Lincoln City scored in only 3 of their last 6; Under 2.5 happens 38% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
@@ -5155,7 +5173,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5180,7 +5198,7 @@
     "dp": null,
     "d": null,
     "o25": 66,
-    "bt": 68,
+    "bt": 67,
     "xg": "3.4",
     "u25": null,
     "nb": null,
@@ -5190,7 +5208,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5220,7 +5238,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5245,7 +5263,7 @@
     "dp": null,
     "d": null,
     "o25": 60,
-    "bt": 63,
+    "bt": 62,
     "xg": "3.1",
     "u25": null,
     "nb": null,
@@ -5255,7 +5273,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5268,7 +5286,7 @@
     "s": 4,
     "lines": [
      "⚽ <b>Both leaky:</b> AZ concede 1.7 and NEC 1.7 a game over their last 6.",
-     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 36% of the time."
     ],
     "tags": [
      "bl"
@@ -5288,7 +5306,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5323,7 +5341,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5361,7 +5379,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5374,7 +5392,7 @@
     "s": 2,
     "lines": [
      "⚽ <b>Over 2.5 habit:</b> 75% of Hoffenheim’s games and 67% of Bayern’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Hoffenheim scored in only 3 of their last 6; Under 2.5 happens 35% of the time."
+     "⚠ <b>Still:</b> Hoffenheim scored in only 3 of their last 6; Under 2.5 happens 36% of the time."
     ],
     "tags": [
      "hs"
@@ -5384,7 +5402,7 @@
     "dp": null,
     "d": null,
     "o25": 65,
-    "bt": 65,
+    "bt": 64,
     "xg": "3.3",
     "u25": null,
     "nb": null,
@@ -5394,7 +5412,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5429,7 +5447,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5442,7 +5460,7 @@
     "s": 3,
     "lines": [
      "⚽ <b>Both leaky:</b> Real Sociedad concede 2.7 and Getafe 2.2 a game over their last 6.",
-     "⚠ <b>Still:</b> Getafe scored in only 1 of their last 6; Under 2.5 happens 42% of the time."
+     "⚠ <b>Still:</b> Getafe scored in only 1 of their last 6; Under 2.5 happens 41% of the time."
     ],
     "tags": [
      "bl"
@@ -5451,7 +5469,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 58,
+    "o25": 59,
     "bt": 59,
     "xg": "3.0",
     "u25": null,
@@ -5462,7 +5480,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5497,7 +5515,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5532,7 +5550,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5567,7 +5585,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5580,7 +5598,7 @@
     "s": 3,
     "lines": [
      "⚽ <b>Both keep scoring:</b> Real Madrid in 6 of their last 6, Osasuna in 5 of 6.",
-     "⚠ <b>Still:</b> Real Madrid kept 3 clean sheets in their last 6; Under 2.5 happens 35% of the time."
+     "⚠ <b>Still:</b> Real Madrid kept 3 clean sheets in their last 6; Under 2.5 happens 34% of the time."
     ],
     "tags": [
      "bs"
@@ -5589,7 +5607,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 65,
+    "o25": 66,
     "bt": 54,
     "xg": "3.4",
     "u25": null,
@@ -5600,7 +5618,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5619,7 +5637,7 @@
      "✅ <b>Underdog out of form:</b> Amadora have 4 points from their last 6 (L L L L D W).",
      "✅ <b>Clean sheets:</b> Porto kept 3 in their last 6.",
      "✅ <b>Table agrees:</b> Porto 1st, Amadora 11th.",
-     "⚠ <b>Still:</b> they fail to win 33% of the time (draw 19%, Amadora 14%)."
+     "⚠ <b>Still:</b> they fail to win 34% of the time (draw 20%, Amadora 14%)."
     ],
     "tags": [
      "fs",
@@ -5627,9 +5645,9 @@
      "mu"
     ],
     "theme": "Everything lines up",
-    "fp": 67,
+    "fp": 66,
     "dp": 14,
-    "d": 19,
+    "d": 20,
     "o25": null,
     "bt": null,
     "xg": null,
@@ -5656,7 +5674,7 @@
     "d": null,
     "o25": 65,
     "bt": 58,
-    "xg": "3.4",
+    "xg": "3.3",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -5665,7 +5683,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5700,7 +5718,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5720,7 +5738,7 @@
     "dp": null,
     "d": null,
     "o25": 67,
-    "bt": 65,
+    "bt": 64,
     "xg": "3.5",
     "u25": null,
     "nb": null,
@@ -5730,7 +5748,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   },
   {
@@ -5752,7 +5770,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 62,
+    "o25": 61,
     "bt": 58,
     "xg": "3.2",
     "u25": null,
@@ -5763,7 +5781,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-12T20:15:31Z",
+   "assessed_at": "2026-12-13T04:43:38Z",
    "final": false
   }
  ]
