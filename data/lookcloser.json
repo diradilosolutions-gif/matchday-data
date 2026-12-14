@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:58:57Z",
+ "updated": "2026-12-14T14:33:21Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -4942,7 +4942,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T04:43:38Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": false,
+   "score": "3–1"
   },
   {
    "lg": "laliga",
@@ -5002,7 +5005,10 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–3"
   },
   {
    "lg": "epl",
@@ -5087,7 +5093,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "5–0"
   },
   {
    "lg": "ppl",
@@ -5109,7 +5118,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-13T16:13:27Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–2"
   },
   {
    "lg": "seriea",
@@ -5134,7 +5146,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-13T21:58:57Z",
+   "assessed_at": "2026-12-14T14:33:21Z",
    "final": false
   },
   {
@@ -5160,7 +5172,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-13T21:58:57Z",
+   "assessed_at": "2026-12-14T14:33:21Z",
    "final": false
   },
   {
@@ -5186,7 +5198,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-13T21:58:57Z",
+   "assessed_at": "2026-12-14T14:33:21Z",
    "final": false
   }
  ]
