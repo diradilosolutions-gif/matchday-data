@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:33:21Z",
+ "updated": "2026-12-15T04:20:30Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -5147,7 +5147,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-14T14:33:21Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -5173,7 +5173,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-14T14:33:21Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -5199,7 +5199,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-14T14:33:21Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–2"
   }
  ]
 }
