@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:17:53Z",
+ "updated": "2026-12-16T08:44:46Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -5209,6 +5209,135 @@
    "res": "home",
    "fav_won": true,
    "score": "3–2"
+  },
+  {
+   "lg": "seriea",
+   "id": 558482,
+   "utc": "2026-12-18T17:30:00Z",
+   "home_name": "Frosinone",
+   "away_name": "Lazio",
+   "fav_name": "Lazio",
+   "dog_name": "Frosinone",
+   "fav_side": "away",
+   "fp": 46,
+   "dp": 33,
+   "d": 22,
+   "s": 4,
+   "why": [
+    "Strong underdog at home"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Underdog strong at home:</b> Frosinone have won 6 and lost just 1 of 8 home games (75% wins; league norm 48%)."
+   ],
+   "tags": [
+    "sa"
+   ],
+   "theme": "Strong underdog at home",
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558794,
+   "utc": "2026-12-18T19:00:00Z",
+   "home_name": "Telstar",
+   "away_name": "Willem II",
+   "fav_name": "Telstar",
+   "dog_name": "Willem II",
+   "fav_side": "home",
+   "fp": 49,
+   "dp": 27,
+   "d": 24,
+   "s": 6,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Telstar have won 1 of 8 home games (13%); in this league home teams win about 35%.",
+    "📌 <b>Favourite keeps conceding:</b> Telstar have conceded in 15 of 16 games (1 clean sheet), even in 2 of their 2 wins. A usual team in this league concedes in about 83%; this matters for handicap and win-to-nil bets.",
+    "ℹ <b>Shock on record:</b> Willem II beat Feyenoord 1–0 at home when given just 6% this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "sf",
+    "ks"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
+  },
+  {
+   "lg": "bundesliga",
+   "id": 565894,
+   "utc": "2026-12-18T19:30:00Z",
+   "home_name": "Bayern",
+   "away_name": "Bremen",
+   "fav_name": "Bayern",
+   "dog_name": "Bremen",
+   "fav_side": "home",
+   "fp": 70,
+   "dp": 13,
+   "d": 17,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558486,
+   "utc": "2026-12-18T19:45:00Z",
+   "home_name": "Lecce",
+   "away_name": "Inter",
+   "fav_name": "Inter",
+   "dog_name": "Lecce",
+   "fav_side": "away",
+   "fp": 61,
+   "dp": 20,
+   "d": 19,
+   "s": 3,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Leaky defence:</b> Inter have conceded 2.3 a game over their last 6; the league average is 1.5."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562021,
+   "utc": "2026-12-18T20:00:00Z",
+   "home_name": "West Brom",
+   "away_name": "Sheffield Utd",
+   "fav_name": "West Brom",
+   "dog_name": "Sheffield Utd",
+   "fav_side": "home",
+   "fp": 48,
+   "dp": 25,
+   "d": 28,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Sheffield Utd have scored in 18 of 21 games this season, including 4 of their 5 defeats. A usual team in this league scores in about 77%."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
   }
  ]
 }

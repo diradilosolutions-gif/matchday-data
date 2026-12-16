@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:17:53Z",
+ "updated": "2026-12-16T08:44:46Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -5855,6 +5855,146 @@
    "res": "home",
    "score": "3–2",
    "total": 5
+  },
+  {
+   "lg": "seriea",
+   "id": 558482,
+   "utc": "2026-12-18T17:30:00Z",
+   "home_name": "Frosinone",
+   "away_name": "Lazio",
+   "gl": {
+    "s": 8,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Frosinone in 5 of their last 6, Lazio in 6 of 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.6 goals (league 3.1).",
+     "⚽ <b>Over 2.5 habit:</b> 67% of Frosinone’s games and 73% of Lazio’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 24% of the time."
+    ],
+    "tags": [
+     "bs",
+     "hs"
+    ],
+    "theme": "Two attacking sides",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 76,
+    "bt": 75,
+    "xg": "4.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
+  },
+  {
+   "lg": "nl",
+   "id": 558794,
+   "utc": "2026-12-18T19:00:00Z",
+   "home_name": "Telstar",
+   "away_name": "Willem II",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Telstar concede 2.2 and Willem II 1.8 a game over their last 6.",
+     "⚽ <b>Over 2.5 habit:</b> 69% of Telstar’s games and 63% of Willem II’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
+    ],
+    "tags": [
+     "bl",
+     "hs"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 65,
+    "bt": 65,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
+  },
+  {
+   "lg": "bundesliga",
+   "id": 565894,
+   "utc": "2026-12-18T19:30:00Z",
+   "home_name": "Bayern",
+   "away_name": "Bremen",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Over 2.5 habit:</b> 69% of Bayern’s games and 77% of Bremen’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 26% of the time."
+    ],
+    "tags": [
+     "hs"
+    ],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 74,
+    "bt": 64,
+    "xg": "3.8",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558486,
+   "utc": "2026-12-18T19:45:00Z",
+   "home_name": "Lecce",
+   "away_name": "Inter",
+   "gl": {
+    "s": 8,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Lecce concede 1.5 and Inter 2.3 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.8 goals (league 3.1).",
+     "⚽ <b>Over 2.5 habit:</b> 60% of Lecce’s games and 80% of Inter’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 25% of the time."
+    ],
+    "tags": [
+     "bl",
+     "hs"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 75,
+    "bt": 70,
+    "xg": "3.9",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-16T08:44:46Z",
+   "final": false
   }
  ]
 }
