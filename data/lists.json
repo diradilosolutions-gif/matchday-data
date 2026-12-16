@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:57:25Z",
+ "updated": "2026-12-16T21:16:41Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -5889,7 +5889,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-16T18:57:25Z",
+   "assessed_at": "2026-12-16T21:16:41Z",
    "final": false
   },
   {
@@ -5924,7 +5924,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-16T18:57:25Z",
+   "assessed_at": "2026-12-16T21:16:41Z",
    "final": false
   },
   {
@@ -5957,7 +5957,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-16T18:57:25Z",
+   "assessed_at": "2026-12-16T21:16:41Z",
    "final": false
   },
   {
@@ -5993,7 +5993,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-16T18:57:25Z",
+   "assessed_at": "2026-12-16T21:16:41Z",
    "final": false
   }
  ]
