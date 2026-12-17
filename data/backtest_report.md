@@ -1,7 +1,7 @@
-# Model back-test (2026-11-27)
+# Model back-test (2026-12-17)
 
-Tested on 16702 past matches. Every prediction used only games played before that match.
-Models are picked on matches before 2025-11-26 (13664 matches). Matches from 2025-11-26 on (3038) were kept aside and only used to confirm the winner (last column).
+Tested on 17480 past matches. Every prediction used only games played before that match.
+Models are picked on matches before 2025-12-14 (14321 matches). Matches from 2025-12-14 on (3159) were kept aside and only used to confirm the winner (last column).
 
 Lower log loss / Brier = better. Bookmaker closing prices are shown as the benchmark to beat.
 
@@ -9,16 +9,16 @@ Models are ranked on results AND goals (1X2 log loss + Over 2.5 log loss).
 
 | Model | Combined score | 1X2 log loss | Over 2.5 log loss | Lean right | Over 1.5 log loss | Underdog +1.5 log loss | Kept-aside combined score |
 |---|---|---|---|---|---|---|---|
-| v2: ratings, half-life 365 days, steadier (prior 12) **(now used)** | 1.6881 | 1.0051 | 0.683 | 51.1% | 0.568 | 0.5456 | 1.6871 |
-| v2: ratings, half-life 180 days, steadier (prior 12) | 1.6887 | 1.006 | 0.6826 | 51.1% | 0.5676 | 0.5459 | 1.688 |
-| v2: ratings, half-life 180 days, steadier (prior 8) | 1.6899 | 1.0048 | 0.6851 | 51.1% | 0.5695 | 0.5484 | 1.6874 |
-| v2: ratings, half-life 365 days, steadier (prior 8) | 1.69 | 1.0046 | 0.6855 | 51.0% | 0.5699 | 0.5461 | 1.6872 |
-| v2: ratings, half-life 180 days | 1.696 | 1.0057 | 0.6902 | 51.0% | 0.5734 | 0.5513 | 1.6895 |
-| v2: ratings, half-life 365 days | 1.6963 | 1.006 | 0.6904 | 50.6% | 0.5736 | 0.5493 | 1.6896 |
-| v2: ratings, half-life 180 days, no low-score fix | 1.6965 | 1.0063 | 0.6902 | 51.0% | 0.5726 | 0.5513 | 1.6907 |
-| v2: ratings, half-life 90 days | 1.6996 | 1.0079 | 0.6918 | 50.8% | 0.5745 | 0.553 | 1.6937 |
-| v1: last 10 games | 1.7383 | 1.0301 | 0.7082 | 48.7% | 0.5865 | 0.5494 | 1.7274 |
-| Bookmakers (average odds, margin removed, all matches) | | 0.9803 | | | | | |
+| v2: ratings, half-life 365 days, steadier (prior 12) **(now used)** | 1.6877 | 1.004 | 0.6837 | 51.3% | 0.5671 | 0.5462 | 1.6896 |
+| v2: ratings, half-life 180 days, steadier (prior 12) | 1.6883 | 1.005 | 0.6833 | 51.3% | 0.5668 | 0.5465 | 1.6899 |
+| v2: ratings, half-life 180 days, steadier (prior 8) | 1.6894 | 1.0036 | 0.6858 | 51.3% | 0.5687 | 0.5487 | 1.6897 |
+| v2: ratings, half-life 365 days, steadier (prior 8) | 1.6895 | 1.0033 | 0.6862 | 51.2% | 0.569 | 0.5466 | 1.6901 |
+| v2: ratings, half-life 180 days | 1.6953 | 1.0044 | 0.6909 | 51.1% | 0.5725 | 0.5515 | 1.6923 |
+| v2: ratings, half-life 365 days | 1.6956 | 1.0046 | 0.691 | 50.8% | 0.5726 | 0.5496 | 1.6929 |
+| v2: ratings, half-life 180 days, no low-score fix | 1.6958 | 1.0049 | 0.6909 | 51.1% | 0.5717 | 0.5515 | 1.6942 |
+| v2: ratings, half-life 90 days | 1.6991 | 1.0067 | 0.6924 | 50.9% | 0.5737 | 0.5533 | 1.6963 |
+| v1: last 10 games | 1.7373 | 1.029 | 0.7083 | 48.9% | 0.5858 | 0.5497 | 1.7328 |
+| Bookmakers (average odds, margin removed, all matches) | | 0.9808 | | | | | |
 
 **Decision:** v2: ratings, half-life 365 days, steadier (prior 12) (the model in use was still the best on past seasons).
 
@@ -26,12 +26,12 @@ Models are ranked on results AND goals (1X2 log loss + Over 2.5 log loss).
 
 | League | Matches | v1: last 10 games | v2: ratings, half-life 90 days | v2: ratings, half-life 180 days | v2: ratings, half-life 365 days | v2: ratings, half-life 180 days, no low-score fix | v2: ratings, half-life 180 days, steadier (prior 8) | v2: ratings, half-life 365 days, steadier (prior 8) | v2: ratings, half-life 180 days, steadier (prior 12) | v2: ratings, half-life 365 days, steadier (prior 12) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Brasileirão Série A | 5371 | 1.0422 | 1.0223 | 1.0209 | 1.0213 | 1.0209 | 1.0195 | 1.02 | 1.0197 | 1.0199 |
-| Bundesliga | 1225 | 1.0279 | 1.0077 | 1.0055 | 1.0064 | 1.008 | 1.0021 | 1.0027 | 1.002 | 1.0017 |
-| Premier League | 1523 | 1.0225 | 0.9943 | 0.9909 | 0.9906 | 0.9919 | 0.9913 | 0.9904 | 0.9935 | 0.9918 |
-| Championship | 2243 | 1.0827 | 1.0552 | 1.0542 | 1.0546 | 1.0534 | 1.0519 | 1.0525 | 1.0513 | 1.0519 |
-| Ligue 1 | 1297 | 1.026 | 1.0052 | 1.0032 | 1.0035 | 1.0032 | 1.0026 | 1.0022 | 1.0044 | 1.0031 |
-| Serie A | 1131 | 1.0086 | 0.9913 | 0.9885 | 0.9882 | 0.9895 | 0.9913 | 0.9899 | 0.9959 | 0.9934 |
-| Eredivisie | 1137 | 0.978 | 0.9632 | 0.9608 | 0.9612 | 0.9642 | 0.959 | 0.9583 | 0.961 | 0.9587 |
-| Primeira Liga | 1231 | 0.9528 | 0.933 | 0.9279 | 0.9271 | 0.9291 | 0.9338 | 0.931 | 0.9411 | 0.9363 |
-| La Liga | 1544 | 1.0169 | 0.998 | 0.9936 | 0.9925 | 0.9945 | 0.9925 | 0.9907 | 0.9943 | 0.9915 |
+| Brasileirão Série A | 5389 | 1.0425 | 1.0225 | 1.0212 | 1.0217 | 1.0212 | 1.0198 | 1.0204 | 1.0199 | 1.0202 |
+| Bundesliga | 1252 | 1.031 | 1.0113 | 1.0087 | 1.0093 | 1.011 | 1.0049 | 1.0053 | 1.0043 | 1.0041 |
+| Premier League | 1563 | 1.024 | 0.9954 | 0.992 | 0.9917 | 0.9933 | 0.9925 | 0.9917 | 0.9948 | 0.9931 |
+| Championship | 2291 | 1.0855 | 1.0571 | 1.0557 | 1.0559 | 1.0551 | 1.0532 | 1.0537 | 1.0525 | 1.0529 |
+| Ligue 1 | 1324 | 1.0265 | 1.0059 | 1.0035 | 1.0035 | 1.0033 | 1.0028 | 1.0022 | 1.0045 | 1.003 |
+| Serie A | 1562 | 1.0095 | 0.9905 | 0.9871 | 0.9868 | 0.9889 | 0.9899 | 0.9885 | 0.994 | 0.9915 |
+| Eredivisie | 1264 | 0.9895 | 0.9715 | 0.969 | 0.9693 | 0.9724 | 0.9669 | 0.9662 | 0.9685 | 0.9664 |
+| Primeira Liga | 1258 | 0.9536 | 0.9342 | 0.9287 | 0.9277 | 0.9301 | 0.9347 | 0.9317 | 0.9419 | 0.937 |
+| La Liga | 1577 | 1.0186 | 0.9983 | 0.9943 | 0.9935 | 0.9953 | 0.9933 | 0.9917 | 0.9951 | 0.9925 |

@@ -5,56 +5,56 @@
  "window_days": 400,
  "version": 2,
  "chosen": "v2: ratings, half-life 365 days, steadier (prior 12)",
- "tested": "2026-11-27T20:33:03Z",
- "matches": 16702,
+ "tested": "2026-12-17T04:08:45Z",
+ "matches": 17480,
  "reason": "the model in use was still the best on past seasons",
- "holdout_from": "2025-11-26",
- "holdout_score": 1.6871,
+ "holdout_from": "2025-12-14",
+ "holdout_score": 1.6896,
  "league_reliability": {
   "bsa": {
-   "logloss": 1.0199,
-   "matches": 5371,
+   "logloss": 1.0202,
+   "matches": 5389,
    "rank": 8
   },
   "bundesliga": {
-   "logloss": 1.0017,
-   "matches": 1225,
-   "rank": 6
+   "logloss": 1.0041,
+   "matches": 1252,
+   "rank": 7
   },
   "epl": {
-   "logloss": 0.9918,
-   "matches": 1523,
-   "rank": 4
+   "logloss": 0.9931,
+   "matches": 1563,
+   "rank": 5
   },
   "champ": {
-   "logloss": 1.0519,
-   "matches": 2243,
+   "logloss": 1.0529,
+   "matches": 2291,
    "rank": 9
   },
   "ligue1": {
-   "logloss": 1.0031,
-   "matches": 1297,
-   "rank": 7
+   "logloss": 1.003,
+   "matches": 1324,
+   "rank": 6
   },
   "seriea": {
-   "logloss": 0.9934,
-   "matches": 1131,
-   "rank": 5
+   "logloss": 0.9915,
+   "matches": 1562,
+   "rank": 3
   },
   "nl": {
-   "logloss": 0.9587,
-   "matches": 1137,
+   "logloss": 0.9664,
+   "matches": 1264,
    "rank": 2
   },
   "ppl": {
-   "logloss": 0.9363,
-   "matches": 1231,
+   "logloss": 0.937,
+   "matches": 1258,
    "rank": 1
   },
   "laliga": {
-   "logloss": 0.9915,
-   "matches": 1544,
-   "rank": 3
+   "logloss": 0.9925,
+   "matches": 1577,
+   "rank": 4
   }
  }
 }
