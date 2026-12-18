@@ -8989,8 +8989,8 @@
   "fair_odds": 1.1,
   "odds": null,
   "created_at": "2026-12-15T04:20:06Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-6"
  },
  {
   "id": "seriea:558486:over15",
@@ -9006,8 +9006,8 @@
   "fair_odds": 1.1,
   "odds": null,
   "created_at": "2026-12-15T04:20:06Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-5"
  },
  {
   "id": "bundesliga:565894:over15",
@@ -9023,8 +9023,8 @@
   "fair_odds": 1.11,
   "odds": null,
   "created_at": "2026-12-15T04:20:06Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-0"
  },
  {
   "id": "nl:558794:over15",
@@ -9040,8 +9040,8 @@
   "fair_odds": 1.17,
   "odds": null,
   "created_at": "2026-12-15T04:20:06Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-0"
  },
  {
   "id": "epl:560695:over15",
@@ -10060,6 +10060,57 @@
   "fair_odds": 1.19,
   "odds": null,
   "created_at": "2026-12-17T22:17:21Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "champ:562014:dog15",
+  "league": "champ",
+  "match_id": 562014,
+  "utc": "2026-12-19T12:30:00Z",
+  "home": "Bristol City",
+  "away": "Cardiff",
+  "market": "dog15",
+  "label": "Underdog +1.5 handicap",
+  "side": "home",
+  "model_prob": 0.78,
+  "fair_odds": 1.28,
+  "odds": null,
+  "created_at": "2026-12-18T22:13:04Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ppl:567384:dog15",
+  "league": "ppl",
+  "match_id": 567384,
+  "utc": "2026-12-22T18:45:00Z",
+  "home": "Braga",
+  "away": "Acad. Viseu",
+  "market": "dog15",
+  "label": "Underdog +1.5 handicap",
+  "side": "away",
+  "model_prob": 0.818,
+  "fair_odds": 1.22,
+  "odds": null,
+  "created_at": "2026-12-18T22:13:04Z",
+  "won": null,
+  "score": null
+ },
+ {
+  "id": "ppl:567385:over15",
+  "league": "ppl",
+  "match_id": 567385,
+  "utc": "2026-12-22T20:45:00Z",
+  "home": "Sporting CP",
+  "away": "Estoril Praia",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.828,
+  "fair_odds": 1.21,
+  "odds": null,
+  "created_at": "2026-12-18T22:13:04Z",
   "won": null,
   "score": null
  }
