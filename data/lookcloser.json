@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:29:53Z",
+ "updated": "2026-12-19T12:33:06Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -5380,7 +5380,7 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-12-19T05:29:53Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -5407,7 +5407,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-19T05:29:53Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -5431,7 +5431,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-19T05:29:53Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -5453,7 +5453,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-19T05:29:53Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -5479,7 +5479,7 @@
    ],
    "theme": "Giant-killers",
    "assessed_at": "2026-12-19T05:29:53Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -5534,7 +5534,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5560,7 +5560,7 @@
     "if"
    ],
    "theme": "Underdog in form",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5586,7 +5586,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5608,7 +5608,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5635,7 +5635,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5657,7 +5657,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5679,7 +5679,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5701,7 +5701,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5727,7 +5727,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5756,7 +5756,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5782,7 +5782,7 @@
     "sa"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5804,7 +5804,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5828,7 +5828,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5840,9 +5840,9 @@
    "fav_name": "Roma",
    "dog_name": "Juventus",
    "fav_side": "home",
-   "fp": 63,
-   "dp": 17,
-   "d": 20,
+   "fp": 62,
+   "dp": 18,
+   "d": 21,
    "s": 0,
    "why": [
     "Underdog case"
@@ -5850,7 +5850,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5872,7 +5872,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5894,7 +5894,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5916,7 +5916,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5944,7 +5944,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5971,7 +5971,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -5999,7 +5999,7 @@
     "ks"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6011,15 +6011,15 @@
    "fav_name": "Torino",
    "dog_name": "Cagliari",
    "fav_side": "home",
-   "fp": 50,
-   "dp": 23,
-   "d": 27,
+   "fp": 49,
+   "dp": 24,
+   "d": 28,
    "s": 6,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
-    "📌 <b>Favourite keeps conceding:</b> Torino have conceded in 14 of 15 games (1 clean sheet), even in 3 of their 4 wins. A usual team in this league concedes in about 75%; this matters for handicap and win-to-nil bets.",
+    "📌 <b>Favourite keeps conceding:</b> Torino have conceded in 14 of 15 games (1 clean sheet), even in 3 of their 4 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets.",
     "⚠ <b>Table disagrees:</b> Torino sit 13th, below Cagliari (12th).",
     "⚠ <b>Match-up favours the underdog:</b> Torino: no edges · Cagliari: 1 marginal."
    ],
@@ -6027,7 +6027,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6051,7 +6051,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6077,7 +6077,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6103,7 +6103,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6130,7 +6130,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6158,7 +6158,7 @@
     "ks"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6180,7 +6180,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6192,8 +6192,8 @@
    "fav_name": "Genoa",
    "dog_name": "Udinese",
    "fav_side": "home",
-   "fp": 50,
-   "dp": 25,
+   "fp": 49,
+   "dp": 26,
    "d": 25,
    "s": 0,
    "why": [
@@ -6202,7 +6202,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6229,7 +6229,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6255,7 +6255,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6285,7 +6285,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6311,7 +6311,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6333,7 +6333,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6355,7 +6355,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6384,7 +6384,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6412,7 +6412,7 @@
     "sf"
    ],
    "theme": "Strong underdog v shaky favourite",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   },
   {
@@ -6434,7 +6434,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T05:29:53Z",
+   "assessed_at": "2026-12-19T12:33:06Z",
    "final": false
   }
  ]
