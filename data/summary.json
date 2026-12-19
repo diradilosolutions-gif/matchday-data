@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:13:04Z",
+ "updated": "2026-12-19T05:29:36Z",
  "since": "2026-10-28T18:52:10Z",
  "pending": 64,
  "all": {
@@ -9,8 +9,8 @@
   "avg_model_prob": 0.844
  },
  "last_30_days": {
-  "picks": 376,
-  "wins": 302,
+  "picks": 371,
+  "wins": 298,
   "hit_rate": 0.803,
   "avg_model_prob": 0.846
  },
