@@ -9550,8 +9550,8 @@
   "fair_odds": 1.07,
   "odds": null,
   "created_at": "2026-12-16T08:44:23Z",
-  "won": null,
-  "score": null
+  "won": false,
+  "score": "0-0"
  },
  {
   "id": "epl:560693:over15",

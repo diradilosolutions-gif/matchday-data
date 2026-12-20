@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:20:37Z",
+ "updated": "2026-12-20T12:39:21Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -6775,7 +6775,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-19T12:33:06Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "0–0",
+   "total": 0
   },
   {
    "lg": "nl",
@@ -6808,7 +6811,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-20T05:20:37Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -6841,7 +6844,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-20T05:20:37Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "nl",
@@ -6878,7 +6881,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -6914,7 +6917,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -6944,7 +6947,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -6974,7 +6977,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7009,7 +7012,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7022,7 +7025,7 @@
     "s": 3,
     "lines": [
      "⚽ <b>Over 2.5 habit:</b> 75% of Go Ahead’s games and 75% of Ajax’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Ajax kept 3 clean sheets in their last 6; Under 2.5 happens 21% of the time."
+     "⚠ <b>Still:</b> Ajax kept 3 clean sheets in their last 6; Under 2.5 happens 20% of the time."
     ],
     "tags": [
      "hs"
@@ -7031,9 +7034,9 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 79,
-    "bt": 68,
-    "xg": "4.2",
+    "o25": 80,
+    "bt": 67,
+    "xg": "4.3",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -7042,7 +7045,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7107,7 +7110,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7142,7 +7145,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7175,7 +7178,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7208,7 +7211,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7244,7 +7247,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7277,7 +7280,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7296,7 +7299,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 74,
+    "o25": 73,
     "bt": 61,
     "xg": "3.8",
     "u25": null,
@@ -7307,7 +7310,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7319,7 +7322,7 @@
    "gl": {
     "s": 1,
     "lines": [
-     "⚠ <b>Still:</b> Napoli scored in only 3 of their last 6; Under 2.5 happens 42% of the time."
+     "⚠ <b>Still:</b> Napoli scored in only 3 of their last 6; Under 2.5 happens 41% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
@@ -7337,7 +7340,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7370,7 +7373,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7433,7 +7436,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7471,7 +7474,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7504,7 +7507,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7568,7 +7571,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   },
   {
@@ -7598,7 +7601,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T05:20:37Z",
+   "assessed_at": "2026-12-20T12:39:21Z",
    "final": false
   }
  ]
