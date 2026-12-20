@@ -9516,8 +9516,8 @@
   "fair_odds": 1.02,
   "odds": null,
   "created_at": "2026-12-16T08:44:23Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-0"
  },
  {
   "id": "seriea:558481:over15",
@@ -9533,8 +9533,8 @@
   "fair_odds": 1.15,
   "odds": null,
   "created_at": "2026-12-16T08:44:23Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "0-3"
  },
  {
   "id": "nl:558799:over15",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:31:29Z",
+ "updated": "2026-12-20T05:20:37Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -6698,7 +6698,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-19T12:33:06Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–3",
+   "total": 3
   },
   {
    "lg": "laliga",
@@ -6734,7 +6737,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-19T12:33:06Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "3–0",
+   "total": 3
   },
   {
    "lg": "nl",
@@ -6801,7 +6807,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6814,7 +6820,7 @@
     "s": 3,
     "lines": [
      "⚽ <b>Both leaky:</b> Rayo Vallecano concede 1.7 and Málaga 3.5 a game over their last 6.",
-     "⚠ <b>Still:</b> Rayo Vallecano scored in only 2 of their last 6; Under 2.5 happens 38% of the time."
+     "⚠ <b>Still:</b> Rayo Vallecano scored in only 2 of their last 6; Under 2.5 happens 37% of the time."
     ],
     "tags": [
      "bl"
@@ -6823,7 +6829,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 62,
+    "o25": 63,
     "bt": 62,
     "xg": "3.2",
     "u25": null,
@@ -6834,7 +6840,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6872,7 +6878,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6908,7 +6914,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6938,7 +6944,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6968,7 +6974,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7003,7 +7009,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7016,7 +7022,7 @@
     "s": 3,
     "lines": [
      "⚽ <b>Over 2.5 habit:</b> 75% of Go Ahead’s games and 75% of Ajax’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Ajax kept 3 clean sheets in their last 6; Under 2.5 happens 20% of the time."
+     "⚠ <b>Still:</b> Ajax kept 3 clean sheets in their last 6; Under 2.5 happens 21% of the time."
     ],
     "tags": [
      "hs"
@@ -7025,8 +7031,8 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 80,
-    "bt": 67,
+    "o25": 79,
+    "bt": 68,
     "xg": "4.2",
     "u25": null,
     "nb": null,
@@ -7036,7 +7042,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7101,7 +7107,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7136,7 +7142,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7169,7 +7175,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7202,7 +7208,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7217,7 +7223,7 @@
      "⚽ <b>Both leaky:</b> Amadora concede 1.8 and Marítimo 2.7 a game over their last 6.",
      "⚽ <b>High-scoring form:</b> their recent games average 3.3 goals (league 2.7).",
      "⚽ <b>Over 2.5 habit:</b> 64% of Amadora’s games and 77% of Marítimo’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 33% of the time."
     ],
     "tags": [
      "bl",
@@ -7227,8 +7233,8 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 68,
-    "bt": 68,
+    "o25": 67,
+    "bt": 67,
     "xg": "3.5",
     "u25": null,
     "nb": null,
@@ -7238,7 +7244,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7271,7 +7277,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7290,7 +7296,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 73,
+    "o25": 74,
     "bt": 61,
     "xg": "3.8",
     "u25": null,
@@ -7301,7 +7307,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7331,7 +7337,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7354,7 +7360,7 @@
     "dp": null,
     "d": null,
     "o25": 62,
-    "bt": 57,
+    "bt": 58,
     "xg": "3.2",
     "u25": null,
     "nb": null,
@@ -7364,7 +7370,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7427,7 +7433,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7465,7 +7471,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7487,7 +7493,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 60,
+    "o25": 61,
     "bt": 62,
     "xg": "3.1",
     "u25": null,
@@ -7498,7 +7504,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -7553,7 +7559,7 @@
     "d": null,
     "o25": 63,
     "bt": 58,
-    "xg": "3.3",
+    "xg": "3.2",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -7562,7 +7568,37 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567385,
+   "utc": "2026-12-22T20:45:00Z",
+   "home_name": "Sporting CP",
+   "away_name": "Estoril Praia",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Sporting CP kept 3 clean sheets in their last 6; Under 2.5 happens 40% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 61,
+    "bt": 55,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:31:29Z",
+ "updated": "2026-12-20T05:20:37Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -5908,7 +5908,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-19T12:33:06Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–3"
   },
   {
    "lg": "nl",
@@ -5952,7 +5955,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-19T12:33:06Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–0"
   },
   {
    "lg": "ppl",
@@ -5974,7 +5980,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-19T12:33:06Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "nl",
@@ -5986,14 +5995,14 @@
    "dog_name": "Den Haag",
    "fav_side": "home",
    "fp": 46,
-   "dp": 30,
+   "dp": 29,
    "d": 25,
    "s": 4,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Poor home record:</b> NEC have won 0 of 8 home games (0%); in this league home teams win about 35%.",
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> NEC have won 0 of 8 home games (0%); in this league home teams win about 36%.",
     "ℹ <b>Shock on record:</b> Den Haag beat PSV 2–1 at home when given just 10% this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
@@ -6001,7 +6010,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6022,13 +6031,13 @@
    ],
    "lines": [
     "🚩 <b>Main concern</b> · <b>Struggling to score:</b> Rayo Vallecano failed to score in 4 of their last 6.",
-    "📌 <b>Favourite keeps conceding:</b> Rayo Vallecano have conceded in 14 of 16 games (2 clean sheets), even in 3 of their 5 wins. A usual team in this league concedes in about 75%; this matters for handicap and win-to-nil bets."
+    "📌 <b>Favourite keeps conceding:</b> Rayo Vallecano have conceded in 14 of 16 games (2 clean sheets), even in 3 of their 5 wins. A usual team in this league concedes in about 74%; this matters for handicap and win-to-nil bets."
    ],
    "tags": [
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6041,14 +6050,14 @@
    "dog_name": "Feyenoord",
    "fav_side": "away",
    "fp": 50,
-   "dp": 29,
+   "dp": 30,
    "d": 21,
    "s": 5,
    "why": [
     "Strong underdog at home"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Underdog strong at home:</b> Feyenoord have won 2 and lost just 1 of 7 home games (29% wins; league norm 35%).",
+    "🚩 <b>Main concern</b> · <b>Underdog strong at home:</b> Feyenoord have won 2 and lost just 1 of 7 home games (29% wins; league norm 36%).",
     "📌 <b>Underdog keeps scoring:</b> Feyenoord have scored in 15 of 16 games this season, including 3 of their 4 defeats. A usual team in this league scores in about 83%."
    ],
    "tags": [
@@ -6056,7 +6065,7 @@
     "ks"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6068,9 +6077,9 @@
    "fav_name": "Torino",
    "dog_name": "Cagliari",
    "fav_side": "home",
-   "fp": 49,
+   "fp": 48,
    "dp": 24,
-   "d": 27,
+   "d": 28,
    "s": 6,
    "why": [
     "Shaky favourite"
@@ -6084,7 +6093,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6108,7 +6117,7 @@
    ],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6134,7 +6143,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6160,7 +6169,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6187,7 +6196,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6207,7 +6216,7 @@
     "Strong underdog at home"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Underdog strong at home:</b> Go Ahead have won 4 and lost just 1 of 7 home games (57% wins; league norm 35%).",
+    "🚩 <b>Main concern</b> · <b>Underdog strong at home:</b> Go Ahead have won 4 and lost just 1 of 7 home games (57% wins; league norm 36%).",
     "ℹ <b>Shock on record:</b> Go Ahead beat Twente 3–2 at home when given just 11% this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
@@ -6215,7 +6224,7 @@
     "ks"
    ],
    "theme": "Strong underdog at home",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6237,7 +6246,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6259,7 +6268,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6271,7 +6280,7 @@
    "fav_name": "Alavés",
    "dog_name": "Elche",
    "fav_side": "home",
-   "fp": 49,
+   "fp": 50,
    "dp": 26,
    "d": 25,
    "s": 4,
@@ -6286,7 +6295,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6312,7 +6321,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6342,7 +6351,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6368,7 +6377,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6390,7 +6399,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6412,7 +6421,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6424,8 +6433,8 @@
    "fav_name": "Athletic",
    "dog_name": "Real Betis",
    "fav_side": "home",
-   "fp": 46,
-   "dp": 29,
+   "fp": 47,
+   "dp": 28,
    "d": 25,
    "s": 7,
    "why": [
@@ -6434,14 +6443,14 @@
    "lines": [
     "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Real Betis have won 4 and lost just 1 of 8 away games (50% wins; league norm 33%).",
     "⚠ <b>Table disagrees:</b> Athletic sit 8th, below Real Betis (4th).",
-    "📌 <b>Underdog keeps scoring:</b> Real Betis have scored in 14 of 16 games this season, including 2 of their 3 defeats. A usual team in this league scores in about 75%."
+    "📌 <b>Underdog keeps scoring:</b> Real Betis have scored in 14 of 16 games this season, including 2 of their 3 defeats. A usual team in this league scores in about 74%."
    ],
    "tags": [
     "sa",
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6469,7 +6478,7 @@
     "sf"
    ],
    "theme": "Strong underdog v shaky favourite",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   },
   {
@@ -6491,7 +6500,33 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-19T21:31:29Z",
+   "assessed_at": "2026-12-20T05:20:37Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567385,
+   "utc": "2026-12-22T20:45:00Z",
+   "home_name": "Sporting CP",
+   "away_name": "Estoril Praia",
+   "fav_name": "Sporting CP",
+   "dog_name": "Estoril Praia",
+   "fav_side": "home",
+   "fp": 66,
+   "dp": 14,
+   "d": 21,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "ℹ <b>Shock on record:</b> Estoril Praia beat Santa Clara 2–0 at home when given just 13% this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-20T05:20:37Z",
    "final": false
   }
  ]
