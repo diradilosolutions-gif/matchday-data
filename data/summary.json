@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-20T12:39:03Z",
+ "updated": "2026-12-20T21:48:29Z",
  "since": "2026-10-28T18:52:10Z",
- "pending": 34,
+ "pending": 9,
  "all": {
-  "picks": 562,
-  "wins": 450,
-  "hit_rate": 0.801,
+  "picks": 587,
+  "wins": 471,
+  "hit_rate": 0.802,
   "avg_model_prob": 0.844
  },
  "last_30_days": {
-  "picks": 400,
-  "wins": 323,
-  "hit_rate": 0.807,
-  "avg_model_prob": 0.846
+  "picks": 424,
+  "wins": 343,
+  "hit_rate": 0.809,
+  "avg_model_prob": 0.845
  },
  "by_market": {
   "over15": {
-   "picks": 396,
-   "wins": 320,
-   "hit_rate": 0.808,
+   "picks": 416,
+   "wins": 338,
+   "hit_rate": 0.812,
    "avg_model_prob": 0.858
   },
   "dog15": {
-   "picks": 166,
-   "wins": 130,
-   "hit_rate": 0.783,
+   "picks": 171,
+   "wins": 133,
+   "hit_rate": 0.778,
    "avg_model_prob": 0.81
   }
  }
