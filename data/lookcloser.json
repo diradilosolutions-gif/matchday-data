@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:48:50Z",
+ "updated": "2026-12-21T15:49:34Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -6448,7 +6448,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-20T12:39:21Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "0–3"
   },
   {
    "lg": "ppl",
@@ -6469,7 +6472,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   },
   {
@@ -6482,7 +6485,7 @@
    "dog_name": "Real Betis",
    "fav_side": "home",
    "fp": 47,
-   "dp": 28,
+   "dp": 29,
    "d": 25,
    "s": 7,
    "why": [
@@ -6498,7 +6501,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   },
   {
@@ -6526,7 +6529,7 @@
     "sf"
    ],
    "theme": "Strong underdog v shaky favourite",
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   },
   {
@@ -6548,7 +6551,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   },
   {
@@ -6562,7 +6565,7 @@
    "fav_side": "home",
    "fp": 66,
    "dp": 14,
-   "d": 20,
+   "d": 21,
    "s": 1,
    "why": [
     "Underdog case"
@@ -6574,7 +6577,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   }
  ]

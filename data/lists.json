@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:48:50Z",
+ "updated": "2026-12-21T15:49:34Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7422,7 +7422,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-20T12:39:21Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–3",
+   "total": 3
   },
   {
    "lg": "ppl",
@@ -7473,7 +7476,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 75,
+    "o25": 74,
     "bt": 58,
     "xg": "3.9",
     "u25": null,
@@ -7484,7 +7487,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   },
   {
@@ -7522,7 +7525,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   },
   {
@@ -7545,7 +7548,7 @@
     "dp": null,
     "d": null,
     "o25": 61,
-    "bt": 62,
+    "bt": 63,
     "xg": "3.1",
     "u25": null,
     "nb": null,
@@ -7555,7 +7558,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   },
   {
@@ -7619,7 +7622,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   },
   {
@@ -7649,7 +7652,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-20T21:48:50Z",
+   "assessed_at": "2026-12-21T15:49:34Z",
    "final": false
   }
  ]
