@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:50:36Z",
+ "updated": "2026-12-22T14:23:41Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7664,7 +7664,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-22T00:50:36Z",
+   "assessed_at": "2026-12-22T14:23:41Z",
    "final": false
   }
  ]
