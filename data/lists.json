@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:49:34Z",
+ "updated": "2026-12-22T00:50:36Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7488,7 +7488,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-21T15:49:34Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "2–5",
+   "total": 7
   },
   {
    "lg": "epl",
@@ -7526,7 +7529,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-21T15:49:34Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "0–2",
+   "total": 2
   },
   {
    "lg": "laliga",
@@ -7559,7 +7565,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-21T15:49:34Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "ppl",
@@ -7623,7 +7632,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-21T15:49:34Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "3–4",
+   "total": 7
   },
   {
    "lg": "ppl",
@@ -7634,14 +7646,14 @@
    "gl": {
     "s": 1,
     "lines": [
-     "⚠ <b>Still:</b> Sporting CP kept 3 clean sheets in their last 6; Under 2.5 happens 39% of the time."
+     "⚠ <b>Still:</b> Sporting CP kept 3 clean sheets in their last 6; Under 2.5 happens 40% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 61,
+    "o25": 60,
     "bt": 55,
     "xg": "3.1",
     "u25": null,
@@ -7652,7 +7664,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-21T15:49:34Z",
+   "assessed_at": "2026-12-22T00:50:36Z",
    "final": false
   }
  ]

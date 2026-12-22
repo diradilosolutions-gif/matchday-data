@@ -10009,8 +10009,8 @@
   "fair_odds": 1.09,
   "odds": null,
   "created_at": "2026-12-17T22:17:21Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "0-2"
  },
  {
   "id": "laliga:564788:over15",
@@ -10026,8 +10026,8 @@
   "fair_odds": 1.21,
   "odds": null,
   "created_at": "2026-12-17T22:17:21Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-1"
  },
  {
   "id": "ppl:567383:over15",
@@ -10043,8 +10043,8 @@
   "fair_odds": 1.11,
   "odds": null,
   "created_at": "2026-12-17T22:17:21Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "2-5"
  },
  {
   "id": "ppl:567387:over15",
@@ -10060,8 +10060,8 @@
   "fair_odds": 1.19,
   "odds": null,
   "created_at": "2026-12-17T22:17:21Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-4"
  },
  {
   "id": "champ:562014:dog15",

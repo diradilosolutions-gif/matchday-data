@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:49:34Z",
+ "updated": "2026-12-22T00:50:36Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -6473,7 +6473,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-21T15:49:34Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "2–5"
   },
   {
    "lg": "laliga",
@@ -6502,7 +6505,10 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-12-21T15:49:34Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–1"
   },
   {
    "lg": "epl",
@@ -6530,7 +6536,10 @@
    ],
    "theme": "Strong underdog v shaky favourite",
    "assessed_at": "2026-12-21T15:49:34Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–2"
   },
   {
    "lg": "ppl",
@@ -6552,7 +6561,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-21T15:49:34Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "3–4"
   },
   {
    "lg": "ppl",
@@ -6563,7 +6575,7 @@
    "fav_name": "Sporting CP",
    "dog_name": "Estoril Praia",
    "fav_side": "home",
-   "fp": 66,
+   "fp": 65,
    "dp": 14,
    "d": 21,
    "s": 1,
@@ -6577,7 +6589,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-21T15:49:34Z",
+   "assessed_at": "2026-12-22T00:50:36Z",
    "final": false
   }
  ]
