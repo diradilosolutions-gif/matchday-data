@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T14:23:15Z",
+ "updated": "2026-12-22T23:20:19Z",
  "since": "2026-10-28T18:52:10Z",
- "pending": 6,
+ "pending": 18,
  "all": {
   "picks": 593,
   "wins": 477,
@@ -9,10 +9,10 @@
   "avg_model_prob": 0.844
  },
  "last_30_days": {
-  "picks": 379,
-  "wins": 308,
-  "hit_rate": 0.813,
-  "avg_model_prob": 0.846
+  "picks": 367,
+  "wins": 299,
+  "hit_rate": 0.815,
+  "avg_model_prob": 0.845
  },
  "by_market": {
   "over15": {

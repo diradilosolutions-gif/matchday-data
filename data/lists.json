@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:23:41Z",
+ "updated": "2026-12-22T23:20:37Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7665,7 +7665,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-22T14:23:41Z",
-   "final": false
+   "final": true
   }
  ]
 }
