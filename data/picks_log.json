@@ -10094,8 +10094,8 @@
   "fair_odds": 1.22,
   "odds": null,
   "created_at": "2026-12-18T22:13:04Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-2"
  },
  {
   "id": "ppl:567385:over15",
@@ -10111,8 +10111,8 @@
   "fair_odds": 1.21,
   "odds": null,
   "created_at": "2026-12-18T22:13:04Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "3-1"
  },
  {
   "id": "laliga:564794:over15",
