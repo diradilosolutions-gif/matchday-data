@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:04:07Z",
+ "updated": "2026-12-23T23:16:28Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7669,6 +7669,304 @@
    "res": "home",
    "score": "3–1",
    "total": 4
+  },
+  {
+   "lg": "champ",
+   "id": 562025,
+   "utc": "2026-12-26T12:30:00Z",
+   "home_name": "Bolton",
+   "away_name": "Burnley",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Bolton concede 1.7 and Burnley 1.7 a game over their last 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 28% of the time."
+    ],
+    "tags": [
+     "bl"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 73,
+    "bt": 70,
+    "xg": "3.8",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-23T23:16:28Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560711,
+   "utc": "2026-12-26T15:00:00Z",
+   "home_name": "Ipswich Town",
+   "away_name": "Brentford",
+   "sf": {
+    "s": 9,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Brentford: 3 strong, 1 moderate · Ipswich Town: no edges.",
+     "✅ <b>Underdog poor at home:</b> Ipswich Town take 1.1 points a game (league norm 1.6), 2 won of 7.",
+     "✅ <b>Underdog out of form:</b> Ipswich Town have 1 points from their last 6 (L D L L L L).",
+     "✅ <b>Clean record:</b> no upset signs. Ipswich Town have won 0 of their 6 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Underdog struggling to score:</b> Ipswich Town scored in only 2 of their last 6.",
+     "✅ <b>Clean sheets:</b> Brentford kept 3 in their last 6.",
+     "✅ <b>Table agrees:</b> Brentford 6th, Ipswich Town 19th.",
+     "⚠ <b>Still:</b> they fail to win 43% of the time (draw 22%, Ipswich Town 21%)."
+    ],
+    "tags": [
+     "ow",
+     "mu"
+    ],
+    "theme": "Match-up mismatch",
+    "fp": 57,
+    "dp": 21,
+    "d": 22,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Brentford",
+    "dog_name": "Ipswich Town",
+    "fav_side": "away"
+   },
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Brentford kept 3 clean sheets in their last 6; Under 2.5 happens 35% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 65,
+    "bt": 63,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-23T23:16:28Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562031,
+   "utc": "2026-12-26T15:00:00Z",
+   "home_name": "QPR",
+   "away_name": "Bristol City",
+   "sf": {
+    "s": 6,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> QPR: 1 strong, 2 marginal · Bristol City: no edges.",
+     "✅ <b>Underdog out of form:</b> Bristol City have 1 points from their last 6 (D L L L L L).",
+     "✅ <b>Underdog struggling to score:</b> Bristol City scored in only 3 of their last 6.",
+     "✅ <b>Clean record:</b> no upset signs. Bristol City have won 1 of their 12 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Table agrees:</b> QPR 11th, Bristol City 22nd.",
+     "⚠ <b>Still:</b> they fail to win 36% of the time (draw 22%, Bristol City 14%)."
+    ],
+    "tags": [
+     "ow",
+     "mu"
+    ],
+    "theme": "Match-up mismatch",
+    "fp": 64,
+    "dp": 14,
+    "d": 22,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "QPR",
+    "dog_name": "Bristol City",
+    "fav_side": "home"
+   },
+   "assessed_at": "2026-12-23T23:16:28Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562028,
+   "utc": "2026-12-26T15:00:00Z",
+   "home_name": "Blackburn",
+   "away_name": "Birmingham",
+   "gl": {
+    "s": 6,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Blackburn in 5 of their last 6, Birmingham in 5 of 6.",
+     "⚽ <b>Both leaky:</b> Blackburn concede 1.5 and Birmingham 1.8 a game over their last 6.",
+     "⚽ <b>Over 2.5 habit:</b> 73% of Blackburn’s games and 64% of Birmingham’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 43% of the time."
+    ],
+    "tags": [
+     "bl",
+     "bs",
+     "hs"
+    ],
+    "theme": "Both leaky, both scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 57,
+    "bt": 61,
+    "xg": "3.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-23T23:16:28Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562033,
+   "utc": "2026-12-26T15:00:00Z",
+   "home_name": "Cardiff",
+   "away_name": "Millwall",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Over 2.5 habit:</b> 73% of Cardiff’s games and 68% of Millwall’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 28% of the time."
+    ],
+    "tags": [
+     "hs"
+    ],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 72,
+    "bt": 70,
+    "xg": "3.7",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-23T23:16:28Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562029,
+   "utc": "2026-12-26T15:00:00Z",
+   "home_name": "West Ham",
+   "away_name": "Norwich",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> West Ham kept 3 clean sheets in their last 6; Under 2.5 happens 28% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 72,
+    "bt": 70,
+    "xg": "3.7",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-23T23:16:28Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562030,
+   "utc": "2026-12-26T15:00:00Z",
+   "home_name": "Wolverhampton",
+   "away_name": "Swansea",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Wolverhampton in 5 of their last 6, Swansea in 6 of 6.",
+     "⚠ <b>Still:</b> Wolverhampton kept 3 clean sheets in their last 6; Under 2.5 happens 44% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 56,
+    "bt": 57,
+    "xg": "2.9",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-23T23:16:28Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560707,
+   "utc": "2026-12-26T20:00:00Z",
+   "home_name": "Newcastle",
+   "away_name": "Man City",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Newcastle in 5 of their last 6, Man City in 6 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 38% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 62,
+    "bt": 65,
+    "xg": "3.2",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-23T23:16:28Z",
+   "final": false
   }
  ]
 }
