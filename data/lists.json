@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:16:28Z",
+ "updated": "2026-12-24T06:25:23Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7700,7 +7700,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-23T23:16:28Z",
+   "assessed_at": "2026-12-24T06:25:23Z",
    "final": false
   },
   {
@@ -7761,7 +7761,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-23T23:16:28Z",
+   "assessed_at": "2026-12-24T06:25:23Z",
    "final": false
   },
   {
@@ -7799,7 +7799,7 @@
     "dog_name": "Bristol City",
     "fav_side": "home"
    },
-   "assessed_at": "2026-12-23T23:16:28Z",
+   "assessed_at": "2026-12-24T06:25:23Z",
    "final": false
   },
   {
@@ -7836,7 +7836,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-23T23:16:28Z",
+   "assessed_at": "2026-12-24T06:25:23Z",
    "final": false
   },
   {
@@ -7869,7 +7869,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-23T23:16:28Z",
+   "assessed_at": "2026-12-24T06:25:23Z",
    "final": false
   },
   {
@@ -7899,7 +7899,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-23T23:16:28Z",
+   "assessed_at": "2026-12-24T06:25:23Z",
    "final": false
   },
   {
@@ -7932,7 +7932,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-23T23:16:28Z",
+   "assessed_at": "2026-12-24T06:25:23Z",
    "final": false
   },
   {
@@ -7965,7 +7965,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-23T23:16:28Z",
+   "assessed_at": "2026-12-24T06:25:23Z",
    "final": false
   }
  ]
