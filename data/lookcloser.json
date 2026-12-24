@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:12:28Z",
+ "updated": "2026-12-24T23:07:05Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -6620,7 +6620,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6649,7 +6649,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6676,7 +6676,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6705,7 +6705,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6732,7 +6732,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6759,7 +6759,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6785,7 +6785,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6807,7 +6807,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6829,7 +6829,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6851,7 +6851,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6873,7 +6873,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   },
   {
@@ -6895,7 +6895,78 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-24T14:12:28Z",
+   "assessed_at": "2026-12-24T23:07:05Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560706,
+   "utc": "2026-12-27T14:00:00Z",
+   "home_name": "Coventry City",
+   "away_name": "Chelsea",
+   "fav_name": "Chelsea",
+   "dog_name": "Coventry City",
+   "fav_side": "away",
+   "fp": 48,
+   "dp": 30,
+   "d": 22,
+   "s": 4,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Leaky defence:</b> Chelsea have conceded 2.2 a game over their last 6; the league average is 1.4.",
+    "📌 <b>Favourite keeps conceding:</b> Chelsea have conceded in 13 of 16 games (3 clean sheets), even in 4 of their 7 wins. A usual team in this league concedes in about 73%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-24T23:07:05Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567395,
+   "utc": "2026-12-27T15:30:00Z",
+   "home_name": "Santa Clara",
+   "away_name": "Amadora",
+   "fav_name": "Santa Clara",
+   "dog_name": "Amadora",
+   "fav_side": "home",
+   "fp": 47,
+   "dp": 27,
+   "d": 26,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-24T23:07:05Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560704,
+   "utc": "2026-12-27T19:00:00Z",
+   "home_name": "Crystal Palace",
+   "away_name": "Arsenal",
+   "fav_name": "Arsenal",
+   "dog_name": "Crystal Palace",
+   "fav_side": "away",
+   "fp": 58,
+   "dp": 21,
+   "d": 22,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-24T23:07:05Z",
    "final": false
   }
  ]
