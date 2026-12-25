@@ -10521,5 +10521,22 @@
   "created_at": "2026-12-24T23:06:49Z",
   "won": null,
   "score": null
+ },
+ {
+  "id": "ppl:567393:over15",
+  "league": "ppl",
+  "match_id": 567393,
+  "utc": "2026-12-29T18:45:00Z",
+  "home": "Casa Pia",
+  "away": "Famalicão",
+  "market": "over15",
+  "label": "Over 1.5 goals",
+  "side": null,
+  "model_prob": 0.788,
+  "fair_odds": 1.27,
+  "odds": null,
+  "created_at": "2026-12-25T18:52:04Z",
+  "won": null,
+  "score": null
  }
 ]
