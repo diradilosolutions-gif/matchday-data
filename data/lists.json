@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:52:25Z",
+ "updated": "2026-12-26T06:15:43Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7700,7 +7700,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -7761,7 +7761,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -7799,7 +7799,7 @@
     "dog_name": "Bristol City",
     "fav_side": "home"
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -7836,7 +7836,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -7869,7 +7869,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -7899,7 +7899,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -7932,7 +7932,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -7965,7 +7965,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -8001,7 +8001,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -8031,7 +8031,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   },
   {
@@ -8099,7 +8099,100 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-25T18:52:25Z",
+   "assessed_at": "2026-12-26T06:15:43Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567399,
+   "utc": "2026-12-28T18:00:00Z",
+   "home_name": "Marítimo",
+   "away_name": "Braga",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>High-scoring form:</b> their recent games average 3.4 goals (league 2.8).",
+     "⚽ <b>Over 2.5 habit:</b> 71% of Marítimo’s games and 60% of Braga’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 39% of the time."
+    ],
+    "tags": [
+     "hs"
+    ],
+    "theme": "High-scoring form",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 61,
+    "bt": 60,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T06:15:43Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567394,
+   "utc": "2026-12-28T20:45:00Z",
+   "home_name": "Porto",
+   "away_name": "CD Nacional",
+   "sf": {
+    "s": 7,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Porto: 3 strong, 1 moderate · CD Nacional: no edges.",
+     "✅ <b>Strong home record:</b> Porto take 3.0 points a game (league norm 1.4), 7 won and 0 lost of 7.",
+     "✅ <b>In form:</b> Porto have 16 points from their last 6 (W W W D W W, latest on the right).",
+     "✅ <b>Clean record:</b> no upset signs. CD Nacional have won 2 of their 6 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Table agrees:</b> Porto 1st, CD Nacional 11th.",
+     "⚠ <b>Still:</b> they fail to win 31% of the time (draw 19%, CD Nacional 12%)."
+    ],
+    "tags": [
+     "fs",
+     "mu"
+    ],
+    "theme": "Dominant at home",
+    "fp": 69,
+    "dp": 12,
+    "d": 19,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Porto",
+    "dog_name": "CD Nacional",
+    "fav_side": "home"
+   },
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 36% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 64,
+    "bt": 56,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T06:15:43Z",
    "final": false
   }
  ]
