@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:29:17Z",
+ "updated": "2026-12-26T22:05:24Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7701,7 +7701,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-26T06:15:43Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "epl",
@@ -7762,7 +7765,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-26T13:29:17Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "0–0",
+   "total": 0
   },
   {
    "lg": "champ",
@@ -7800,7 +7806,10 @@
     "fav_side": "home"
    },
    "assessed_at": "2026-12-26T13:29:17Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "champ",
@@ -7837,7 +7846,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-26T13:29:17Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "0–2",
+   "total": 2
   },
   {
    "lg": "champ",
@@ -7870,7 +7882,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-26T13:29:17Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "0–1",
+   "total": 1
   },
   {
    "lg": "champ",
@@ -7900,7 +7915,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-26T13:29:17Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "champ",
@@ -7933,7 +7951,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-26T13:29:17Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "2–2",
+   "total": 4
   },
   {
    "lg": "epl",
@@ -7966,7 +7987,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-26T13:29:17Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -8001,7 +8022,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T13:29:17Z",
+   "assessed_at": "2026-12-26T22:05:24Z",
    "final": false
   },
   {
@@ -8031,7 +8052,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T13:29:17Z",
+   "assessed_at": "2026-12-26T22:05:24Z",
    "final": false
   },
   {
@@ -8048,8 +8069,8 @@
      "✅ <b>In form:</b> Arsenal have 10 points from their last 6 (D D D D W W, latest on the right).",
      "✅ <b>Clean record:</b> no upset signs. Crystal Palace have won 0 of their 8 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
      "✅ <b>Underdog poor at home:</b> Crystal Palace take 0.9 points a game (league norm 1.6), 2 won of 7.",
-     "✅ <b>Table agrees:</b> Arsenal 1st, Crystal Palace 18th.",
-     "⚠ <b>Still:</b> they fail to win 42% of the time (draw 22%, Crystal Palace 21%)."
+     "✅ <b>Table agrees:</b> Arsenal 1st, Crystal Palace 19th.",
+     "⚠ <b>Still:</b> they fail to win 42% of the time (draw 22%, Crystal Palace 20%)."
     ],
     "tags": [
      "fs",
@@ -8058,7 +8079,7 @@
     ],
     "theme": "Everything lines up",
     "fp": 58,
-    "dp": 21,
+    "dp": 20,
     "d": 22,
     "o25": null,
     "bt": null,
@@ -8099,7 +8120,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T13:29:17Z",
+   "assessed_at": "2026-12-26T22:05:24Z",
    "final": false
   },
   {
@@ -8133,7 +8154,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T13:29:17Z",
+   "assessed_at": "2026-12-26T22:05:24Z",
    "final": false
   },
   {
@@ -8192,7 +8213,270 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T13:29:17Z",
+   "assessed_at": "2026-12-26T22:05:24Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562040,
+   "utc": "2026-12-29T19:45:00Z",
+   "home_name": "Watford",
+   "away_name": "Wolverhampton",
+   "gl": {
+    "s": 6,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Watford in 5 of their last 6, Wolverhampton in 5 of 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.6 goals (league 2.8).",
+     "⚠ <b>Still:</b> Under 2.5 happens 43% of the time."
+    ],
+    "tags": [
+     "bs",
+     "hs"
+    ],
+    "theme": "Two attacking sides",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 57,
+    "bt": 60,
+    "xg": "3.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T22:05:24Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562042,
+   "utc": "2026-12-29T19:45:00Z",
+   "home_name": "Norwich",
+   "away_name": "Charlton",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 40% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 60,
+    "bt": 58,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T22:05:24Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562046,
+   "utc": "2026-12-29T19:45:00Z",
+   "home_name": "Middlesbrough",
+   "away_name": "Bolton",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 34% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 66,
+    "bt": 62,
+    "xg": "3.4",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T22:05:24Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562043,
+   "utc": "2026-12-29T19:45:00Z",
+   "home_name": "Burnley",
+   "away_name": "Lincoln City",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Lincoln City kept 3 clean sheets in their last 6; Under 2.5 happens 43% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 57,
+    "bt": 60,
+    "xg": "3.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T22:05:24Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562045,
+   "utc": "2026-12-29T20:00:00Z",
+   "home_name": "Birmingham",
+   "away_name": "Cardiff",
+   "gl": {
+    "s": 8,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Birmingham concede 1.8 and Cardiff 1.5 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.4 goals (league 2.8).",
+     "⚽ <b>Over 2.5 habit:</b> 61% of Birmingham’s games and 70% of Cardiff’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 31% of the time."
+    ],
+    "tags": [
+     "bl",
+     "hs"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 69,
+    "bt": 66,
+    "xg": "3.5",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T22:05:24Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560720,
+   "utc": "2026-12-29T20:15:00Z",
+   "home_name": "Everton",
+   "away_name": "Man City",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Everton in 5 of their last 6, Man City in 6 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 43% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 57,
+    "bt": 60,
+    "xg": "3.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T22:05:24Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562041,
+   "utc": "2026-12-29T20:15:00Z",
+   "home_name": "Southampton",
+   "away_name": "West Ham",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Southampton in 6 of their last 6, West Ham in 5 of 6.",
+     "⚠ <b>Still:</b> West Ham kept 3 clean sheets in their last 6; Under 2.5 happens 37% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 63,
+    "bt": 65,
+    "xg": "3.2",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T22:05:24Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567397,
+   "utc": "2026-12-29T20:45:00Z",
+   "home_name": "SL Benfica",
+   "away_name": "Sporting CP",
+   "gl": {
+    "s": 7,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> SL Benfica in 6 of their last 6, Sporting CP in 5 of 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.7 goals (league 2.8).",
+     "⚽ <b>Over 2.5 habit:</b> 87% of SL Benfica’s games and 67% of Sporting CP’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> SL Benfica kept 3 clean sheets in their last 6; Under 2.5 happens 26% of the time."
+    ],
+    "tags": [
+     "bs",
+     "hs"
+    ],
+    "theme": "Two attacking sides",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 74,
+    "bt": 72,
+    "xg": "3.8",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-26T22:05:24Z",
    "final": false
   }
  ]
