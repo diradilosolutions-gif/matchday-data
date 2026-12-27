@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:01:40Z",
+ "updated": "2026-12-27T13:40:48Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -8026,7 +8026,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-27T06:01:40Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -8055,7 +8055,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8123,7 +8123,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8157,7 +8157,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8216,7 +8216,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8251,7 +8251,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8281,7 +8281,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8311,7 +8311,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8341,7 +8341,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8377,7 +8377,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8410,7 +8410,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8443,7 +8443,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   },
   {
@@ -8479,7 +8479,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T06:01:40Z",
+   "assessed_at": "2026-12-27T13:40:48Z",
    "final": false
   }
  ]
