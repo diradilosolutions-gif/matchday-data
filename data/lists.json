@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:40:48Z",
+ "updated": "2026-12-27T22:10:13Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -8026,7 +8026,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-27T06:01:40Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "1–3",
+   "total": 4
   },
   {
    "lg": "epl",
@@ -8056,7 +8059,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-27T13:40:48Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "epl",
@@ -8124,7 +8130,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-27T13:40:48Z",
-   "final": false
+   "final": true,
+   "res": "draw",
+   "score": "1–1",
+   "total": 2
   },
   {
    "lg": "ppl",
@@ -8137,7 +8146,7 @@
     "lines": [
      "⚽ <b>High-scoring form:</b> their recent games average 3.4 goals (league 2.8).",
      "⚽ <b>Over 2.5 habit:</b> 71% of Marítimo’s games and 60% of Braga’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Under 2.5 happens 39% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 40% of the time."
     ],
     "tags": [
      "hs"
@@ -8157,7 +8166,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8174,16 +8183,16 @@
      "✅ <b>In form:</b> Porto have 16 points from their last 6 (W W W D W W, latest on the right).",
      "✅ <b>Clean record:</b> no upset signs. CD Nacional have won 2 of their 6 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
      "✅ <b>Table agrees:</b> Porto 1st, CD Nacional 11th.",
-     "⚠ <b>Still:</b> they fail to win 31% of the time (draw 19%, CD Nacional 12%)."
+     "⚠ <b>Still:</b> they fail to win 30% of the time (draw 18%, CD Nacional 12%)."
     ],
     "tags": [
      "fs",
      "mu"
     ],
     "theme": "Dominant at home",
-    "fp": 69,
+    "fp": 70,
     "dp": 12,
-    "d": 19,
+    "d": 18,
     "o25": null,
     "bt": null,
     "xg": null,
@@ -8198,15 +8207,15 @@
    "gl": {
     "s": 2,
     "lines": [
-     "⚠ <b>Still:</b> Under 2.5 happens 36% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 64,
-    "bt": 56,
+    "o25": 65,
+    "bt": 55,
     "xg": "3.3",
     "u25": null,
     "nb": null,
@@ -8216,7 +8225,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8251,7 +8260,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8281,7 +8290,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8311,7 +8320,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8341,7 +8350,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8377,7 +8386,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8400,7 +8409,7 @@
     "dp": null,
     "d": null,
     "o25": 57,
-    "bt": 59,
+    "bt": 60,
     "xg": "3.0",
     "u25": null,
     "nb": null,
@@ -8410,7 +8419,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8443,7 +8452,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   },
   {
@@ -8479,7 +8488,167 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-27T13:40:48Z",
+   "assessed_at": "2026-12-27T22:10:13Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560713,
+   "utc": "2026-12-30T19:30:00Z",
+   "home_name": "Coventry City",
+   "away_name": "Brentford",
+   "sf": {
+    "s": 6,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Brentford: 2 strong, 1 marginal · Coventry City: no edges.",
+     "✅ <b>Underdog out of form:</b> Coventry City have 4 points from their last 6 (L W L L D L).",
+     "✅ <b>Clean sheets:</b> Brentford kept 3 in their last 6.",
+     "✅ <b>Clean record:</b> no upset signs. Coventry City have won 1 of their 7 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Table agrees:</b> Brentford 7th, Coventry City 16th.",
+     "⚠ <b>Still:</b> they fail to win 41% of the time (draw 22%, Coventry City 19%)."
+    ],
+    "tags": [
+     "ow",
+     "mu"
+    ],
+    "theme": "Match-up mismatch",
+    "fp": 59,
+    "dp": 19,
+    "d": 22,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Brentford",
+    "dog_name": "Coventry City",
+    "fav_side": "away"
+   },
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Brentford kept 3 clean sheets in their last 6; Under 2.5 happens 39% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 62,
+    "bt": 59,
+    "xg": "3.2",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-27T22:10:13Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560717,
+   "utc": "2026-12-30T19:30:00Z",
+   "home_name": "Man United",
+   "away_name": "Sunderland",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Man United in 5 of their last 6, Sunderland in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 43% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 57,
+    "bt": 60,
+    "xg": "3.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-27T22:10:13Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560721,
+   "utc": "2026-12-30T19:30:00Z",
+   "home_name": "Crystal Palace",
+   "away_name": "Bournemouth",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Crystal Palace concede 2.0 and Bournemouth 1.5 a game over their last 6.",
+     "⚠ <b>Still:</b> Bournemouth scored in only 3 of their last 6; Under 2.5 happens 36% of the time."
+    ],
+    "tags": [
+     "bl"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 65,
+    "bt": 66,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-27T22:10:13Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560718,
+   "utc": "2026-12-30T20:15:00Z",
+   "home_name": "Ipswich Town",
+   "away_name": "Chelsea",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Ipswich Town concede 2.2 and Chelsea 1.7 a game over their last 6.",
+     "⚽ <b>Over 2.5 habit:</b> 65% of Ipswich Town’s games and 71% of Chelsea’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Ipswich Town scored in only 2 of their last 6; Under 2.5 happens 28% of the time."
+    ],
+    "tags": [
+     "bl",
+     "hs"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 72,
+    "bt": 71,
+    "xg": "3.7",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-27T22:10:13Z",
    "final": false
   }
  ]
