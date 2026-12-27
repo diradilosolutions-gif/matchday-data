@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:05:24Z",
+ "updated": "2026-12-27T06:01:40Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -7987,7 +7987,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-26T13:29:17Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "1–2",
+   "total": 3
   },
   {
    "lg": "epl",
@@ -8022,7 +8025,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8052,7 +8055,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8070,7 +8073,7 @@
      "✅ <b>Clean record:</b> no upset signs. Crystal Palace have won 0 of their 8 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
      "✅ <b>Underdog poor at home:</b> Crystal Palace take 0.9 points a game (league norm 1.6), 2 won of 7.",
      "✅ <b>Table agrees:</b> Arsenal 1st, Crystal Palace 19th.",
-     "⚠ <b>Still:</b> they fail to win 42% of the time (draw 22%, Crystal Palace 20%)."
+     "⚠ <b>Still:</b> they fail to win 41% of the time (draw 21%, Crystal Palace 20%)."
     ],
     "tags": [
      "fs",
@@ -8078,9 +8081,9 @@
      "mu"
     ],
     "theme": "Everything lines up",
-    "fp": 58,
+    "fp": 59,
     "dp": 20,
-    "d": 22,
+    "d": 21,
     "o25": null,
     "bt": null,
     "xg": null,
@@ -8120,7 +8123,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8154,7 +8157,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8213,7 +8216,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8248,7 +8251,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8278,7 +8281,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8308,7 +8311,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8338,7 +8341,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8374,7 +8377,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8397,7 +8400,7 @@
     "dp": null,
     "d": null,
     "o25": 57,
-    "bt": 60,
+    "bt": 59,
     "xg": "3.0",
     "u25": null,
     "nb": null,
@@ -8407,7 +8410,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8440,7 +8443,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   },
   {
@@ -8476,7 +8479,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-26T22:05:24Z",
+   "assessed_at": "2026-12-27T06:01:40Z",
    "final": false
   }
  ]

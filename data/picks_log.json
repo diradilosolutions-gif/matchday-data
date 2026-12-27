@@ -10247,8 +10247,8 @@
   "fair_odds": 1.19,
   "odds": null,
   "created_at": "2026-12-22T23:20:19Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-2"
  },
  {
   "id": "epl:560707:dog15",
@@ -10264,8 +10264,8 @@
   "fair_odds": 1.28,
   "odds": null,
   "created_at": "2026-12-22T23:20:19Z",
-  "won": null,
-  "score": null
+  "won": true,
+  "score": "1-2"
  },
  {
   "id": "champ:562028:over15",
