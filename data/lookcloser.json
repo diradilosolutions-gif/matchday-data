@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:30:27Z",
+ "updated": "2026-12-28T06:58:47Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -7023,7 +7023,7 @@
    "fav_name": "Braga",
    "dog_name": "Marítimo",
    "fav_side": "away",
-   "fp": 54,
+   "fp": 55,
    "dp": 22,
    "d": 24,
    "s": 0,
@@ -7033,7 +7033,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7045,9 +7045,9 @@
    "fav_name": "Porto",
    "dog_name": "CD Nacional",
    "fav_side": "home",
-   "fp": 70,
+   "fp": 69,
    "dp": 12,
-   "d": 18,
+   "d": 19,
    "s": 0,
    "why": [
     "Underdog case"
@@ -7055,7 +7055,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7083,7 +7083,7 @@
     "ks"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7095,8 +7095,8 @@
    "fav_name": "Famalicão",
    "dog_name": "Casa Pia",
    "fav_side": "away",
-   "fp": 50,
-   "dp": 25,
+   "fp": 51,
+   "dp": 24,
    "d": 26,
    "s": 3,
    "why": [
@@ -7109,7 +7109,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7121,7 +7121,7 @@
    "fav_name": "Brighton Hove",
    "dog_name": "Tottenham",
    "fav_side": "away",
-   "fp": 49,
+   "fp": 48,
    "dp": 22,
    "d": 29,
    "s": 2,
@@ -7135,7 +7135,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7166,7 +7166,7 @@
     "ab"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7192,7 +7192,7 @@
     "ab"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7218,7 +7218,7 @@
     "ab"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7244,7 +7244,7 @@
     "ab"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7270,7 +7270,7 @@
     "gk"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7296,7 +7296,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7322,7 +7322,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7348,7 +7348,7 @@
     "ab"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7370,7 +7370,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7382,15 +7382,15 @@
    "fav_name": "SL Benfica",
    "dog_name": "Sporting CP",
    "fav_side": "home",
-   "fp": 50,
-   "dp": 28,
+   "fp": 49,
+   "dp": 29,
    "d": 22,
    "s": 5,
    "why": [
     "Strong underdog away"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Sporting CP have won 4 and lost just 1 of 7 away games (57% wins; league norm 36%).",
+    "🚩 <b>Main concern</b> · <b>Underdog strong away:</b> Sporting CP have won 4 and lost just 1 of 7 away games (57% wins; league norm 37%).",
     "📌 <b>Underdog keeps scoring:</b> Sporting CP have scored in 14 of 15 games this season, including 1 of their 2 defeats. A usual team in this league scores in about 74%."
    ],
    "tags": [
@@ -7398,7 +7398,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7410,21 +7410,21 @@
    "fav_name": "Newcastle",
    "dog_name": "Nottingham",
    "fav_side": "home",
-   "fp": 50,
-   "dp": 23,
-   "d": 26,
+   "fp": 48,
+   "dp": 25,
+   "d": 27,
    "s": 3,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
-    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Newcastle have won 2 of 9 home games (22%); in this league home teams win about 42%."
+    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Newcastle have won 2 of 9 home games (22%); in this league home teams win about 43%."
    ],
    "tags": [
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7436,9 +7436,9 @@
    "fav_name": "Arsenal",
    "dog_name": "Fulham",
    "fav_side": "away",
-   "fp": 53,
-   "dp": 21,
-   "d": 27,
+   "fp": 54,
+   "dp": 20,
+   "d": 26,
    "s": 0,
    "why": [
     "Underdog case"
@@ -7446,7 +7446,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7458,9 +7458,9 @@
    "fav_name": "Brentford",
    "dog_name": "Coventry City",
    "fav_side": "away",
-   "fp": 59,
-   "dp": 19,
-   "d": 22,
+   "fp": 57,
+   "dp": 20,
+   "d": 23,
    "s": 0,
    "why": [
     "Underdog case"
@@ -7468,7 +7468,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7480,7 +7480,7 @@
    "fav_name": "Alverca",
    "dog_name": "Estoril Praia",
    "fav_side": "away",
-   "fp": 54,
+   "fp": 55,
    "dp": 21,
    "d": 25,
    "s": 3,
@@ -7496,7 +7496,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   },
   {
@@ -7508,21 +7508,22 @@
    "fav_name": "Chelsea",
    "dog_name": "Ipswich Town",
    "fav_side": "away",
-   "fp": 50,
-   "dp": 28,
-   "d": 22,
-   "s": 2,
+   "fp": 48,
+   "dp": 30,
+   "d": 23,
+   "s": 4,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
-    "📌 <b>Favourite keeps conceding:</b> Chelsea have conceded in 14 of 17 games (3 clean sheets), even in 5 of their 8 wins. A usual team in this league concedes in about 73%; this matters for handicap and win-to-nil bets."
+    "🚩 <b>Main concern</b> · <b>Leaky defence:</b> Chelsea have conceded 2.2 a game over their last 6; the league average is 1.4.",
+    "📌 <b>Favourite keeps conceding:</b> Chelsea have conceded in 13 of 16 games (3 clean sheets), even in 4 of their 7 wins. A usual team in this league concedes in about 72%; this matters for handicap and win-to-nil bets."
    ],
    "tags": [
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-27T22:30:27Z",
+   "assessed_at": "2026-12-28T06:58:47Z",
    "final": false
   }
  ]
