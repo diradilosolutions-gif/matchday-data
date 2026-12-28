@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:58:47Z",
+ "updated": "2026-12-28T22:45:00Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -8167,7 +8167,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-28T06:58:47Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "0–2",
+   "total": 2
   },
   {
    "lg": "ppl",
@@ -8226,7 +8229,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-28T06:58:47Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "3–1",
+   "total": 4
   },
   {
    "lg": "champ",
@@ -8260,7 +8266,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8290,7 +8296,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8320,7 +8326,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8350,7 +8356,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8386,7 +8392,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8409,7 +8415,7 @@
     "dp": null,
     "d": null,
     "o25": 57,
-    "bt": 59,
+    "bt": 60,
     "xg": "3.0",
     "u25": null,
     "nb": null,
@@ -8419,7 +8425,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8452,7 +8458,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8488,7 +8494,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8498,21 +8504,23 @@
    "home_name": "Coventry City",
    "away_name": "Brentford",
    "sf": {
-    "s": 4,
+    "s": 6,
     "lines": [
-     "✅ <b>Match-up backs them:</b> Brentford: 2 strong · Coventry City: no edges.",
+     "✅ <b>Match-up backs them:</b> Brentford: 2 strong, 1 marginal · Coventry City: no edges.",
+     "✅ <b>Underdog out of form:</b> Coventry City have 4 points from their last 6 (L W L L D L).",
      "✅ <b>Clean sheets:</b> Brentford kept 3 in their last 6.",
+     "✅ <b>Clean record:</b> no upset signs. Coventry City have won 1 of their 7 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
      "✅ <b>Table agrees:</b> Brentford 7th, Coventry City 16th.",
-     "✅ <b>Clean record:</b> no upset signs. Coventry City have won 1 of their 6 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
-     "⚠ <b>Still:</b> they fail to win 43% of the time (draw 23%, Coventry City 20%)."
+     "⚠ <b>Still:</b> they fail to win 41% of the time (draw 22%, Coventry City 19%)."
     ],
     "tags": [
+     "ow",
      "mu"
     ],
     "theme": "Match-up mismatch",
-    "fp": 57,
-    "dp": 20,
-    "d": 23,
+    "fp": 59,
+    "dp": 19,
+    "d": 22,
     "o25": null,
     "bt": null,
     "xg": null,
@@ -8534,9 +8542,9 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 61,
+    "o25": 62,
     "bt": 59,
-    "xg": "3.1",
+    "xg": "3.2",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -8545,7 +8553,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8555,12 +8563,15 @@
    "home_name": "Man United",
    "away_name": "Sunderland",
    "gl": {
-    "s": 1,
+    "s": 3,
     "lines": [
+     "⚽ <b>Both keep scoring:</b> Man United in 5 of their last 6, Sunderland in 5 of 6.",
      "⚠ <b>Still:</b> Under 2.5 happens 43% of the time."
     ],
-    "tags": [],
-    "theme": "Model expects goals",
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
     "fp": null,
     "dp": null,
     "d": null,
@@ -8575,7 +8586,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8587,8 +8598,8 @@
    "gl": {
     "s": 3,
     "lines": [
-     "⚽ <b>Both leaky:</b> Crystal Palace concede 2.3 and Bournemouth 1.5 a game over their last 6.",
-     "⚠ <b>Still:</b> Bournemouth scored in only 3 of their last 6; Under 2.5 happens 35% of the time."
+     "⚽ <b>Both leaky:</b> Crystal Palace concede 2.0 and Bournemouth 1.5 a game over their last 6.",
+     "⚠ <b>Still:</b> Bournemouth scored in only 3 of their last 6; Under 2.5 happens 36% of the time."
     ],
     "tags": [
      "bl"
@@ -8598,8 +8609,8 @@
     "dp": null,
     "d": null,
     "o25": 65,
-    "bt": 67,
-    "xg": "3.4",
+    "bt": 66,
+    "xg": "3.3",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -8608,7 +8619,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   },
   {
@@ -8618,12 +8629,11 @@
    "home_name": "Ipswich Town",
    "away_name": "Chelsea",
    "gl": {
-    "s": 7,
+    "s": 5,
     "lines": [
-     "⚽ <b>Both leaky:</b> Ipswich Town concede 2.2 and Chelsea 2.2 a game over their last 6.",
-     "⚽ <b>High-scoring form:</b> their recent games average 3.3 goals (league 2.8).",
-     "⚽ <b>Over 2.5 habit:</b> 65% of Ipswich Town’s games and 69% of Chelsea’s had 3+ goals this season.",
-     "⚠ <b>Still:</b> Ipswich Town scored in only 2 of their last 6; Under 2.5 happens 29% of the time."
+     "⚽ <b>Both leaky:</b> Ipswich Town concede 2.2 and Chelsea 1.7 a game over their last 6.",
+     "⚽ <b>Over 2.5 habit:</b> 65% of Ipswich Town’s games and 71% of Chelsea’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Ipswich Town scored in only 2 of their last 6; Under 2.5 happens 28% of the time."
     ],
     "tags": [
      "bl",
@@ -8633,7 +8643,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 71,
+    "o25": 72,
     "bt": 71,
     "xg": "3.7",
     "u25": null,
@@ -8644,7 +8654,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-28T06:58:47Z",
+   "assessed_at": "2026-12-28T22:45:00Z",
    "final": false
   }
  ]
