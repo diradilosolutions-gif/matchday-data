@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:26:26Z",
+ "updated": "2026-12-29T20:11:56Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -7090,7 +7090,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–1"
   },
   {
    "lg": "ppl",
@@ -7116,7 +7119,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -7142,7 +7145,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7173,7 +7176,7 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7199,7 +7202,7 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7225,7 +7228,7 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7251,7 +7254,7 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7277,7 +7280,7 @@
    ],
    "theme": "Giant-killers",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7303,7 +7306,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7329,7 +7332,7 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7355,7 +7358,7 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -7377,7 +7380,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -7404,7 +7407,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -7430,7 +7433,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -7452,7 +7455,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -7474,7 +7477,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -7502,7 +7505,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -7528,7 +7531,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   }
  ]

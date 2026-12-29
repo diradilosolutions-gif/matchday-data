@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:26:26Z",
+ "updated": "2026-12-29T20:11:56Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -8267,7 +8267,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -8297,7 +8297,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -8327,7 +8327,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -8357,7 +8357,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -8393,7 +8393,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -8426,7 +8426,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -8459,7 +8459,7 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -8494,7 +8494,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -8553,7 +8553,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -8586,7 +8586,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -8619,7 +8619,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   },
   {
@@ -8654,7 +8654,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T07:26:26Z",
+   "assessed_at": "2026-12-29T20:11:56Z",
    "final": false
   }
  ]
