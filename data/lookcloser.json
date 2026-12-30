@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:52:39Z",
+ "updated": "2026-12-30T19:45:35Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -7466,7 +7466,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -7488,7 +7488,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -7510,7 +7510,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ppl",
@@ -7538,7 +7538,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -7564,7 +7564,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "champ",
@@ -7592,7 +7592,7 @@
     "ab"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-30T06:52:39Z",
+   "assessed_at": "2026-12-30T19:45:35Z",
    "final": false
   },
   {
@@ -7620,7 +7620,7 @@
     "gk"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-30T06:52:39Z",
+   "assessed_at": "2026-12-30T19:45:35Z",
    "final": false
   },
   {
@@ -7648,7 +7648,7 @@
     "sf"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-30T06:52:39Z",
+   "assessed_at": "2026-12-30T19:45:35Z",
    "final": false
   },
   {
@@ -7676,7 +7676,7 @@
     "ks"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-30T06:52:39Z",
+   "assessed_at": "2026-12-30T19:45:35Z",
    "final": false
   },
   {
@@ -7702,7 +7702,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-30T06:52:39Z",
+   "assessed_at": "2026-12-30T19:45:35Z",
    "final": false
   },
   {
@@ -7728,7 +7728,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-30T06:52:39Z",
+   "assessed_at": "2026-12-30T19:45:35Z",
    "final": false
   },
   {
@@ -7750,7 +7750,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-30T06:52:39Z",
+   "assessed_at": "2026-12-30T19:45:35Z",
    "final": false
   },
   {
@@ -7776,7 +7776,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-30T06:52:39Z",
+   "assessed_at": "2026-12-30T19:45:35Z",
    "final": false
   }
  ]
