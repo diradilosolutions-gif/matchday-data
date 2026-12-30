@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:11:56Z",
+ "updated": "2026-12-30T04:59:30Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -8267,7 +8267,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "0–0",
+   "total": 0
   },
   {
    "lg": "champ",
@@ -8297,7 +8300,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "1–0",
+   "total": 1
   },
   {
    "lg": "champ",
@@ -8327,7 +8333,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "3–2",
+   "total": 5
   },
   {
    "lg": "champ",
@@ -8357,7 +8366,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "1–0",
+   "total": 1
   },
   {
    "lg": "champ",
@@ -8393,7 +8405,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "3–4",
+   "total": 7
   },
   {
    "lg": "epl",
@@ -8426,7 +8441,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "score": "0–0",
+   "total": 0
   },
   {
    "lg": "champ",
@@ -8459,7 +8477,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–3",
+   "total": 3
   },
   {
    "lg": "ppl",
@@ -8495,7 +8516,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-29T20:11:56Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "3–1",
+   "total": 4
   },
   {
    "lg": "epl",
@@ -8511,15 +8535,15 @@
      "✅ <b>Clean sheets:</b> Brentford kept 3 in their last 6.",
      "✅ <b>Clean record:</b> no upset signs. Coventry City have won 1 of their 7 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
      "✅ <b>Table agrees:</b> Brentford 7th, Coventry City 16th.",
-     "⚠ <b>Still:</b> they fail to win 41% of the time (draw 22%, Coventry City 19%)."
+     "⚠ <b>Still:</b> they fail to win 40% of the time (draw 22%, Coventry City 18%)."
     ],
     "tags": [
      "ow",
      "mu"
     ],
     "theme": "Match-up mismatch",
-    "fp": 59,
-    "dp": 19,
+    "fp": 60,
+    "dp": 18,
     "d": 22,
     "o25": null,
     "bt": null,
@@ -8535,7 +8559,7 @@
    "gl": {
     "s": 1,
     "lines": [
-     "⚠ <b>Still:</b> Brentford kept 3 clean sheets in their last 6; Under 2.5 happens 39% of the time."
+     "⚠ <b>Still:</b> Brentford kept 3 clean sheets in their last 6; Under 2.5 happens 38% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
@@ -8553,7 +8577,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   },
   {
@@ -8566,7 +8590,7 @@
     "s": 3,
     "lines": [
      "⚽ <b>Both keep scoring:</b> Man United in 5 of their last 6, Sunderland in 5 of 6.",
-     "⚠ <b>Still:</b> Under 2.5 happens 43% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 44% of the time."
     ],
     "tags": [
      "bs"
@@ -8575,7 +8599,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 57,
+    "o25": 56,
     "bt": 60,
     "xg": "3.0",
     "u25": null,
@@ -8586,7 +8610,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   },
   {
@@ -8608,7 +8632,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 65,
+    "o25": 64,
     "bt": 66,
     "xg": "3.3",
     "u25": null,
@@ -8619,7 +8643,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   },
   {
@@ -8654,7 +8678,203 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562059,
+   "utc": "2027-01-01T12:30:00Z",
+   "home_name": "Millwall",
+   "away_name": "Wolverhampton",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Millwall in 6 of their last 6, Wolverhampton in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 45% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 55,
+    "bt": 59,
+    "xg": "2.9",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562050,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Southampton",
+   "away_name": "Cardiff",
+   "gl": {
+    "s": 9,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Southampton in 5 of their last 6, Cardiff in 5 of 6.",
+     "⚽ <b>Both leaky:</b> Southampton concede 2.7 and Cardiff 1.5 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 4.0 goals (league 2.9).",
+     "⚠ <b>Still:</b> Under 2.5 happens 27% of the time."
+    ],
+    "tags": [
+     "bl",
+     "bs",
+     "hs"
+    ],
+    "theme": "Both leaky, both scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 73,
+    "bt": 71,
+    "xg": "3.8",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562049,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Middlesbrough",
+   "away_name": "Preston NE",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Middlesbrough in 5 of their last 6, Preston NE in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 41% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 59,
+    "bt": 56,
+    "xg": "3.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562056,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Norwich",
+   "away_name": "Lincoln City",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 40% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 60,
+    "bt": 56,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562060,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Bristol City",
+   "away_name": "West Ham",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> West Ham kept 3 clean sheets in their last 6; Under 2.5 happens 41% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 59,
+    "bt": 56,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562052,
+   "utc": "2027-01-01T17:30:00Z",
+   "home_name": "Burnley",
+   "away_name": "Sheffield Utd",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Burnley in 5 of their last 6, Sheffield Utd in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 42% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 58,
+    "bt": 61,
+    "xg": "3.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   }
  ]

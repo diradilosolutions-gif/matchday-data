@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:11:56Z",
+ "updated": "2026-12-30T04:59:30Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -7119,7 +7119,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "2–2"
   },
   {
    "lg": "epl",
@@ -7145,7 +7148,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "champ",
@@ -7176,7 +7182,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "1–0"
   },
   {
    "lg": "champ",
@@ -7202,7 +7211,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "2–2"
   },
   {
    "lg": "champ",
@@ -7228,7 +7240,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "0–3"
   },
   {
    "lg": "champ",
@@ -7254,7 +7269,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "0–6"
   },
   {
    "lg": "champ",
@@ -7280,7 +7298,10 @@
    ],
    "theme": "Giant-killers",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–2"
   },
   {
    "lg": "champ",
@@ -7306,7 +7327,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "1–0"
   },
   {
    "lg": "champ",
@@ -7332,7 +7356,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "0–0"
   },
   {
    "lg": "champ",
@@ -7358,7 +7385,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "3–4"
   },
   {
    "lg": "epl",
@@ -7380,7 +7410,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-29T07:26:26Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "0–0"
   },
   {
    "lg": "ppl",
@@ -7408,7 +7441,10 @@
    ],
    "theme": "Strong underdog away",
    "assessed_at": "2026-12-29T20:11:56Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–1"
   },
   {
    "lg": "epl",
@@ -7419,21 +7455,17 @@
    "fav_name": "Newcastle",
    "dog_name": "Nottingham",
    "fav_side": "home",
-   "fp": 50,
-   "dp": 23,
-   "d": 26,
-   "s": 3,
+   "fp": 49,
+   "dp": 24,
+   "d": 27,
+   "s": 0,
    "why": [
-    "Shaky favourite"
+    "Underdog case"
    ],
-   "lines": [
-    "🚩 <b>Main concern</b> · <b>Poor home record:</b> Newcastle have won 2 of 9 home games (22%); in this league home teams win about 42%."
-   ],
-   "tags": [
-    "sf"
-   ],
-   "theme": "Shaky favourite",
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   },
   {
@@ -7445,9 +7477,9 @@
    "fav_name": "Arsenal",
    "dog_name": "Fulham",
    "fav_side": "away",
-   "fp": 53,
-   "dp": 21,
-   "d": 27,
+   "fp": 54,
+   "dp": 20,
+   "d": 26,
    "s": 0,
    "why": [
     "Underdog case"
@@ -7455,7 +7487,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   },
   {
@@ -7467,8 +7499,8 @@
    "fav_name": "Brentford",
    "dog_name": "Coventry City",
    "fav_side": "away",
-   "fp": 59,
-   "dp": 19,
+   "fp": 60,
+   "dp": 18,
    "d": 22,
    "s": 0,
    "why": [
@@ -7477,7 +7509,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   },
   {
@@ -7489,8 +7521,8 @@
    "fav_name": "Alverca",
    "dog_name": "Estoril Praia",
    "fav_side": "away",
-   "fp": 54,
-   "dp": 21,
+   "fp": 53,
+   "dp": 22,
    "d": 25,
    "s": 3,
    "why": [
@@ -7505,7 +7537,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   },
   {
@@ -7517,21 +7549,234 @@
    "fav_name": "Chelsea",
    "dog_name": "Ipswich Town",
    "fav_side": "away",
-   "fp": 50,
-   "dp": 28,
+   "fp": 51,
+   "dp": 27,
    "d": 22,
    "s": 2,
    "why": [
     "Shaky favourite"
    ],
    "lines": [
-    "📌 <b>Favourite keeps conceding:</b> Chelsea have conceded in 14 of 17 games (3 clean sheets), even in 5 of their 8 wins. A usual team in this league concedes in about 73%; this matters for handicap and win-to-nil bets."
+    "📌 <b>Favourite keeps conceding:</b> Chelsea have conceded in 14 of 17 games (3 clean sheets), even in 5 of their 8 wins. A usual team in this league concedes in about 72%; this matters for handicap and win-to-nil bets."
    ],
    "tags": [
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-29T20:11:56Z",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562050,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Southampton",
+   "away_name": "Cardiff",
+   "fav_name": "Southampton",
+   "dog_name": "Cardiff",
+   "fav_side": "home",
+   "fp": 52,
+   "dp": 26,
+   "d": 22,
+   "s": 9,
+   "why": [
+    "Already beaten them"
+   ],
+   "lines": [
+    "⚠ <b>Already done it to them:</b> Cardiff beat them 4–1 at home on Sat 12 Dec this season.",
+    "🚩 <b>Main concern</b> · <b>Form has dipped:</b> 4 points from their last 6 (L D L W L L, latest on the right), against 1.6 a game over the season.",
+    "⚠ <b>Leaky defence:</b> Southampton have conceded 2.7 a game over their last 6; the league average is 1.4."
+   ],
+   "tags": [
+    "sf",
+    "ab"
+   ],
+   "theme": "Already beaten them",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562058,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Wrexham",
+   "away_name": "Bolton",
+   "fav_name": "Wrexham",
+   "dog_name": "Bolton",
+   "fav_side": "home",
+   "fp": 48,
+   "dp": 26,
+   "d": 26,
+   "s": 7,
+   "why": [
+    "Already beaten them"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Already done it to them:</b> Bolton beat them 1–0 at home on Fri 11 Dec this season.",
+    "⚠ <b>Giant-killers:</b> as underdogs this season Bolton have won 5 of 9 games, when the model expected about 2: beat Birmingham 4–2 away (given 12%); beat Wolverhampton 3–1 away (given 19%); beat Swansea 2–1 away (given 20%)."
+   ],
+   "tags": [
+    "ab",
+    "gk"
+   ],
+   "theme": "Already beaten them",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562056,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Norwich",
+   "away_name": "Lincoln City",
+   "fav_name": "Norwich",
+   "dog_name": "Lincoln City",
+   "fav_side": "home",
+   "fp": 64,
+   "dp": 15,
+   "d": 21,
+   "s": 7,
+   "why": [
+    "Already beaten them"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Already done it to them:</b> Lincoln City drew with them 2–2 at home on Sun 13 Dec this season.",
+    "📌 <b>Favourite keeps conceding:</b> Norwich have conceded in 21 of 24 games (3 clean sheets), even in 7 of their 10 wins. A usual team in this league concedes in about 77%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "ab",
+    "sf"
+   ],
+   "theme": "Already beaten them",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562057,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Swansea",
+   "away_name": "Charlton",
+   "fav_name": "Swansea",
+   "dog_name": "Charlton",
+   "fav_side": "home",
+   "fp": 53,
+   "dp": 22,
+   "d": 26,
+   "s": 6,
+   "why": [
+    "Already beaten them"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Already done it to them:</b> Charlton drew with them 1–1 at home on Sat 12 Dec this season.",
+    "ℹ <b>Shock on record:</b> Charlton beat West Ham 2–1 away (they sit #7) this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "ab",
+    "ks"
+   ],
+   "theme": "Already beaten them",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562060,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Bristol City",
+   "away_name": "West Ham",
+   "fav_name": "West Ham",
+   "dog_name": "Bristol City",
+   "fav_side": "away",
+   "fp": 60,
+   "dp": 17,
+   "d": 22,
+   "s": 3,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Drops points against weaker teams:</b> West Ham have taken 17 of 36 points (1.4 a game) against sides 6+ places below them, e.g. D 1–1 v Preston NE, L 0–1 at Portsmouth."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562049,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Middlesbrough",
+   "away_name": "Preston NE",
+   "fav_name": "Middlesbrough",
+   "dog_name": "Preston NE",
+   "fav_side": "home",
+   "fp": 60,
+   "dp": 17,
+   "d": 22,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "ℹ <b>Shock on record:</b> Preston NE beat Blackburn 2–1 at home (they sit #14); beat West Brom 6–0 away when given just 13% this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "champ",
+   "id": 562054,
+   "utc": "2027-01-01T15:00:00Z",
+   "home_name": "Birmingham",
+   "away_name": "Portsmouth",
+   "fav_name": "Birmingham",
+   "dog_name": "Portsmouth",
+   "fav_side": "home",
+   "fp": 53,
+   "dp": 22,
+   "d": 25,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-30T04:59:30Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560724,
+   "utc": "2027-01-01T20:00:00Z",
+   "home_name": "Leeds United",
+   "away_name": "Everton",
+   "fav_name": "Leeds United",
+   "dog_name": "Everton",
+   "fav_side": "home",
+   "fp": 58,
+   "dp": 16,
+   "d": 26,
+   "s": 2,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Struggling to score:</b> Leeds United failed to score in 3 of their last 6."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-30T04:59:30Z",
    "final": false
   }
  ]
