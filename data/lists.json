@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:45:35Z",
+ "updated": "2026-12-31T06:52:32Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -8578,7 +8578,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "1–3",
+   "total": 4
   },
   {
    "lg": "epl",
@@ -8611,7 +8614,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "epl",
@@ -8644,7 +8650,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–2",
+   "total": 2
   },
   {
    "lg": "epl",
@@ -8679,7 +8688,10 @@
     "fav_side": null
    },
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "0–4",
+   "total": 4
   },
   {
    "lg": "champ",
@@ -8711,7 +8723,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -8748,7 +8760,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -8781,7 +8793,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -8811,7 +8823,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -8841,7 +8853,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -8874,7 +8886,738 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560730,
+   "utc": "2027-01-02T12:30:00Z",
+   "home_name": "Brighton Hove",
+   "away_name": "Man United",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Brighton Hove kept 4 clean sheets in their last 6; Under 2.5 happens 34% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 66,
+    "bt": 55,
+    "xg": "3.4",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564807,
+   "utc": "2027-01-02T13:00:00Z",
+   "home_name": "Rayo Vallecano",
+   "away_name": "Atleti",
+   "sf": {
+    "s": 6,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Atleti: 2 strong, 1 moderate · Rayo Vallecano: no edges.",
+     "✅ <b>Strong away record:</b> Atleti take 2.4 points a game (league norm 1.2), 8 won and 2 lost of 10.",
+     "✅ <b>Underdog struggling to score:</b> Rayo Vallecano scored in only 3 of their last 6.",
+     "✅ <b>Clean record:</b> no upset signs. Rayo Vallecano have won 2 of their 6 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Table agrees:</b> Atleti 3rd, Rayo Vallecano 11th.",
+     "⚠ <b>Still:</b> they fail to win 39% of the time (draw 20%, Rayo Vallecano 19%)."
+    ],
+    "tags": [
+     "fs",
+     "ow",
+     "mu"
+    ],
+    "theme": "Dominant away",
+    "fp": 61,
+    "dp": 19,
+    "d": 20,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Atleti",
+    "dog_name": "Rayo Vallecano",
+    "fav_side": "away"
+   },
+   "gl": {
+    "s": 6,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Rayo Vallecano concede 1.8 and Atleti 2.0 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.8 goals (league 3.0).",
+     "⚠ <b>Still:</b> Rayo Vallecano scored in only 3 of their last 6; Under 2.5 happens 30% of the time."
+    ],
+    "tags": [
+     "bl",
+     "hs"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 70,
+    "bt": 66,
+    "xg": "3.6",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558478,
+   "utc": "2027-01-02T14:00:00Z",
+   "home_name": "Fiorentina",
+   "away_name": "Lazio",
+   "sf": {
+    "s": 12,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Lazio: 4 strong · Fiorentina: no edges.",
+     "✅ <b>Strong away record:</b> Lazio take 2.8 points a game (league norm 1.2), 7 won and 0 lost of 8.",
+     "✅ <b>In form:</b> Lazio have 14 points from their last 6 (D W W D W W, latest on the right).",
+     "✅ <b>Clean record:</b> no upset signs. Fiorentina have won 1 of their 6 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Underdog poor at home:</b> Fiorentina take 0.8 points a game (league norm 1.6), 1 won of 8.",
+     "✅ <b>Underdog out of form:</b> Fiorentina have 4 points from their last 6 (D L L W L L).",
+     "✅ <b>Underdog struggling to score:</b> Fiorentina scored in only 3 of their last 6.",
+     "✅ <b>Table agrees:</b> Lazio 1st, Fiorentina 17th.",
+     "⚠ <b>Still:</b> they fail to win 33% of the time (draw 18%, Fiorentina 15%)."
+    ],
+    "tags": [
+     "fs",
+     "ow",
+     "mu"
+    ],
+    "theme": "Everything lines up",
+    "fp": 67,
+    "dp": 15,
+    "d": 18,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Lazio",
+    "dog_name": "Fiorentina",
+    "fav_side": "away"
+   },
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Over 2.5 habit:</b> 81% of Fiorentina’s games and 75% of Lazio’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Fiorentina scored in only 3 of their last 6; Under 2.5 happens 26% of the time."
+    ],
+    "tags": [
+     "hs"
+    ],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 74,
+    "bt": 66,
+    "xg": "3.9",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560725,
+   "utc": "2027-01-02T15:00:00Z",
+   "home_name": "Arsenal",
+   "away_name": "Ipswich Town",
+   "sf": {
+    "s": 13,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Arsenal: 4 strong · Ipswich Town: no edges.",
+     "✅ <b>Strong home record:</b> Arsenal take 2.8 points a game (league norm 1.5), 7 won and 0 lost of 8.",
+     "✅ <b>In form:</b> Arsenal have 12 points from their last 6 (D D W W D W, latest on the right).",
+     "✅ <b>Clean record:</b> no upset signs. Ipswich Town have won 0 of their 8 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Underdog poor away:</b> Ipswich Town take 0.4 points a game (league norm 1.2), 1 won of 9.",
+     "✅ <b>Underdog out of form:</b> Ipswich Town have 1 points from their last 6 (L L L L D L).",
+     "✅ <b>Underdog struggling to score:</b> Ipswich Town scored in only 1 of their last 6.",
+     "✅ <b>Table agrees:</b> Arsenal 1st, Ipswich Town 20th.",
+     "⚠ <b>Still:</b> they fail to win 28% of the time (draw 18%, Ipswich Town 10%)."
+    ],
+    "tags": [
+     "fs",
+     "ow",
+     "mu"
+    ],
+    "theme": "Everything lines up",
+    "fp": 72,
+    "dp": 10,
+    "d": 18,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Arsenal",
+    "dog_name": "Ipswich Town",
+    "fav_side": "home"
+   },
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Ipswich Town scored in only 1 of their last 6; Under 2.5 happens 37% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 63,
+    "bt": 52,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560727,
+   "utc": "2027-01-02T15:00:00Z",
+   "home_name": "Liverpool",
+   "away_name": "Coventry City",
+   "sf": {
+    "s": 7,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Liverpool: 1 strong, 2 moderate, 1 marginal · Coventry City: no edges.",
+     "✅ <b>Underdog poor away:</b> Coventry City take 0.5 points a game (league norm 1.2), 1 won of 8.",
+     "✅ <b>Underdog out of form:</b> Coventry City have 4 points from their last 6 (W L L D L L).",
+     "✅ <b>Clean record:</b> no upset signs. Coventry City have won 1 of their 8 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Table agrees:</b> Liverpool 4th, Coventry City 17th.",
+     "⚠ <b>Still:</b> they fail to win 31% of the time (draw 19%, Coventry City 13%)."
+    ],
+    "tags": [
+     "ow",
+     "mu"
+    ],
+    "theme": "Match-up mismatch",
+    "fp": 69,
+    "dp": 13,
+    "d": 19,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Liverpool",
+    "dog_name": "Coventry City",
+    "fav_side": "home"
+   },
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>High-scoring form:</b> their recent games average 3.3 goals (league 2.8).",
+     "⚠ <b>Still:</b> Under 2.5 happens 34% of the time."
+    ],
+    "tags": [
+     "hs"
+    ],
+    "theme": "High-scoring form",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 66,
+    "bt": 57,
+    "xg": "3.4",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560723,
+   "utc": "2027-01-02T15:00:00Z",
+   "home_name": "Brentford",
+   "away_name": "Crystal Palace",
+   "sf": {
+    "s": 5,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Brentford: 2 strong, 1 marginal · Crystal Palace: no edges.",
+     "✅ <b>Underdog poor away:</b> Crystal Palace take 0.7 points a game (league norm 1.2), 1 won of 9.",
+     "✅ <b>Table agrees:</b> Brentford 6th, Crystal Palace 19th.",
+     "✅ <b>Clean record:</b> no upset signs. Crystal Palace have won 0 of their 10 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "⚠ <b>Still:</b> they fail to win 31% of the time (draw 18%, Crystal Palace 13%)."
+    ],
+    "tags": [
+     "ow",
+     "mu"
+    ],
+    "theme": "Match-up mismatch",
+    "fp": 69,
+    "dp": 13,
+    "d": 18,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Brentford",
+    "dog_name": "Crystal Palace",
+    "fav_side": "home"
+   },
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Brentford in 5 of their last 6, Crystal Palace in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 30% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 70,
+    "bt": 61,
+    "xg": "3.6",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559587,
+   "utc": "2027-01-02T16:00:00Z",
+   "home_name": "Brest",
+   "away_name": "Marseille",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Brest in 5 of their last 6, Marseille in 6 of 6.",
+     "⚠ <b>Still:</b> Brest kept 4 clean sheets in their last 6; Under 2.5 happens 39% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 61,
+    "bt": 64,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558471,
+   "utc": "2027-01-02T17:00:00Z",
+   "home_name": "Roma",
+   "away_name": "Frosinone",
+   "sf": {
+    "s": 4,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Roma: 1 strong, 1 moderate, 1 marginal · Frosinone: no edges.",
+     "✅ <b>Strong home record:</b> Roma take 2.4 points a game (league norm 1.6), 6 won and 1 lost of 8.",
+     "✅ <b>Clean record:</b> no upset signs. Frosinone have won 0 of their 3 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "⚠ <b>Still:</b> they fail to win 34% of the time (draw 16%, Frosinone 18%)."
+    ],
+    "tags": [
+     "fs",
+     "mu"
+    ],
+    "theme": "Dominant at home",
+    "fp": 66,
+    "dp": 18,
+    "d": 16,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Roma",
+    "dog_name": "Frosinone",
+    "fav_side": "home"
+   },
+   "gl": {
+    "s": 6,
+    "lines": [
+     "⚽ <b>High-scoring form:</b> their recent games average 4.3 goals (league 3.1).",
+     "⚽ <b>Over 2.5 habit:</b> 75% of Roma’s games and 69% of Frosinone’s had 3+ goals this season.",
+     "⚠ <b>Still:</b> Under 2.5 happens 15% of the time."
+    ],
+    "tags": [
+     "hs"
+    ],
+    "theme": "High-scoring form",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 85,
+    "bt": 78,
+    "xg": "4.7",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564799,
+   "utc": "2027-01-02T17:30:00Z",
+   "home_name": "Real Sociedad",
+   "away_name": "Osasuna",
+   "gl": {
+    "s": 5,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Real Sociedad concede 2.8 and Osasuna 1.7 a game over their last 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 31% of the time."
+    ],
+    "tags": [
+     "bl"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 69,
+    "bt": 68,
+    "xg": "3.6",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560722,
+   "utc": "2027-01-02T17:30:00Z",
+   "home_name": "Bournemouth",
+   "away_name": "Aston Villa",
+   "gl": {
+    "s": 1,
+    "lines": [
+     "⚠ <b>Still:</b> Aston Villa kept 3 clean sheets in their last 6; Under 2.5 happens 39% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 61,
+    "bt": 64,
+    "xg": "3.2",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558475,
+   "utc": "2027-01-02T19:45:00Z",
+   "home_name": "Monza",
+   "away_name": "Milan",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 68,
+    "bt": 67,
+    "xg": "3.5",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559589,
+   "utc": "2027-01-02T20:00:00Z",
+   "home_name": "Toulouse",
+   "away_name": "Angers SCO",
+   "sf": {
+    "s": 7,
+    "lines": [
+     "✅ <b>Match-up backs them:</b> Toulouse: 1 strong, 2 marginal · Angers SCO: no edges.",
+     "✅ <b>Underdog poor away:</b> Angers SCO take 0.7 points a game (league norm 1.2), 1 won of 6.",
+     "✅ <b>Underdog out of form:</b> Angers SCO have 3 points from their last 6 (L L L L L W).",
+     "✅ <b>Clean record:</b> no upset signs. Angers SCO have won 1 of their 9 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
+     "✅ <b>Underdog struggling to score:</b> Angers SCO scored in only 3 of their last 6.",
+     "⚠ <b>Still:</b> they fail to win 39% of the time (draw 22%, Angers SCO 17%)."
+    ],
+    "tags": [
+     "ow",
+     "mu"
+    ],
+    "theme": "Match-up mismatch",
+    "fp": 61,
+    "dp": 17,
+    "d": 22,
+    "o25": null,
+    "bt": null,
+    "xg": null,
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": "Toulouse",
+    "dog_name": "Angers SCO",
+    "fav_side": "home"
+   },
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both leaky:</b> Toulouse concede 1.5 and Angers SCO 2.5 a game over their last 6.",
+     "⚠ <b>Still:</b> Angers SCO scored in only 3 of their last 6; Under 2.5 happens 39% of the time."
+    ],
+    "tags": [
+     "bl"
+    ],
+    "theme": "Both leaky",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 61,
+    "bt": 57,
+    "xg": "3.1",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559588,
+   "utc": "2027-01-02T20:00:00Z",
+   "home_name": "Troyes",
+   "away_name": "Stade Rennais",
+   "gl": {
+    "s": 7,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Troyes in 5 of their last 6, Stade Rennais in 6 of 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.8 goals (league 2.9).",
+     "⚠ <b>Still:</b> Under 2.5 happens 27% of the time."
+    ],
+    "tags": [
+     "bs",
+     "hs"
+    ],
+    "theme": "Two attacking sides",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 73,
+    "bt": 73,
+    "xg": "3.8",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559590,
+   "utc": "2027-01-02T20:00:00Z",
+   "home_name": "Monaco",
+   "away_name": "Nice",
+   "gl": {
+    "s": 7,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Monaco in 6 of their last 6, Nice in 5 of 6.",
+     "⚽ <b>Both leaky:</b> Monaco concede 1.8 and Nice 1.5 a game over their last 6.",
+     "⚽ <b>High-scoring form:</b> their recent games average 3.7 goals (league 2.9).",
+     "⚠ <b>Still:</b> Under 2.5 happens 43% of the time."
+    ],
+    "tags": [
+     "bl",
+     "bs",
+     "hs"
+    ],
+    "theme": "Both leaky, both scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 57,
+    "bt": 60,
+    "xg": "3.0",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564805,
+   "utc": "2027-01-02T20:00:00Z",
+   "home_name": "Espanyol",
+   "away_name": "Barça",
+   "gl": {
+    "s": 2,
+    "lines": [
+     "⚠ <b>Still:</b> Espanyol kept 4 clean sheets in their last 6; Under 2.5 happens 31% of the time."
+    ],
+    "tags": [],
+    "theme": "Model expects goals",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 69,
+    "bt": 62,
+    "xg": "3.6",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "ppl",
+   "id": 567409,
+   "utc": "2027-01-02T20:30:00Z",
+   "home_name": "Sporting CP",
+   "away_name": "Santa Clara",
+   "gl": {
+    "s": 3,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Sporting CP in 5 of their last 6, Santa Clara in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 44% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 56,
+    "bt": 60,
+    "xg": "2.9",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:45:35Z",
+ "updated": "2026-12-31T06:52:32Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -7466,7 +7466,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "2–2"
   },
   {
    "lg": "epl",
@@ -7488,7 +7491,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "1–2"
   },
   {
    "lg": "epl",
@@ -7510,7 +7516,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "1–3"
   },
   {
    "lg": "ppl",
@@ -7538,7 +7547,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "draw",
+   "fav_won": false,
+   "score": "1–1"
   },
   {
    "lg": "epl",
@@ -7564,7 +7576,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2026-12-30T06:52:39Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "0–4"
   },
   {
    "lg": "champ",
@@ -7592,7 +7607,7 @@
     "ab"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -7620,7 +7635,7 @@
     "gk"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -7648,7 +7663,7 @@
     "sf"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -7676,7 +7691,7 @@
     "ks"
    ],
    "theme": "Already beaten them",
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -7702,7 +7717,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -7728,7 +7743,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -7750,7 +7765,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   },
   {
@@ -7762,9 +7777,9 @@
    "fav_name": "Leeds United",
    "dog_name": "Everton",
    "fav_side": "home",
-   "fp": 58,
-   "dp": 16,
-   "d": 26,
+   "fp": 57,
+   "dp": 17,
+   "d": 27,
    "s": 2,
    "why": [
     "Shaky favourite"
@@ -7776,7 +7791,374 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2026-12-30T19:45:35Z",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560730,
+   "utc": "2027-01-02T12:30:00Z",
+   "home_name": "Brighton Hove",
+   "away_name": "Man United",
+   "fav_name": "Brighton Hove",
+   "dog_name": "Man United",
+   "fav_side": "home",
+   "fp": 72,
+   "dp": 11,
+   "d": 17,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564807,
+   "utc": "2027-01-02T13:00:00Z",
+   "home_name": "Rayo Vallecano",
+   "away_name": "Atleti",
+   "fav_name": "Atleti",
+   "dog_name": "Rayo Vallecano",
+   "fav_side": "away",
+   "fp": 61,
+   "dp": 19,
+   "d": 20,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558474,
+   "utc": "2027-01-02T14:00:00Z",
+   "home_name": "Torino",
+   "away_name": "Venezia FC",
+   "fav_name": "Torino",
+   "dog_name": "Venezia FC",
+   "fav_side": "home",
+   "fp": 55,
+   "dp": 20,
+   "d": 26,
+   "s": 2,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "📌 <b>Favourite keeps conceding:</b> Torino have conceded in 14 of 16 games (2 clean sheets), even in 3 of their 5 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558478,
+   "utc": "2027-01-02T14:00:00Z",
+   "home_name": "Fiorentina",
+   "away_name": "Lazio",
+   "fav_name": "Lazio",
+   "dog_name": "Fiorentina",
+   "fav_side": "away",
+   "fp": 67,
+   "dp": 15,
+   "d": 18,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560729,
+   "utc": "2027-01-02T15:00:00Z",
+   "home_name": "Nottingham",
+   "away_name": "Fulham",
+   "fav_name": "Nottingham",
+   "dog_name": "Fulham",
+   "fav_side": "home",
+   "fp": 46,
+   "dp": 26,
+   "d": 29,
+   "s": 2,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "📌 <b>Favourite keeps conceding:</b> Nottingham have conceded in 16 of 18 games (2 clean sheets), even in 4 of their 4 wins. A usual team in this league concedes in about 73%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560723,
+   "utc": "2027-01-02T15:00:00Z",
+   "home_name": "Brentford",
+   "away_name": "Crystal Palace",
+   "fav_name": "Brentford",
+   "dog_name": "Crystal Palace",
+   "fav_side": "home",
+   "fp": 69,
+   "dp": 13,
+   "d": 18,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560727,
+   "utc": "2027-01-02T15:00:00Z",
+   "home_name": "Liverpool",
+   "away_name": "Coventry City",
+   "fav_name": "Liverpool",
+   "dog_name": "Coventry City",
+   "fav_side": "home",
+   "fp": 69,
+   "dp": 13,
+   "d": 19,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "epl",
+   "id": 560725,
+   "utc": "2027-01-02T15:00:00Z",
+   "home_name": "Arsenal",
+   "away_name": "Ipswich Town",
+   "fav_name": "Arsenal",
+   "dog_name": "Ipswich Town",
+   "fav_side": "home",
+   "fp": 72,
+   "dp": 10,
+   "d": 18,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558471,
+   "utc": "2027-01-02T17:00:00Z",
+   "home_name": "Roma",
+   "away_name": "Frosinone",
+   "fav_name": "Roma",
+   "dog_name": "Frosinone",
+   "fav_side": "home",
+   "fp": 66,
+   "dp": 18,
+   "d": 16,
+   "s": 0,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [],
+   "tags": [],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564799,
+   "utc": "2027-01-02T17:30:00Z",
+   "home_name": "Real Sociedad",
+   "away_name": "Osasuna",
+   "fav_name": "Real Sociedad",
+   "dog_name": "Osasuna",
+   "fav_side": "home",
+   "fp": 53,
+   "dp": 25,
+   "d": 22,
+   "s": 4,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Form has dipped:</b> 3 points from their last 6 (L L L L W L, latest on the right), against 1.4 a game over the season.",
+    "⚠ <b>Leaky defence:</b> Real Sociedad have conceded 2.8 a game over their last 6; the league average is 1.5.",
+    "📌 <b>Favourite keeps conceding:</b> Real Sociedad have conceded in 15 of 18 games (3 clean sheets), even in 6 of their 8 wins. A usual team in this league concedes in about 74%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "seriea",
+   "id": 558475,
+   "utc": "2027-01-02T19:45:00Z",
+   "home_name": "Monza",
+   "away_name": "Milan",
+   "fav_name": "Milan",
+   "dog_name": "Monza",
+   "fav_side": "away",
+   "fp": 51,
+   "dp": 26,
+   "d": 23,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Monza have scored in 14 of 16 games this season, including 7 of their 9 defeats. A usual team in this league scores in about 76%."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559588,
+   "utc": "2027-01-02T20:00:00Z",
+   "home_name": "Troyes",
+   "away_name": "Stade Rennais",
+   "fav_name": "Stade Rennais",
+   "dog_name": "Troyes",
+   "fav_side": "away",
+   "fp": 46,
+   "dp": 32,
+   "d": 22,
+   "s": 4,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Leaky defence:</b> Stade Rennais have conceded 2.7 a game over their last 6; the league average is 1.5.",
+    "📌 <b>Favourite keeps conceding:</b> Stade Rennais have conceded in 12 of 14 games (2 clean sheets), even in 5 of their 7 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564805,
+   "utc": "2027-01-02T20:00:00Z",
+   "home_name": "Espanyol",
+   "away_name": "Barça",
+   "fav_name": "Barça",
+   "dog_name": "Espanyol",
+   "fav_side": "away",
+   "fp": 67,
+   "dp": 14,
+   "d": 19,
+   "s": 4,
+   "why": [
+    "Giant-killers"
+   ],
+   "lines": [
+    "🚩 <b>Main concern</b> · <b>Giant-killers:</b> as underdogs this season Espanyol have won 3 of 5 games, when the model expected about 1: beat Athletic 1–0 away (given 23%); beat Villarreal 1–0 away (given 24%); beat Valencia 2–0 away (given 35%).",
+    "📌 <b>Underdog keeps scoring:</b> Espanyol have scored in 14 of 17 games this season, including 5 of their 6 defeats. A usual team in this league scores in about 74%."
+   ],
+   "tags": [
+    "gk",
+    "ks"
+   ],
+   "theme": "Giant-killers",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559589,
+   "utc": "2027-01-02T20:00:00Z",
+   "home_name": "Toulouse",
+   "away_name": "Angers SCO",
+   "fav_name": "Toulouse",
+   "dog_name": "Angers SCO",
+   "fav_side": "home",
+   "fp": 61,
+   "dp": 17,
+   "d": 22,
+   "s": 2,
+   "why": [
+    "Shaky favourite"
+   ],
+   "lines": [
+    "📌 <b>Favourite keeps conceding:</b> Toulouse have conceded in 12 of 14 games (2 clean sheets), even in 3 of their 4 wins. A usual team in this league concedes in about 76%; this matters for handicap and win-to-nil bets."
+   ],
+   "tags": [
+    "sf"
+   ],
+   "theme": "Shaky favourite",
+   "assessed_at": "2026-12-31T06:52:32Z",
+   "final": false
+  },
+  {
+   "lg": "ligue1",
+   "id": 559592,
+   "utc": "2027-01-02T20:00:00Z",
+   "home_name": "Lorient",
+   "away_name": "Auxerre",
+   "fav_name": "Lorient",
+   "dog_name": "Auxerre",
+   "fav_side": "home",
+   "fp": 55,
+   "dp": 19,
+   "d": 27,
+   "s": 1,
+   "why": [
+    "Underdog case"
+   ],
+   "lines": [
+    "📌 <b>Underdog keeps scoring:</b> Auxerre have scored in 12 of 14 games this season, including 5 of their 7 defeats. A usual team in this league scores in about 76%."
+   ],
+   "tags": [
+    "ks"
+   ],
+   "theme": "Underdog case",
+   "assessed_at": "2026-12-31T06:52:32Z",
    "final": false
   }
  ]
