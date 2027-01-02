@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:48:30Z",
+ "updated": "2027-01-02T18:37:00Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -8170,7 +8170,8 @@
    "final": true,
    "res": "away",
    "score": "0–2",
-   "total": 2
+   "total": 2,
+   "void": true
   },
   {
    "lg": "ppl",
@@ -8232,7 +8233,8 @@
    "final": true,
    "res": "home",
    "score": "3–1",
-   "total": 4
+   "total": 4,
+   "void": true
   },
   {
    "lg": "champ",
@@ -8935,7 +8937,7 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -9000,7 +9002,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "score": "1–2",
+   "total": 3
   },
   {
    "lg": "seriea",
@@ -9066,7 +9071,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "5–2",
+   "total": 7
   },
   {
    "lg": "epl",
@@ -9129,7 +9137,7 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -9191,7 +9199,7 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -9252,7 +9260,7 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "ligue1",
@@ -9285,7 +9293,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "seriea",
@@ -9346,7 +9357,7 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -9379,7 +9390,7 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -9409,7 +9420,7 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -9420,14 +9431,14 @@
    "gl": {
     "s": 3,
     "lines": [
-     "⚠ <b>Still:</b> Under 2.5 happens 32% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 33% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 68,
+    "o25": 67,
     "bt": 67,
     "xg": "3.5",
     "u25": null,
@@ -9438,7 +9449,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9500,7 +9511,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9535,7 +9546,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9572,7 +9583,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9584,14 +9595,14 @@
    "gl": {
     "s": 2,
     "lines": [
-     "⚠ <b>Still:</b> Espanyol kept 4 clean sheets in their last 6; Under 2.5 happens 31% of the time."
+     "⚠ <b>Still:</b> Espanyol kept 4 clean sheets in their last 6; Under 2.5 happens 30% of the time."
     ],
     "tags": [],
     "theme": "Model expects goals",
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 69,
+    "o25": 70,
     "bt": 62,
     "xg": "3.6",
     "u25": null,
@@ -9602,7 +9613,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9635,7 +9646,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9644,38 +9655,6 @@
    "utc": "2027-01-03T11:30:00Z",
    "home_name": "Inter",
    "away_name": "Sassuolo",
-   "sf": {
-    "s": 11,
-    "lines": [
-     "✅ <b>Match-up backs them:</b> Inter: 3 strong, 1 marginal · Sassuolo: no edges.",
-     "✅ <b>Strong home record:</b> Inter take 2.8 points a game (league norm 1.6), 7 won and 0 lost of 8.",
-     "✅ <b>In form:</b> Inter have 12 points from their last 6 (W D W D D W, latest on the right).",
-     "✅ <b>Clean record:</b> no upset signs. Sassuolo have won 1 of their 8 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
-     "✅ <b>Underdog poor away:</b> Sassuolo take 0.5 points a game (league norm 1.2), 1 won of 8.",
-     "✅ <b>Underdog struggling to score:</b> Sassuolo scored in only 3 of their last 6.",
-     "✅ <b>Table agrees:</b> Inter 2nd, Sassuolo 15th.",
-     "⚠ <b>Still:</b> they fail to win 26% of the time (draw 14%, Sassuolo 12%)."
-    ],
-    "tags": [
-     "fs",
-     "ow",
-     "mu"
-    ],
-    "theme": "Everything lines up",
-    "fp": 74,
-    "dp": 12,
-    "d": 14,
-    "o25": null,
-    "bt": null,
-    "xg": null,
-    "u25": null,
-    "nb": null,
-    "hp": null,
-    "ap": null,
-    "fav_name": "Inter",
-    "dog_name": "Sassuolo",
-    "fav_side": "home"
-   },
    "gl": {
     "s": 5,
     "lines": [
@@ -9701,7 +9680,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9731,7 +9710,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9767,7 +9746,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9781,7 +9760,7 @@
     "lines": [
      "⚽ <b>Both keep scoring:</b> Udinese in 5 of their last 6, Atalanta in 6 of 6.",
      "⚽ <b>Both leaky:</b> Udinese concede 1.7 and Atalanta 1.5 a game over their last 6.",
-     "⚠ <b>Still:</b> Under 2.5 happens 29% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 30% of the time."
     ],
     "tags": [
      "bl",
@@ -9792,8 +9771,8 @@
     "dp": null,
     "d": null,
     "o25": 71,
-    "bt": 71,
-    "xg": "3.7",
+    "bt": 70,
+    "xg": "3.6",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -9802,7 +9781,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9822,7 +9801,7 @@
     "dp": null,
     "d": null,
     "o25": 56,
-    "bt": 50,
+    "bt": 49,
     "xg": "2.9",
     "u25": null,
     "nb": null,
@@ -9832,7 +9811,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9862,7 +9841,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9897,7 +9876,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9910,7 +9889,7 @@
     "s": 5,
     "lines": [
      "⚽ <b>Both keep scoring:</b> Santander in 5 of their last 6, Athletic in 5 of 6.",
-     "⚠ <b>Still:</b> Under 2.5 happens 31% of the time."
+     "⚠ <b>Still:</b> Under 2.5 happens 30% of the time."
     ],
     "tags": [
      "bs"
@@ -9930,7 +9909,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9940,10 +9919,10 @@
    "home_name": "Málaga",
    "away_name": "Elche",
    "gl": {
-    "s": 2,
+    "s": 3,
     "lines": [
      "⚽ <b>Both leaky:</b> Málaga concede 3.7 and Elche 1.7 a game over their last 6.",
-     "⚠ <b>Still:</b> Elche scored in only 2 of their last 6; Under 2.5 happens 43% of the time."
+     "⚠ <b>Still:</b> Elche scored in only 2 of their last 6; Under 2.5 happens 42% of the time."
     ],
     "tags": [
      "bl"
@@ -9952,7 +9931,7 @@
     "fp": null,
     "dp": null,
     "d": null,
-    "o25": 57,
+    "o25": 58,
     "bt": 60,
     "xg": "3.0",
     "u25": null,
@@ -9963,7 +9942,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -9993,7 +9972,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -10017,7 +9996,7 @@
     "d": null,
     "o25": 65,
     "bt": 67,
-    "xg": "3.3",
+    "xg": "3.4",
     "u25": null,
     "nb": null,
     "hp": null,
@@ -10026,7 +10005,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   }
  ]

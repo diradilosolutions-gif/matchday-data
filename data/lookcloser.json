@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:48:30Z",
+ "updated": "2027-01-02T18:37:00Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -7037,7 +7037,8 @@
    "final": true,
    "res": "away",
    "fav_won": true,
-   "score": "0–2"
+   "score": "0–2",
+   "void": true
   },
   {
    "lg": "ppl",
@@ -7062,7 +7063,8 @@
    "final": true,
    "res": "home",
    "fav_won": true,
-   "score": "3–1"
+   "score": "3–1",
+   "void": true
   },
   {
    "lg": "champ",
@@ -7550,7 +7552,8 @@
    "final": true,
    "res": "draw",
    "fav_won": false,
-   "score": "1–1"
+   "score": "1–1",
+   "void": true
   },
   {
    "lg": "epl",
@@ -7838,7 +7841,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -7860,7 +7863,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "1–2"
   },
   {
    "lg": "seriea",
@@ -7886,7 +7892,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–1"
   },
   {
    "lg": "seriea",
@@ -7908,7 +7917,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true,
+   "res": "home",
+   "fav_won": false,
+   "score": "5–2"
   },
   {
    "lg": "epl",
@@ -7934,7 +7946,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -7956,7 +7968,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -7978,7 +7990,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "epl",
@@ -8000,7 +8012,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -8022,7 +8034,7 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "laliga",
@@ -8050,7 +8062,7 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2027-01-02T06:48:30Z",
-   "final": false
+   "final": true
   },
   {
    "lg": "seriea",
@@ -8061,8 +8073,8 @@
    "fav_name": "Milan",
    "dog_name": "Monza",
    "fav_side": "away",
-   "fp": 51,
-   "dp": 26,
+   "fp": 50,
+   "dp": 27,
    "d": 23,
    "s": 1,
    "why": [
@@ -8075,7 +8087,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8102,7 +8114,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8130,7 +8142,7 @@
     "ks"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8156,7 +8168,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8169,20 +8181,21 @@
    "dog_name": "Auxerre",
    "fav_side": "home",
    "fp": 55,
-   "dp": 19,
+   "dp": 18,
    "d": 27,
-   "s": 1,
+   "s": 2,
    "why": [
     "Underdog case"
    ],
    "lines": [
-    "📌 <b>Underdog keeps scoring:</b> Auxerre have scored in 12 of 14 games this season, including 5 of their 7 defeats. A usual team in this league scores in about 76%."
+    "📌 <b>Underdog keeps scoring:</b> Auxerre have scored in 12 of 14 games this season, including 5 of their 7 defeats. A usual team in this league scores in about 76%.",
+    "ℹ <b>Shock on record:</b> Auxerre beat Brest 2–1 at home (they sit #4) this season. Worth knowing, though one-off upsets happen to most teams."
    ],
    "tags": [
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8194,17 +8207,21 @@
    "fav_name": "Inter",
    "dog_name": "Sassuolo",
    "fav_side": "home",
-   "fp": 74,
+   "fp": 75,
    "dp": 12,
-   "d": 14,
-   "s": 0,
+   "d": 13,
+   "s": 1,
    "why": [
     "Underdog case"
    ],
-   "lines": [],
-   "tags": [],
+   "lines": [
+    "ℹ <b>Shock on record:</b> Sassuolo beat Juventus 3–2 at home (they sit #6) this season. Worth knowing, though one-off upsets happen to most teams."
+   ],
+   "tags": [
+    "ks"
+   ],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8235,7 +8252,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8247,9 +8264,9 @@
    "fav_name": "Atalanta",
    "dog_name": "Udinese",
    "fav_side": "away",
-   "fp": 48,
-   "dp": 29,
-   "d": 22,
+   "fp": 47,
+   "dp": 30,
+   "d": 23,
    "s": 0,
    "why": [
     "Underdog case"
@@ -8257,7 +8274,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8269,9 +8286,9 @@
    "fav_name": "Como 1907",
    "dog_name": "Lecce",
    "fav_side": "home",
-   "fp": 67,
+   "fp": 68,
    "dp": 12,
-   "d": 21,
+   "d": 20,
    "s": 0,
    "why": [
     "Underdog case"
@@ -8279,7 +8296,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8301,7 +8318,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8313,8 +8330,8 @@
    "fav_name": "Paris FC",
    "dog_name": "Le Havre",
    "fav_side": "home",
-   "fp": 63,
-   "dp": 15,
+   "fp": 64,
+   "dp": 14,
    "d": 22,
    "s": 3,
    "why": [
@@ -8329,7 +8346,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8341,7 +8358,7 @@
    "fav_name": "Lille",
    "dog_name": "Strasbourg",
    "fav_side": "home",
-   "fp": 48,
+   "fp": 49,
    "dp": 25,
    "d": 27,
    "s": 0,
@@ -8351,7 +8368,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8373,7 +8390,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8385,8 +8402,8 @@
    "fav_name": "Napoli",
    "dog_name": "Parma",
    "fav_side": "away",
-   "fp": 50,
-   "dp": 22,
+   "fp": 49,
+   "dp": 23,
    "d": 28,
    "s": 0,
    "why": [
@@ -8395,7 +8412,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8421,7 +8438,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8435,7 +8452,7 @@
    "fav_side": "away",
    "fp": 56,
    "dp": 22,
-   "d": 22,
+   "d": 21,
    "s": 0,
    "why": [
     "Underdog case"
@@ -8443,7 +8460,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8465,7 +8482,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   },
   {
@@ -8487,7 +8504,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-02T06:48:30Z",
+   "assessed_at": "2027-01-02T18:37:00Z",
    "final": false
   }
  ]
