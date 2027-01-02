@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:06:04Z",
+ "updated": "2027-01-02T06:48:30Z",
  "rules": {
   "min_score": 5,
   "lock_before_minutes": 30
@@ -7608,7 +7608,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–1"
   },
   {
    "lg": "champ",
@@ -7636,7 +7639,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": false,
+   "score": "1–2"
   },
   {
    "lg": "champ",
@@ -7664,7 +7670,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–0"
   },
   {
    "lg": "champ",
@@ -7692,7 +7701,10 @@
    ],
    "theme": "Already beaten them",
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–1"
   },
   {
    "lg": "champ",
@@ -7718,7 +7730,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "fav_won": true,
+   "score": "1–2"
   },
   {
    "lg": "champ",
@@ -7744,7 +7759,10 @@
    ],
    "theme": "Underdog case",
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "7–1"
   },
   {
    "lg": "champ",
@@ -7766,7 +7784,10 @@
    "tags": [],
    "theme": "Underdog case",
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "2–1"
   },
   {
    "lg": "epl",
@@ -7792,7 +7813,10 @@
    ],
    "theme": "Shaky favourite",
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "fav_won": true,
+   "score": "3–1"
   },
   {
    "lg": "epl",
@@ -7813,7 +7837,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -7835,7 +7859,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -7861,7 +7885,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -7883,7 +7907,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -7909,7 +7933,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -7931,7 +7955,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -7953,7 +7977,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -7975,7 +7999,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -7997,7 +8021,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8025,7 +8049,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8051,7 +8075,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8078,7 +8102,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8106,7 +8130,7 @@
     "ks"
    ],
    "theme": "Giant-killers",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8132,7 +8156,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8158,7 +8182,7 @@
     "ks"
    ],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8180,7 +8204,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8211,7 +8235,7 @@
     "ks"
    ],
    "theme": "Strong underdog away",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8233,7 +8257,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8255,7 +8279,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8277,7 +8301,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8305,7 +8329,7 @@
     "ks"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8327,7 +8351,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8349,7 +8373,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8371,7 +8395,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8397,7 +8421,7 @@
     "sf"
    ],
    "theme": "Shaky favourite",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8419,7 +8443,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8441,7 +8465,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8463,7 +8487,7 @@
    "lines": [],
    "tags": [],
    "theme": "Underdog case",
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   }
  ]

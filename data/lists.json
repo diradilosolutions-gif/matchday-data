@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:06:04Z",
+ "updated": "2027-01-02T06:48:30Z",
  "rules": {
   "sf_min": 6,
   "gl_min": 5,
@@ -8724,7 +8724,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "2–0",
+   "total": 2
   },
   {
    "lg": "champ",
@@ -8761,7 +8764,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "2–1",
+   "total": 3
   },
   {
    "lg": "champ",
@@ -8794,7 +8800,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "7–1",
+   "total": 8
   },
   {
    "lg": "champ",
@@ -8824,7 +8833,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "3–0",
+   "total": 3
   },
   {
    "lg": "champ",
@@ -8854,7 +8866,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "away",
+   "score": "1–2",
+   "total": 3
   },
   {
    "lg": "champ",
@@ -8887,7 +8902,10 @@
     "fav_side": null
    },
    "assessed_at": "2027-01-01T11:37:45Z",
-   "final": true
+   "final": true,
+   "res": "home",
+   "score": "4–2",
+   "total": 6
   },
   {
    "lg": "epl",
@@ -8906,7 +8924,7 @@
     "dp": null,
     "d": null,
     "o25": 66,
-    "bt": 55,
+    "bt": 54,
     "xg": "3.4",
     "u25": null,
     "nb": null,
@@ -8916,7 +8934,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -8981,7 +8999,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9047,7 +9065,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9110,7 +9128,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9126,7 +9144,7 @@
      "✅ <b>Underdog poor away:</b> Coventry City take 0.5 points a game (league norm 1.2), 1 won of 8.",
      "✅ <b>Underdog out of form:</b> Coventry City have 4 points from their last 6 (W L L D L L).",
      "✅ <b>Clean record:</b> no upset signs. Coventry City have won 1 of their 8 games as underdogs this season, no more than expected, with no shock results, and nothing in the match-up or risk check points their way.",
-     "✅ <b>Table agrees:</b> Liverpool 4th, Coventry City 17th.",
+     "✅ <b>Table agrees:</b> Liverpool 5th, Coventry City 17th.",
      "⚠ <b>Still:</b> they fail to win 31% of the time (draw 19%, Coventry City 13%)."
     ],
     "tags": [
@@ -9172,7 +9190,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9233,7 +9251,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9266,7 +9284,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9327,7 +9345,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9360,7 +9378,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9390,7 +9408,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9420,7 +9438,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9482,7 +9500,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9517,7 +9535,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9554,7 +9572,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9584,7 +9602,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9617,7 +9635,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9683,7 +9701,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9713,7 +9731,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9749,7 +9767,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9784,7 +9802,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9814,7 +9832,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9844,7 +9862,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9879,7 +9897,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9912,7 +9930,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9945,7 +9963,7 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   },
   {
@@ -9975,7 +9993,40 @@
     "dog_name": null,
     "fav_side": null
    },
-   "assessed_at": "2027-01-01T20:06:04Z",
+   "assessed_at": "2027-01-02T06:48:30Z",
+   "final": false
+  },
+  {
+   "lg": "laliga",
+   "id": 564803,
+   "utc": "2027-01-04T20:00:00Z",
+   "home_name": "Real Betis",
+   "away_name": "Alavés",
+   "gl": {
+    "s": 4,
+    "lines": [
+     "⚽ <b>Both keep scoring:</b> Real Betis in 5 of their last 6, Alavés in 5 of 6.",
+     "⚠ <b>Still:</b> Under 2.5 happens 35% of the time."
+    ],
+    "tags": [
+     "bs"
+    ],
+    "theme": "Both keep scoring",
+    "fp": null,
+    "dp": null,
+    "d": null,
+    "o25": 65,
+    "bt": 67,
+    "xg": "3.3",
+    "u25": null,
+    "nb": null,
+    "hp": null,
+    "ap": null,
+    "fav_name": null,
+    "dog_name": null,
+    "fav_side": null
+   },
+   "assessed_at": "2027-01-02T06:48:30Z",
    "final": false
   }
  ]
